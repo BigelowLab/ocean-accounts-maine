@@ -1,0 +1,579 @@
+﻿X,Y,OBJECTID,FILE_NO,WATER_BODY,MCD,COUNTY,OWNSHIP,S_or_L,TYPERAMP,WIDRAMP,LNGTRAMP,GRADE,TYPE,TIDE_COMBO,FLOATS,RIGPARK,VEHPARK,TOILETS,ADA,Latitude,Longitude
+659287.468015991,4969641.33086915,1,1,Johnson Bay,Lubec,Washington,DACF,State,Hard,40',210',13%,TR,All-Tide Ramp,Yes,28,14,No,Fully Accessible,44.8624,-66.9838
+436017.847104995,4881860.84048448,2,2,Kennebec River,Richmond,Sagadahoc,RICHMOND,Local,Hard,20',60',14%,TR,All-Tide Ramp,Yes,10,0,No,Barrier Free,44.08714,-69.79921
+445150.380490392,4867446.37378968,3,3,Back River,Westport Island,Lincoln,WESTPORT ISLAND,Local,Hard,20',120',10%,TR,All-Tide Ramp,Yes,15,10,Yes,Fully Accessible,43.95811,-69.68365
+479161.05525371,4863718.94580013,4,4,Port Clyde Harbor,Saint George,Knox,ST GEORGE,Local,Hard,20',150',12%,TR,All-Tide Ramp,Yes,0,0,No, ,43.9263,-69.2596
+361551.193144094,4828653.51737449,5,5,Little Ossipee Pond,Waterboro,York,WATERBORO,Local,Hard,20',50',13%,TR,Freshwater,No,0,0,Seasonal, ,43.598,-70.7153
+457274.492442774,4875619.73494246,6,7,Damariscotta River,Damariscotta,Lincoln,DAMARISCOTTA,Local,Hard,20',150',11%,TR,All-Tide Ramp,Yes,30,30,No, ,44.0325,-69.5332
+340687.12394644,4826094.2510238,7,8,Great East Lake,Acton,York,DACF,State,Hard,20',31',13%,TR,Freshwater,Yes,10,0,Yes,Fully Accessible,43.5708,-70.9729
+385976.721744768,4814451.48029028,8,9,Saco River,Biddeford,York,DACF,State,Hard,40',133',13.5%,TR,All-Tide Ramp,Yes,60,14,Yes,Barrier Free,43.4743,-70.4098
+599535.402296953,4941204.25614479,9,10,Pleasant River,Addison,Washington,ADDISON,Local,Hard,20',138',12%,TR,All-Tide Ramp,Yes,7,0,No,Fully Accessible,44.61731,-67.74543
+653471.678482338,4981800.49491615,10,11,Gleason Cove,Perry,Washington,DACF,State,Hard,20',238',14%,TR,All-Tide Ramp,No,22,15,No,Fully Accessible,44.97307,-67.05368
+573288.010542149,4923677.72092549,11,12,Jones Pond,Gouldsboro,Hancock,GOULDSBORO,Local,Hard,10',31',13%,TR,Freshwater,No,10,10,Yes, ,44.4627,-68.0787
+423142.042787931,4914420.53527125,12,13,Maranacook Lake,Readfield,Kennebec,DACF,State,Hard,30',50',14%,TR,Freshwater,Yes,15,0,No,Fully Accessible,44.379,-69.9648
+426456.363323441,4857321.57394649,13,14,Buttermilk Cove,Brunswick,Cumberland,DACF,State,Hard,20',81',14%,TR,Part-Tide Ramp,No,5,0,No,Barrier Free,43.86533,-69.91523
+430557.988614975,4929945.47138807,14,15,Great Pond,Belgrade,Kennebec,DACF,State,Hard,20',50',12%,TR,Freshwater,Yes,15,0,Yes,Fully Accessible,44.5195,-69.8738
+427520.335195787,4929101.04009465,15,16,Long Pond,Mount Vernon,Kennebec,DACF,State,Hard,20',54',12%,TR,Freshwater,Yes,12,0,Seasonal,Fully Accessible,44.5116,-69.9119
+342208.293143501,4824124.7498646,16,17,Horn Pond,Acton,York,DACF,State,Hard,20',35',12%,TR,Freshwater,No,10,0,Yes, ,43.5534,-70.9535
+475554.93170265,4996204.77448202,17,18,Center Pond,Sangerville,Piscataquis,SANGERVILLE,Local,Hard,10',120',15%,TR,Freshwater,Yes,6,0,No, ,45.1189,-69.3108
+521925.193413172,4962815.86310675,18,19,Penobscot River,Brewer,Penobscot,BREWER,Local,Hard,20',120',14%,TR,Freshwater,No,20,0,No, ,44.81842,-68.72269
+635402.773094602,5005524.81848155,19,20,Saint Croix River,Calais,Washington,CALAIS,Local,Hard,20',198',11%,TR,Part-Tide Ramp,No,5,0,Yes, ,45.19021,-67.27631
+539063.791576543,5023309.69144254,20,21,Mattanawcook Pond,Lincoln,Penobscot,LINCOLN,Local,Hard,20',50',11%,TR,Freshwater,Yes,25,30,Seasonal, ,45.36222,-68.50121
+526043.455679938,4934789.40837604,21,22,Toddy Pond,Orland,Hancock,DACF,State,Hard,20',70',13%,TR,Freshwater,Yes,10,0,Yes,Fully Accessible,44.56598,-68.67203
+450944.552606549,4914207.84498781,22,23,Three Mile Pond,Vassalboro,Kennebec,DACF,State,Hard,10',30',15%,TR,Freshwater,Yes,13,0,Seasonal,Fully Accessible,44.3795,-69.6158
+546175.094383906,4892204.30425053,23,24,Mackerel Cove,Swans Island,Hancock,SWANS ISLAND,Local,Hard,12',100',13%,TR,All-Tide Ramp,Yes,0,0,No, ,44.1816,-68.4223
+561833.981341467,4997180.54302267,24,25,West Lake,T3 ND,Hancock,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,45.1254,-68.21374
+452547.487349925,4856703.00554711,25,26,Linekin Bay,Boothbay,Lincoln,BOOTHBAY,Local,Hard,20',135',13%,TR,Part-Tide Ramp,No,7,4,No, ,43.8619,-69.5905
+513986.187294323,5049734.23456813,26,27,South Twin Lake,T4 INDIAN PURCHASE,Penobscot,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,20',100',13%,TR,Freshwater,Yes,10,0,No, ,45.60102,-68.82066
+553807.555937815,5230856.50337661,27,29,Long Lake,Saint Agatha,Aroostook,DACF,State,Hard,20',50',11%,TR,Freshwater,Yes,15,0,Yes,Fully Accessible,47.229,-68.2892
+436916.263996993,4903597.58400374,28,30,Kennebec River,Hallowell,Kennebec,DACF,State,Hard,20',80',12%,TR,All-Tide Ramp,Yes,8,0,No, ,44.2829,-69.7906
+365259.497421274,4879178.35868457,29,32,Long Lake,Bridgton,Cumberland,DACF,State,Hard,20',30',15%,TR,Freshwater,Yes,10,0,No,Fully Accessible,44.0534,-70.6821
+563405.561243811,4915653.41870532,30,33,Frenchman Bay,Bar Harbor,Hancock,BAR HARBOR,Local,Hard,20',175',13%,TR,All-Tide Ramp,Yes,10,10,No, ,44.3914,-68.2039
+532246.395146903,5209990.02567605,31,34,Eagle Lake,Eagle Lake,Aroostook,DACF,State,Hard,26',90',12%,TR,Freshwater,Yes,30,0,Yes,Fully Accessible,47.04265,-68.57551
+505956.822931585,4922140.283043,32,35,Searsport Harbor,Searsport,Waldo,SEARSPORT,Local,Hard,24',110',14%,TR,All-Tide Ramp,Yes,20,0,No, ,44.45255,-68.92513
+588011.52694274,5056464.03919549,33,36,Baskahegan Stream,Danforth,Washington,DANFORTH,Local,Hard,10',30',10%,TR,Freshwater,No,6,6,No, ,45.65615,-67.87035
+360659.221353155,4868128.65746482,34,37,Hancock Pond,Denmark,Oxford,DENMARK,Local,Hard,10',50',11%,TR,Freshwater,No,5,0,No, ,43.9531,-70.7366
+433880.510251232,4921368.05541185,35,38,Messalonskee Lake,Belgrade,Kennebec,DACF,State,Carry-In/Hard,20',26',10%,CI,Freshwater,Yes,16,0,No, ,44.4426,-69.8309
+360532.949580271,4980704.85528252,36,39,Rangeley Lake,Rangeley,Franklin,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,10',30',13%,TR,Freshwater,No,2,0,No, ,44.9661,-70.7685
+523625.358719251,5024011.7376532,37,40,South Branch Lake,Seboeis Plt,Penobscot,DACF,State,Hard,10',40',11%,TR,Freshwater,No,12,0,Seasonal, ,45.36923,-68.6983
+504316.468966407,4975141.44134992,38,41,Kenduskeag Stream,Kenduskeag,Penobscot,KENDUSKEAG,Local,Carry-In, , , ,CI,Freshwater,No,0,6,No, ,44.9297,-68.9453
+422326.181684803,4906776.05355031,39,42,Maranacook Lake,Winthrop,Kennebec,WINTHROP,Local,Hard,20', ,10%,TR,Freshwater,Yes,8,16,Yes, ,44.3101,-69.9739
+589118.592020405,4932946.52343718,40,43,Narraguagus River,Milbridge,Washington,MILBRIDGE,Local,Hard,20',128',14%,TR,All-Tide Ramp,Yes,8,8,No, ,44.54435,-67.87813
+428252.955008151,4873153.05637354,41,44,Cathance River,Bowdoinham,Sagadahoc,BOWDOINHAM,Local,Hard,20',100',11%,TR,All-Tide Ramp,Yes,6,0,Seasonal,Barrier Free,44.00803,-69.89501
+354110.773370634,4957085.97629358,42,45,Richardson Lake,Township C,Oxford,DACF,State,Hard,20',131',11.4%,TR,Freshwater,Yes,17,0,Yes, ,44.7523,-70.8431
+516729.011946782,4971631.51780899,43,46,Pushaw Lake,Orono,Penobscot,ORONO,Local,Hard,20',41',14%,TR,Freshwater,Yes,8,0,Yes, ,44.89792,-68.78812
+353776.271852933,4774741.16368595,44,47,Piscataqua River,Eliot,York,DACF,State,Hard,20',103',13%,TR,All-Tide Ramp,Yes,25,0,Yes,Barrier Free,43.1113,-70.7972
+429980.856852948,4861938.78917731,45,48,New Meadows River,Brunswick,Cumberland,BRUNSWICK,Local,Hard,20',120',14%,TR,All-Tide Ramp,Yes,25,0,Yes,Barrier Free,43.90724,-69.87198
+540936.537865946,5228863.99997329,46,49,Black Lake,Fort Kent,Aroostook,DACF,State,Hard,20',32',12%,TR,Freshwater,Yes,13,8,No, ,47.212,-68.4594
+535387.099535445,5181286.76866854,47,50,Portage Lake,Portage,Aroostook,PORTAGE,Local,Hard,20',52',10%,TR,Freshwater,Yes,10,0,Yes,Barrier Free,46.7842,-68.5364
+622849.449605019,5047586.67957269,48,51,Spednik Lake,Vanceboro,Washington,DACF,State,Hard,20',53', ,TR,Freshwater,Yes,7,0,No,Fully Accessible,45.57098,-67.42558
+354211.713273058,4986180.87596509,49,52,Cupsuptic River,T4 R3 WBKP,Oxford,DACF,State,Hard,10',57',14%,TR,Freshwater,Yes,10,0,Yes,Fully Accessible,45.0141,-70.8502
+437190.967923945,4903950.4113128,50,53,Kennebec River,Chelsea,Kennebec,CHELSEA,Local,Hard,16',30', ,TR,All-Tide Ramp,No,3,9,No, ,44.2861,-69.7872
+382515.576075703,4867671.48572144,51,54,Crescent Lake,Raymond,Cumberland,RAYMOND,Local,Hard,10',88',11%,TR,Freshwater,No,0,0,No, ,43.9528,-70.4642
+535938.486350661,5051356.18626115,52,55,Penobscot River,Medway,Penobscot,MEDWAY,Local,Hard,16', ,20%,TR,Freshwater,Yes,8,0,No,Fully Accessible,45.61483,-68.53906
+514359.484315567,4948633.63617514,53,56,Penobscot River,Orrington,Penobscot,DACF,State,Hard,20',102',11%,TR,Part-Tide Ramp,No,10,0,No, ,44.69094,-68.81878
+455919.902715009,5046283.0616516,54,57,Moosehead Lake,Beaver Cove Plt,Piscataquis,DACF,State,Hard,40',65',12%,TR,Freshwater,Yes,34,0,Yes, ,45.5687,-69.5649
+494092.943702939,4892607.85409436,55,58,Rockport Harbor,Rockport,Knox,ROCKPORT,Local,Hard,20',125',12%,TR,All-Tide Ramp,Yes,8,10,No, ,44.18667,-69.07391
+415194.027698465,4840479.06250397,56,59,Casco Bay,Harpswell,Cumberland,DACF,State,Landing Facility, , , ,LF,All-Tide Ramp,Yes,0,0,Yes, ,43.7125,-70.0527
+425206.451162005,4895858.1069476,57,62,Woodbury Pond,Litchfield,Kennebec,DACF,State,Hard,20',36',13%,TR,Freshwater,Yes,11,0,Seasonal,Fully Accessible,44.21212,-69.93623
+416498.063312939,4923189.77005284,58,63,Basin Pond,Fayette,Kennebec,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,6,No, ,44.4572,-70.0496
+416433.42712528,4929300.87755944,59,64,Egypt Pond,Chesterville,Franklin,DACF,State,Carry-In, , , ,CI,Freshwater,No,4,0,No, ,44.5122,-70.0514
+565890.11980476,5069980.48057759,60,65,Wytopitlock Lake,Glenwood Plt,Aroostook,DACF,State,Gravel, , , ,TR,Freshwater,Yes,10,0,Yes, ,45.78025,-68.15241
+456972.802382003,5007235.16053012,61,66,Whetstone Pond,Abbot,Piscataquis,ABBOT,Local,Hard, , , ,TR,Freshwater,No,0,0,No, ,45.2173,-69.548
+434748.601185849,4862663.27635266,62,67,Kennebec River,Bath,Sagadahoc,BATH,Local,Landing Facility, , , ,LF,All-Tide Ramp,Yes,0,26,Yes, ,43.9142,-69.8127
+345516.318833404,4872854.2816706,63,68,Lovewell Pond,Fryeburg,Oxford,DIFW,State,Gravel,10', , ,TR,Freshwater,No,10,0,Seasonal, ,43.9926,-70.9266
+369317.065716766,4913832.00009331,64,70,Bryant Pond,Woodstock,Oxford,WOODSTOCK,Local,Hard,10',60',9%,TR,Freshwater,Yes,6,0,No, ,44.366,-70.6401
+373779.776035492,4863732.33006689,65,71,Sebago Lake,Casco,Cumberland,DACF,State,Hard,30',53',16%,TR,Freshwater,Yes,68,7,Yes,Fully Accessible,43.9159,-70.5721
+648819.791473093,4993901.21898144,66,72,Saint Croix River,Robbinston,Washington,DACF,State,Hard,20',232',12.4%,TR,All-Tide Ramp,Yes,9,0,Yes,Barrier Free,45.08293,-67.10906
+611615.538351077,4931899.00884286,67,74,Chandler Bay,Jonesport,Washington,DACF,State,Hard,20',150',12%,TR,All-Tide Ramp,Yes,10,18,Seasonal,Fully Accessible,44.53179,-67.59523
+425707.128002443,4973737.92023142,68,75,Embden Pond,Embden,Somerset,EMBDEN,Local,Hard,20',60',13.5%,TR,Freshwater,Yes,15,0,Seasonal,Fully Accessible,44.9132,-69.9412
+594544.350784423,5058098.66907677,69,76,Grand Lake,Danforth,Washington,DANFORTH,Local,Hard,20',30',12%,TR,Freshwater,No,8,0,Yes, ,45.67,-67.7862
+555734.530287461,4922237.31297234,70,77,Frenchman Bay,Lamoine,Hancock,DACF,State,Hard,20',125',13%,TR,All-Tide Ramp,Yes,13,18,Yes,Fully Accessible,44.4513,-68.2995
+472100.936443301,4915740.37591575,71,78,Lake St George,Liberty,Waldo,DACF,State,Hard,20',53',13%,TR,Freshwater,Yes,15,0,No,Fully Accessible,44.39442,-69.35031
+446071.431633278,4957447.95516442,72,79,Kennebec River,Skowhegan,Somerset,SOMERSET WOODS TRUSTEES,State,Hard,20',47',14%,TR,Freshwater,No,15,0,Seasonal,Fully Accessible,44.7684,-69.6815
+422758.437643348,4898783.63529094,73,80,Cobbosseecontee Lake,Monmouth,Kennebec,MONMOUTH,Local,Hard,26',40',12%,TR,Freshwater,Yes,30,0,Seasonal,Fully Accessible,44.2382,-69.9673
+401954.816974335,5052566.37875479,74,81,Wood Pond,Jackman,Somerset,JACKMAN,Local,Hard, , , ,TR,Freshwater,Yes,0,0,No, ,45.61973,-70.25762
+516577.905100554,4935112.64062927,75,82,Penobscot River,Verona,Hancock,DACF,State,Hard,20',100',13%,TR,All-Tide Ramp,No,22,0,No,Fully Accessible,44.56917,-68.79122
+419290.863508181,4922543.51570685,76,84,Echo Lake,Mount Vernon,Kennebec,DACF,State,Hard,20',42',14%,TR,Freshwater,Yes,12,0,Yes,Fully Accessible,44.4517,-70.0144
+518182.184297149,4960332.55512914,77,85,Penobscot River,Bangor,Penobscot,BANGOR,Local,Landing Facility, , , ,LF,All-Tide Ramp,Yes,0,0,Yes, ,44.79617,-68.77012
+385923.906926019,4947987.86081338,78,86,Webb Lake,Weld,Franklin,DACF,State,Hard,30',40',17%,TR,Freshwater,Yes,6,0,No,Fully Accessible,44.6762,-70.4393
+348950.445360235,4868652.11273335,79,87,Saco River,Brownfield,Oxford,DACF,State,Carry-In, ,20',16%,CI,Freshwater,No,5,31,Yes, ,43.9555,-70.8826
+438440.676334412,4907015.56021586,80,88,Kennebec River,Augusta,Kennebec,AUGUSTA,Local,Hard,20',60',14.5%,TR,All-Tide Ramp,Yes,18,0,Yes, ,44.3138,-69.7719
+510732.162604768,4937522.96985239,81,89,Penobscot River,Frankfort,Waldo,FRANKFORT,Local,Hard,20',160',13%,TR,All-Tide Ramp,No,0,0,No, ,44.59098,-68.86479
+427481.143090455,4991593.82463558,82,90,Wyman Lake,Pleasant Ridge Plt,Somerset,DACF,State,Hard,12', ,14%,TR,Freshwater,Yes,0,0,No,Fully Accessible,45.0741,-69.9213
+532977.291582868,4917750.15664028,83,91,Blue Hill Harbor,Blue Hill,Hancock,BLUE HILL,Local,Hard,10',60', ,TR,Part-Tide Ramp,No,12,4,No, ,44.4123,-68.5858
+588098.840626521,5193282.71667498,84,92,Trafton Lake,Limestone,Aroostook,LIMESTONE,Local,Hard,20',36',14%,TR,Freshwater,Yes,14,0,No, ,46.88725,-67.84362
+550749.749723283,4911465.96830249,85,93,Long Pond,Mount Desert,Hancock,MOUNT DESERT,Local,Hard,10',41',10%,TR,Freshwater,No,5,0,Yes, ,44.3547,-68.3632
+543802.480357777,4947628.75024529,86,95,Beech Hill Pond,Otis,Hancock,OTIS,Local,Hard,10',54',13%,TR,Freshwater,Yes,10,6,No, ,44.6807,-68.4473
+431415.953926038,4944156.10604245,87,96,North Pond,Smithfield,Somerset,DACF,State,Hard,10',20',13%,TR,Freshwater,No,0,0,No, ,44.6475,-69.8649
+547197.088077906,4903463.79013463,88,97,Seal Cove,Tremont,Hancock,TREMONT,Local,Hard,10',229',10%,TR,All-Tide Ramp,No,0,9,Yes, ,44.2829,-68.4085
+393145.557095872,4824687.31604376,89,98,Nonesuch River,Scarborough,Cumberland,DACF,State,Hard,20',69',15%,TR,Part-Tide Ramp,Yes,10,0,Yes,Fully Accessbile,43.5675,-70.3232
+512751.855195914,5064118.03399579,90,99,Millinocket Lake,T1 R9 WELS,Piscataquis,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,10',43',13%,TR,Freshwater,Yes,14,0,No, ,45.73051,-68.83611
+381949.076955164,4817298.23222762,91,100,Saco River,Saco,York,SACO,Local,Hard,10',50',13%,TR,Freshwater,Yes,6,3,No, ,43.4993,-70.4602
+513154.412143301,4876994.07879732,92,102,Carvers Harbor,Vinalhaven,Knox,VINALHAVEN,Local,Hard,10',75',15%,TR,All-Tide Ramp,Yes,0,0,No, ,44.046,-68.8358
+534248.449462218,5105241.54105454,93,103,Lower Shin Pond,Mount Chase Plt,Penobscot,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,46.0999,-68.5569
+553574.939395966,5021320.89417496,94,104,Mattakeunk (Silver) Lake,Lee,Penobscot,LEE,Local,Hard,10',36',12%,TR,Freshwater,Yes,8,0,Yes,Barrier Free,45.34336,-68.31615
+429893.039003137,4961614.3943151,95,105,Kennebec River,Madison,Somerset,MADISON,Local,Hard,10',51',14%,TR,Freshwater,Yes,14,0,No, ,44.8045,-69.8865
+421778.698518541,4916336.40361701,96,106,Torsey Pond,Readfield,Kennebec,DACF,State,Gravel,10',35',11%,TR,Freshwater,No,6,0,No, ,44.3961,-69.9822
+478329.090710323,4965301.09032118,97,107,Sebasticook Lake,Newport,Penobscot,DACF,State,Hard,20',34',12%,TR,Freshwater,Yes,11,0,Yes,Fully Accessible,44.8408,-69.2742
+408367.619068546,4962507.3460316,98,108,Porter Lake,Strong,Franklin,STRONG,Local,Hard,10',30',9.5%,TR,Freshwater,Yes,10,8,No, ,44.8101,-70.1588
+371414.201876159,4897622.74716196,99,109,Little Pennesseewassee Pond,Norway,Oxford,NORWAY,Local,Carry-In, , , ,CI,Freshwater,No,6,6,No, ,44.2205,-70.6098
+460656.972082212,4974349.94182113,100,110,Great Moose Lake,Hartland,Somerset,DACF,State,Hard,20',50',14%,TR,Freshwater,Yes,6,0,Yes,Barrier Free,44.9215,-69.4985
+484815.184250967,4916872.45892913,101,111,Quantabacook Pond,Searsmont,Waldo,DACF,State,Carry-In,12', , ,CI,Freshwater,No,3,0,No, ,44.40499,-69.1907
+344910.43933011,4977485.74969725,102,112,Aziscohos Lake,Lincoln Plt,Oxford,SEVEN ISLAND CO,Local,Hard,20',111',13%,TR,Freshwater,Yes,15,10,No, ,44.9339,-70.9655
+378114.623645468,4910717.26357485,103,113,Moose Pond,West Paris,Oxford,WEST PARIS,Local,Hard,10',50',14%,TR,Freshwater,No,5,0,No, ,44.3395,-70.529
+347527.096065686,4892122.14331877,104,114,Kezar Lake,Lovell,Oxford,LOVELL,Local,Hard,16',50',10%,TR,Freshwater,Yes,10,10,Seasonal, ,44.1664,-70.9071
+584126.119655797,5104873.98735627,105,115,Nickerson Lake,Linneus,Aroostook,DACF,State,Hard,10',38',13%,TR,Freshwater,Yes,10,0,Seasonal,Barrier Free,46.09227,-67.91174
+414686.54443582,4923089.95028102,106,116,Tilton Pond,Fayette,Kennebec,FAYETTE,Local,Carry-In,10',30',16%,CI,Freshwater,No,1,3,No, ,44.45609,-70.07235
+468898.306939126,4902464.51161858,107,117,Washington Pond,Washington,Knox,WASHINGTON,Local,Carry-In, , , ,CI,Freshwater,No,0,6,No, ,44.27477,-69.38973
+440012.402483796,4966244.60610341,108,118,Wesserunsett Lake,Madison,Somerset,MADISON,Local,Hard,10',30',10%,TR,Freshwater,Yes,6,0,No, ,44.8471,-69.7591
+390952.408526795,4845219.08876506,109,120,Highland Lake,Falmouth,Cumberland,DACF,State,Carry-In, , , ,CI,Freshwater,No,5,0,No, ,43.752,-70.3545
+343997.396713697,4880891.49092381,110,121,Saco River,Fryeburg,Oxford,FRYEBURG,Local,Carry-In, , , ,CI,Freshwater,No,10,64,Yes, ,44.0646,-70.9479
+477967.591609449,4894480.39855864,111,122,Seven Tree Pond,Union,Knox,UNION,Local,Hard,10',36', ,TR,Freshwater,No,10,0,Yes, ,44.20322,-69.27575
+546001.738928793,4931447.80000593,112,123,Union River,Ellsworth,Hancock,ELLSWORTH,Local,Hard,20',155',12%,TR,All-Tide Ramp,Yes,10,16,Yes,Barrier Free,44.5349,-68.421
+434868.908658103,4864283.82389207,113,124,Kennebec River,Bath,Sagadahoc,BATH,Local,Hard,20',90',14%,TR,All-Tide Ramp,Yes,24,0,Yes,Barrier Free,43.9288,-69.8114
+588849.5457409,5062345.41439033,114,125,East Grand Lake,Weston,Aroostook,WESTON,Local,Hard,10',69', ,TR,Freshwater,No,0,0,No, ,45.70897,-67.85852
+511445.864745523,4923930.40810656,115,126,Stockton Harbor,Stockton Springs,Waldo,STOCKTON SPRINGS,Local,Hard,20',160',8%,TR,All-Tide Ramp,Yes,14,0,No, ,44.4686,-68.8561
+481151.281496958,5010816.52787791,116,127,Sebec Lake,Dover-Foxcroft,Piscataquis,DOVER-FOXCROFT,Local,Hard,35',40',15%,TR,Freshwater,Yes,38,12,Seasonal, ,45.2506,-69.2402
+557236.141208501,4922494.73126602,117,128,Frenchman Bay,Lamoine,Hancock,LAMOINE,Local,Hard,20',240',8%,TR,All-Tide Ramp,No,6,12,Yes, ,44.4535,-68.2806
+417048.527503971,4898820.05257166,118,129,Cochnewagon Lake,Monmouth,Kennebec,MONMOUTH,Local,Hard,10',45',12%,TR,Freshwater,Yes,8,0,Yes, ,44.2379,-70.0388
+533695.570608199,5021001.22725256,119,130,Penobscot River,Lincoln,Penobscot,LINCOLN,Local,Hard,20',90',13%,TR,Freshwater,Yes,10,0,Seasonal, ,45.34172,-68.56991
+521670.726210967,4925167.18564037,120,131,Pierce Pond,Penobscot,Hancock,PENOBSCOT,Local,Hard,10',30',10%,TR,Freshwater,No,0,0,No, ,44.4795,-68.7275
+514865.492662763,4924203.90923066,121,132,Penobscot River,Stockton Springs,Waldo,DACF,State,Landing Facility, , , ,LF,All-Tide Ramp,Yes,0,22,No, ,44.471,-68.8131
+577055.037445549,5105473.59419007,122,133,Drews Lake,New Limerick,Aroostook,DACF,State,Hard,10',74',9.5%,TR,Freshwater,No,5,0,Seasonal,Barrier Free,46.0985,-68.0031
+516063.033200621,5043027.7229116,123,134,Cedar Lake,TA R8 & R9,Penobscot,KATAHDIN FOREST,Local,Gravel,10',25',9.4%,TR,Freshwater,No,3,0,No, ,45.54061,-68.79425
+373804.757496793,4897276.31874459,124,135,Pennesseewassee Lake,Norway,Oxford,NORWAY,Local,Hard,10',30',9%,TR,Freshwater,Yes,0,0,Yes,Fully Accessible,44.2178,-70.5798
+421760.998183298,4855857.84495865,125,136,Middle Bay,Brunswick,Cumberland,BRUNSWICK,Local,Hard,10',90',15%,CI,Part-Tide Ramp,No,0,0,No, ,43.85167,-69.97344
+481839.076795973,4898340.55234889,126,137,Alford Lake,Hope,Knox,KNOX COUNTY F&G,Local,Hard,10',30',13%,TR,Freshwater,No,0,0,No,Fully Accessible,44.23808,-69.22743
+458268.109826826,5007193.17034564,127,138,Johnson Pond,Abbot,Piscataquis,ABBOT,Local,Hard,10',44', ,TR,Freshwater,No,8,0,Yes, ,45.217,-69.5315
+499697.542489758,4919483.95001371,128,139,Belfast Bay,Belfast,Waldo,BELFAST,Local,Hard,20',130',12%,TR,All-Tide Ramp,Yes,18,7,No, ,44.42866,-69.0038
+438504.355256868,4897650.65215647,129,140,Kennebec River,Gardiner,Kennebec,GARDINER,Local,Hard,20',140',14%,TR,All-Tide Ramp,Yes,10,40,No,Fully Accessible,44.2295,-69.77
+399890.447509862,4836048.56144278,130,141,Casco Bay,Portland,Cumberland,PORTLAND,Local,Hard,20',180',7.5%,TR,Part-Tide Ramp,Yes,45,0,Yes, ,43.67071,-70.2418
+560559.9826961,4949063.92886225,131,142,Molasses Pond,Eastbrook,Hancock,EASTBROOK,Local,Hard,20',36',15%,TR,Freshwater,Yes,0,0,No, ,44.6924,-68.2357
+416731.742394686,4902801.1329048,132,143,Wilson Pond,Monmouth,Kennebec,MONMOUTH,Local,Hard,10',45',13%,TR,Freshwater,Yes,0,0,No, ,44.2737,-70.0434
+400298.969901971,4834242.84788559,133,144,Fore River,South Portland,Cumberland,SOUTH PORTLAND,Local,Hard,2-20',156',13%,TR,All-Tide Ramp,Yes,40,0,Yes,Barrier Free,43.65451,-70.2364
+527076.452458582,4989445.54298677,134,145,Penobscot River,Greenbush,Penobscot,GREENBUSH,Local,Hard,16',130',12%,TR,Freshwater,No,5,0,No, ,45.05796,-68.65611
+611719.14545341,5008830.58645713,135,146,Lewy Lake,Princeton,Washington,PRINCETON,Local,Hard,26',36', ,TR,Freshwater,Yes,10,0,No, ,45.22411,-67.57696
+575031.239927065,5170122.10935953,136,148,Presque Isle Stream,Presque Isle,Aroostook,PRESQUE ISLE,Local,Hard,42',104',10%,TR,Freshwater,No,0,0,No, ,46.68046,-68.01891
+437437.332322788,4951738.1356104,137,149,Kennebec River,Norridgewock,Somerset,NORRIDGEWOCK,Local,Hard,20',90',11%,TR,Freshwater,Yes,8,0,Yes, ,44.7163,-69.7899
+540057.101451144,4943117.7079935,138,150,Green Lake,Ellsworth,Hancock,ELLSWORTH,Local,Hard,10',35', ,TR,Freshwater,No,0,0,Yes, ,44.64031,-68.49491
+465517.474596229,4913901.29721009,139,151,Sheepscot Pond,Palermo,Waldo,SHEEPSCOT LK. F&G,State,Hard,10',35',13%,TR,Freshwater,Yes,12,5,Seasonal,Barrier Free,44.37758,-69.43285
+629732.914509255,4957255.84789553,140,152,Gardner Lake,East Machias,Washington,EAST MACHIAS,Local,Hard,26',48',13%,TR,Freshwater,Yes,8,0,Yes,Fully Accessible,44.75694,-67.36088
+646337.341683077,4968769.32893116,141,153,Cobscook Bay,Edmunds Twp,Washington,BPL-Boating,State,Hard,20',150',10%,TR,All-Tide Ramp,Yes,6,0,Yes,Barrier Free,44.85733,-67.14788
+544226.210365759,4937811.68242855,142,154,Graham Lake,Ellsworth,Hancock,BLACK BEAR HYDRO PARTNERS LLC,Local,Hard,14',80',13%,TR,Freshwater,No,4,0,No, ,44.5923,-68.4428
+402011.902188995,4937679.71908871,143,155,Wilson Pond,Wilton,Franklin,WILTON,Local,Hard,10',70',13%,TR,Freshwater,Yes,7,6,No, ,44.5858,-70.2344
+534384.67361832,5010544.11493121,144,156,Cold Stream Pond,Enfield,Penobscot,ENFIELD,Local,Hard,10',38',13%,TR,Freshwater,Yes,0,0,Yes, ,45.24756,-68.56184
+451498.168551612,5034538.74056367,145,158,Moosehead Lake,Greenville,Piscataquis,GREENVILLE,Local,Hard,20',42',14%,TR,Freshwater,Yes,24,8,Yes, ,45.4627,-69.6204
+559592.635312869,4941044.2135719,146,159,Georges Pond,Franklin,Hancock,FRANKLIN,Local,Hard,10',21',13%,TR,Freshwater,No,0,0,No, ,44.62029,-68.24884
+544202.691896478,5028626.43599061,147,160,Long Pond,Lincoln,Penobscot,LINCOLN,Local,Hard,10',30',12%,TR,Freshwater,Yes,10,0,No, ,45.40977,-68.43512
+365301.854807041,4977124.02945643,148,161,Rangeley Lake,Rangeley,Franklin,DACF,State,Hard,20',52',14%,TR,Freshwater,Yes,36,0,Yes,Fully Accessible,44.9348,-70.7071
+573548.163045935,5166985.35163032,149,162,Arnold Brook Lake,Presque Isle,Aroostook,PRESQUE ISLE,Local,Hard,20',50',13%,TR,Freshwater,No,6,5,No, ,46.6524,-68.0388
+523383.031108953,4922262.86426641,150,163,Northern Bay,Penobscot,Hancock,PENOBSCOT,Local,Hard,10',75',12%,TR,Part-Tide Ramp,No,0,0,No, ,44.4533,-68.7061
+370197.576098541,4980312.36121155,151,164,Rangeley Lake,Rangeley,Franklin,RANGELEY,Local,Hard,26',30',13%,TR,Freshwater,Yes,6,0,No,Fully Accessible,44.9644,-70.6459
+421789.998765154,4891230.02126451,152,165,Buker Pond,Litchfield,Kennebec,LITCHFIELD,Local,Carry-In/Hard,10',45',14%,CI,Freshwater,No,0,0,No, ,44.1701,-69.9783
+512531.246771212,5063936.48983582,153,166,Ambajejus Lake,T1 R9 WELS,Piscataquis,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,20',110',14%,TR,Freshwater,Yes,20,15,No, ,45.72888,-68.83895
+364658.803039728,4852856.46534857,154,167,Sand Pond,Baldwin,Cumberland,BALDWIN,Local,Hard,10',24',10%,TR,Freshwater,No,0,0,No, ,43.8164,-70.6829
+576108.925220508,5162789.52683451,155,169,Echo Lake,Presque Isle,Aroostook,DACF,State,Hard,10',30',14%,TR,Freshwater,Yes,0,0,Yes, ,46.61436,-68.00603
+401697.424187307,4888666.85187363,156,170,Lake Auburn,Auburn,Androscoggin,AUBURN,Local,Hard,10',27',13%,TR,Freshwater,Yes,30,0,Seasonal,Fully Accessible,44.1446,-70.2291
+380512.964778894,4817490.22705275,157,171,Saco River,Biddeford,York,BIDDEFORD,Local,Hard,20',72',14%,TR,Freshwater,Yes,15,0,Yes, ,43.5008,-70.478
+391544.61231531,4877284.14998496,158,172,Lower Range Pond,Poland,Androscoggin,DACF,State,Hard,10',57',8%,TR,Freshwater,No,0,0,Yes, ,44.04071,-70.35367
+491610.819970646,4882151.0280274,159,173,Rockland Harbor,Rockland,Knox,ROCKLAND,Local,Hard,48',140',12%,TR,All-Tide Ramp,Yes,41,0,Seasonal, ,44.0925,-69.1048
+411505.950052091,4886372.42949143,160,174,Sabattus Pond,Sabattus,Androscoggin,SABATTUS,Local,Hard,20',84',12%,TR,Freshwater,Yes,13,20,Yes, ,44.1252,-70.1061
+623204.00303911,5005161.65154541,161,175,Saint Croix River,Baileyville,Washington,DOMTAR,Local,Hard,10',42',14%,TR,Freshwater,No,8,0,No,Barrier Free,45.18918,-67.43163
+364579.792621108,4917562.32938877,162,177,South Pond,Greenwood,Oxford,GREENWOOD,Local,Hard,10',33',13%,TR,Freshwater,No,6,4,No, ,44.3987,-70.7005
+516072.575259591,4956908.89136406,163,178,Penobscot River,Hampden,Penobscot,HAMPDEN,Local,Hard,50',200',15%,TR,All-Tide Ramp,Yes,43,24,Yes, ,44.7654,-68.7969
+561224.70124042,5210139.96355004,164,179,Madawaska Lake,T16 R4 WELS,Aroostook,CSS Development,State,Hard,12',88',15%,TR,Freshwater,Yes,8,0,No,Fully Accessible,47.04195,-68.19405
+458209.373812762,4858664.23982536,165,180,Pemaquid River,Bristol,Lincoln,DACF,State,Hard,20',44',13%,TR,Part-Tide Ramp,No,22,16,No, ,43.8799,-69.5202
+470307.342333094,4876359.10621367,166,181,Medomak River,Waldoboro,Lincoln,WALDOBORO,Local,Hard,20',265',10%,TR,Part-Tide Ramp,No,0,0,No, ,44.0398,-69.3706
+429211.347260911,4888402.12973027,167,182,Pleasant Pond,Litchfield,Kennebec,LITCHFIELD,Local,Hard,10',70',12%,TR,Freshwater,No,19,0,No, ,44.1454,-69.8851
+350945.386450673,4845893.31186141,168,183,Long Pond,Parsonsfield,York,PARSONSFIELD,Local,Hard,10', , ,TR,Freshwater,No,0,0,No, ,43.7511,-70.8514
+414301.583864239,4951970.7429444,169,184,Clearwater Pond,Industry,Franklin,INDUSTRY,Local,Hard,10',35',13%,TR,Freshwater,No,4,4,No, ,44.716,-70.082
+524136.11219392,4963376.99121462,170,185,Penobscot River,Eddington,Penobscot,EDDINGTON SAL. CL.,Local,Carry-In, , , ,CI,Freshwater,No,0,12,Yes, ,44.8234,-68.6947
+390620.114106652,4864155.28518555,171,186,Crystal Lake,Gray,Cumberland,GRAY,Local,Hard,12',81',11%,TR,Freshwater,No,0,0,No, ,43.9224,-70.3625
+444140.415514655,4919716.76648144,172,187,Kennebec River,Sidney,Kennebec,SIDNEY,Local,Hard,20',24',13%,TR,Freshwater,No,8,6,No, ,44.4286,-69.7018
+552381.565529009,5215652.29260163,173,188,Cross Lake,T16 R5 WELS,Aroostook,IRVING P&P CO,Local,Gravel, , , ,TR,Freshwater,Yes,20,10,Yes, ,47.09231,-68.30981
+503799.312395524,5073059.87676426,174,190,WB Penobscot River,T2 R10 WELS,Piscataquis,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,Yes, ,45.8111,-68.9511
+530111.294140555,5003666.73636516,175,191,Penobscot River,Passadumkeag,Penobscot,PASSADUMKEAG,Local,Hard,10',73',13%,TR,Freshwater,No,4,0,No, ,45.18585,-68.61671
+476294.590426365,4914340.87905721,176,192,Stevens Pond,Liberty,Waldo,LIBERTY,Local,Hard,10',50',13%,TR,Freshwater,No,4,4,No, ,44.38197,-69.29759
+365290.259639786,4885778.10387679,177,193,Long Lake,Harrison,Cumberland,HARRISON,Local,Hard,10', , ,TR,Freshwater,Yes,0,0,No, ,44.1128,-70.6834
+538374.760460156,4930548.44651691,178,194,Lower Patten Pond,Surry,Hancock,SURRY,Local,Gravel, , , ,TR,Freshwater,No,0,12,No, ,44.52725,-68.51706
+580977.551979755,5223365.95682053,179,195,St John River,Van Buren,Aroostook,VAN BUREN,Local,Hard,18',65',13%,TR,Freshwater,No,16,0,No, ,47.15882,-67.93169
+637071.559191676,4987176.85320343,180,196,Round Lake,Charlotte,Washington,CALAIS  R&G,Local,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.0248,-67.2601
+349446.320597649,4974370.8772267,181,197,Upper Richardson Lake,Richardsontown,Oxford,DACF,State,Hard,20',78',14%,TR,Freshwater,Yes,20,0,Yes,Fully Accessible,44.90685,-70.90712
+363394.41927243,4903529.85956106,182,198,Hutchinson Pond,Albany Twp,Oxford,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.2722,-70.7117
+490401.209852037,4887050.87691222,183,199,Chickawaukie Pond,Rockland,Knox,ROCKLAND,Local,Hard,10',45',9%,TR,Freshwater,Yes,6,0,No, ,44.1366,-69.12
+435682.948597106,4857988.93394859,184,200,Kennebec River,Phippsburg,Sagadahoc,DACF,State,Hard,20',150',14%,TR,All-Tide Ramp,Yes,30,0,Seasonal,Barrier Free,43.8722,-69.8005
+575990.654199068,5189591.17737565,185,201,Aroostook River,Caribou,Aroostook,MMAR,Local,Carry-In,4', , ,CI,Freshwater,No,6,0,No, ,46.85553,-68.00314
+494898.86738531,5077249.41570637,186,202,WB Penobscot River,T2 R10 WELS,Piscataquis,DACF,State,Hard, , , ,TR,Freshwater,No,12,5,Yes, ,45.8488,-69.0657
+591121.929317188,4949378.59251601,187,203,Pleasant River,Columbia,Washington,WORCESTER,Local,Carry-In, , , ,CI,Freshwater,No,0,8,No, ,44.692,-67.85
+559104.455541611,5096707.56020682,188,204,Mattawamkeag Lake,Island Falls,Aroostook,ISLAND FALLS,Local,Hard,10',60',14%,TR,Freshwater,Yes,4,0,No,Fully Accessible,46.0214,-68.2364
+365903.950011773,4885643.34873732,189,205,Crystal Lake,Harrison,Cumberland,HARRISON,Local,Hard,10',30',13%,TR,Freshwater,No,6,0,No, ,44.1117,-70.6757
+378828.610038536,4863127.06144167,190,206,Thomas Pond,Raymond,Cumberland,DIFW,State,Carry-In,10',15', ,CI,Freshwater,No,3,2,No, ,43.9113,-70.5091
+585891.093762372,4955048.60154234,191,207,Pleasant River,T18 MD,Washington,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,8,No, ,44.74368,-67.91505
+572885.57807573,5000119.68537632,192,208,Duck Lake,T4 ND,Hancock,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,Yes, ,45.1508,-68.0728
+366761.970273456,5023942.93087366,193,209,Natanis Pond,Chain of Ponds Twp,Franklin,DACF,State,Hard, , , ,TR,Freshwater,No,0,0,No,Barrier Free,45.35634,-70.70109
+571988.764344099,4993221.02029432,194,210,Gassabias Lake,T41 MD,Hancock,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.0888,-68.0852
+573761.804579354,5003196.31008186,195,211,Middle Unknown Lake,T4 ND,Hancock,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.1784,-68.0612
+573769.661615271,5003196.40140961,196,212,Lower Unknown Lake,T4 ND,Hancock,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.1784,-68.0611
+623433.415145656,4968465.63043476,197,213,Rocky Lake,T18 ED,Washington,DACF,State,Gravel, , , ,TR,Freshwater,No,4,0,No, ,44.85893,-67.43772
+508815.13337874,5038443.88978033,198,214,Seboeis Lake,T4 R9 NWP,Piscataquis,DACF,State,Hard,10', , ,TR,Freshwater,No,0,0,No, ,45.49948,-68.88717
+519709.466582694,5119655.50517645,199,215,Scraggly Lake,T7 R8 WELS,Penobscot,DACF,State,Gravel, , ,6%,TR,Freshwater,No,0,0,No, ,46.2302,-68.7444
+388698.967575994,5049928.96160217,200,216,Holeb Pond,T6 R1 NBKP,Somerset,DACF,State,Gravel,20',60',12%,TR,Freshwater,No,2,6,Yes, ,45.594,-70.427
+401698.79311185,5049077.70953855,201,217,Attean Pond,T5 R1 NBKP,Somerset,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.5883,-70.2602
+623515.411314584,4977694.07092036,202,218,Cathance Lake,NO. 14 TWP,Washington,DIFW,State,Hard, , , ,TR,Freshwater,Yes,15,0,No, ,44.94196,-67.43443
+384960.800296032,4857785.02750606,203,219,Little Sebago Lake,Windham,Cumberland,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,43.8642,-70.4316
+341219.320086521,4878001.58547182,204,220,Saco River,Fryeburg,Oxford,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,99,Yes, ,44.038,-70.9817
+376053.540054385,4930274.89166064,205,221,Androscoggin River,Rumford,Oxford,RUMFORD,Local,Hard,10',65',13%,TR,Freshwater,No,8,0,No, ,44.51516,-70.55952
+554982.975714573,4902032.72109677,206,222,Southwest Harbor,Southwest Harbor,Hancock,SOUTHWEST HARBOR,Local,Hard,20',185',14%,TR,All-Tide Ramp,Yes,15,10,Yes, ,44.26947,-68.31108
+421883.183434327,4930332.87966628,207,223,Flying Pond,Mount Vernon,Kennebec,DOT,State,Hard,10',48',13%,TR,Freshwater,No,6,0,No, ,44.5221,-69.983
+470196.497883264,5024101.2438995,208,225,Lake Onawa,Elliottsville Twp,Piscataquis,DIFW,State,Hard,10',41',13%,TR,Freshwater,No,16,0,No, ,45.3698,-69.3806
+469861.596448226,5162356.07297708,209,226,Umsaskis Lake,T11 R13 WELS,Aroostook,DACF,State,Carry-In, , , ,CI,Freshwater,No,10,10,Yes, ,46.6141,-69.3936
+483943.663606929,5113022.58438273,210,227,Chamberlain Lake,T6 R11 WELS,Piscataquis,DACF,State,Hard,10',70',11%,TR,Freshwater,Yes,10,0,Yes, ,46.1706,-69.208
+482793.709569005,4906082.04998881,211,228,St. George River,Appleton,Knox,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,10,No, ,44.3078,-69.21573
+456196.930177023,5082224.21436656,212,229,Lobster Stream,T3 R15 WELS,Piscataquis,DACF,State,Gravel,20', ,6%,TR,Freshwater,No,12,12,Yes, ,45.8922,-69.5646
+415963.968743968,4871350.51764125,213,230,Androscoggin River,Topsham,Sagadahoc,TOPSHAM HYDRO,Local,Hard, , , ,TR,Freshwater,No,0,0,No,Barrier Free,43.9905,-70.048
+561286.318300169,5098373.41929553,214,231,Pleasant Lake,Island Falls,Aroostook,ISLAND FALLS,Local,Hard,10', , ,TR,Freshwater,Yes,0,0,No, ,46.0362,-68.208
+459354.186592335,4925213.67115622,215,232,China Lake,China,Kennebec,CHINA,Local,Hard,20',60',13.5%,TR,Freshwater,Yes,8,0,No, ,44.4791,-69.5111
+627818.436214596,4955376.19127584,216,233,East Machias River,East Machias,Washington,DACF,State,Hard,10',42',13%,TR,Freshwater,No,0,0,Yes,Barrier Free,44.74037,-67.38553
+386256.276509681,5000853.28865962,217,234,Flagstaff Lake,Eustis,Franklin,DACF,State,Hard, , , ,TR,Freshwater,Yes,0,0,No,Fully Accessible,45.152,-70.447
+490712.321906167,5013028.24277314,218,235,Sebec Lake,Sebec,Piscataquis,SEBEC,Local,Hard,10',60',15%,TR,Freshwater,Yes,8,0,No, ,45.2707,-69.1184
+622742.607370727,4952958.35798376,219,236,Machias River,Machias,Washington,MACHIAS,Local,Hard,20',120',13%,TR,All-Tide Ramp,Yes,10,0,No, ,44.7195,-67.4502
+597944.553960862,4949141.86606209,220,237,Pleasant River,Columbia,Washington,PLEASANT RIVER F&G,Local,Carry-In, , , ,CI,Freshwater,Yes,0,12,No, ,44.68897,-67.76396
+574672.840178588,4940000.84012707,221,238,Tunk Lake,T10 SD,Hancock,DIFW,State,Hard,16',62',11%,TR,Freshwater,No,0,0,Yes, ,44.60949,-68.05893
+405548.740039108,4901130.87934499,222,239,Androscoggin River,Turner,Androscoggin,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.2573,-70.1832
+418633.855258093,4910053.71199136,223,240,Berry Pond,Wayne,Kennebec,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.3392,-70.0207
+412894.52920737,4873774.17251067,224,241,Sabattus River,Lisbon,Androscoggin,MILLER HYDRO,Local,Hard, , , ,TR,Freshwater,No,0,0,No,Barrier Free,44.01196,-70.08667
+500902.402876811,5010921.84249502,225,242,Sebec River,Milo,Piscataquis,MILO,Local,Hard,12',36',13.9%,TR,Freshwater,No,6,5,No, ,45.2518,-68.9885
+470216.327952927,4984840.70244799,226,243,Ripley Pond,Ripley,Somerset,RIPLEY,Local,Hard,10',50',13.5%,TR,Freshwater,No,5,0,No, ,45.0164,-69.378
+600356.860174471,4945491.24340134,227,244,Pleasant River,Columbia Falls,Washington,PLEASANT RIVER F&G,Local,Carry-In, , , ,CI,Freshwater,No,0,6,No, ,44.65578,-67.73424
+358449.53558593,4980328.31796449,228,245,Mooselookmeguntic Lake,Rangeley,Franklin,RANGELEY,Local,Hard, , , ,TR,Freshwater,Yes,20,0,No, ,44.9623,-70.7948
+388903.884321414,4874327.22307674,229,246,Upper Range Pond,Poland,Androscoggin,DIFW,State,Hard,10',42',14.5%,TR,Freshwater,No,7,0,No, ,44.0137,-70.386
+434507.540681322,4859879.83802243,230,247,Kennebec River,Bath,Sagadahoc,BATH,Local,Hard,40',106',13.5%,TR,All-Tide Ramp,Yes,47,14,Yes,Barrier Free,43.88912,-69.81536
+446488.138888263,4916845.54348835,231,248,Webber Pond,Vassalboro,Kennebec,VASSALBORO,Local,Hard,10',55',11%,TR,Freshwater,No,7,0,No, ,44.40293,-69.67201
+460718.26161558,5014832.05746453,232,249,Lake Hebron,Monson,Piscataquis,MONSON,Local,Hard,10',24',14%,TR,Freshwater,Yes,5,0,No, ,45.2859,-69.5009
+431718.414588365,4979259.285188,233,250,Kennebec River,Solon,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,20',56',13%,TR,Freshwater,No,11,0,No, ,44.9635,-69.8658
+448824.557659548,4931297.69067084,234,251,Kennebec River,Waterville,Kennebec,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,10',57',13%,TR,Freshwater,No,15,0,No, ,44.5332,-69.6441
+423310.376428128,4863677.66374365,235,252,Androscoggin River,Brunswick,Cumberland,BRUNSWICK,Local,Hard,20',100',14%,TR,All-Tide Ramp,No,13,21,No,Barrier Free,43.92223,-69.95529
+438296.706237596,4906972.48319568,236,253,Kennebec River,Augusta,Kennebec,AUGUSTA,Local,Landing Facility, , , ,LF,All-Tide Ramp,Yes,0,20,No, ,44.3134,-69.7737
+442292.810188759,4932163.41302191,237,254,Messalonskee Lake,Oakland,Kennebec,OAKLAND,Local,Hard, , , ,TR,Freshwater,Yes,0,0,No, ,44.5405,-69.7264
+442523.304279218,5058413.67757817,238,255,Moosehead Lake,Rockwood,Piscataquis,DACF,State,Hard,30',57',14%,TR,Freshwater,Yes,47,18,Yes,Fully Accessible,45.6769,-69.738
+351794.003988118,4918707.29917905,239,256,Androscoggin River,Bethel,Oxford,MAHOOSUC LAND TRUST,Local,Carry-In, , , ,CI,Freshwater,No,0,14,No, ,44.4065,-70.8613
+374252.928311085,4825236.87960126,240,257,Saco River,Dayton,York,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Gravel, , , ,TR,Freshwater,No,0,6,No, ,43.5695,-70.5572
+373888.91344938,4825210.37971897,241,258,Saco River,Dayton,York,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,10',28',13%,TR,Freshwater,No,10,0,No, ,43.5692,-70.5617
+434827.264244134,5052389.30805696,242,259,Brassua Lake,T1 R1 NBKP,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,12',60',13%,TR,Freshwater,No,10,0,No, ,45.622,-69.836
+468314.355424409,5001624.73041584,243,260,Piscataquis River,Guilford,Piscataquis,GUILFORD,Local,Hard,10',50',13.5%,TR,Freshwater,No,10,0,No, ,45.1674,-69.4032
+458293.955690817,4883499.45185349,244,261,Damariscotta Lake,Jefferson,Lincoln,DIFW,State,Hard,18',115',14%,TR,Freshwater,Yes,28,0,No,Fully Accessible,44.1035,-69.5211
+439197.198013787,4938401.54574319,245,262,East Pond,Oakland,Kennebec,DIFW,State,Hard,10',36',8%,TR,Freshwater,No,10,11,No, ,44.5964,-69.7661
+359296.431701712,4968584.41414681,246,263,Mooselookmeguntic Lake,Richardsontown Twp,Oxford,DACF,State,Hard,20',64', ,TR,Freshwater,Yes,28,0,Yes,Barrier Free,44.8568,-70.7808
+515105.580753736,4911887.18924627,247,264,Penobscot Bay,Brooksville,Hancock,DACF,State,Landing Facility, , , ,LF,All-Tide Ramp,Yes,0,0,Yes, ,44.36011,-68.81044
+595960.885764808,5003815.40425561,248,266,West Grand Lake,Grand Lake Stream Plt,Washington,DOMTAR,Local,Hard,20',125',14%,TR,Freshwater,No,0,0,No, ,45.1813,-67.7786
+564486.563250643,5180617.62542727,249,267,Aroostook River,Washburn,Aroostook,WASHBURN,Local,Hard,20',50',14%,TR,Freshwater,No,10,12,No,Fully Accessible,46.776,-68.1553
+436925.373274863,4930058.24310509,250,268,Salmon Lake,Belgrade,Kennebec,DIFW,State,Hard, , , ,TR,Freshwater,No,6,4,No, ,44.5211,-69.7937
+350337.30670454,4817538.30986469,251,269,Mousam Lake,Shapleigh,York,DIFW,State,Hard, , , ,TR,Freshwater,Yes,0,0,Yes,Fully Accessible,43.4958,-70.8511
+406386.459644268,4874089.77562309,252,270,Androscoggin River,Durham,Androscoggin,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,12',130',13%,TR,Freshwater,No,16,0,No, ,44.014,-70.1679
+428647.212450238,4907837.13961669,253,271,Cobbosseecontee Lake,Winthrop,Kennebec,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.3203,-69.8948
+453470.021064149,5131734.83293478,254,273,Allagash Lake,T8 R15 WELS,Piscataquis,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,46.3376,-69.6046
+477906.277089236,5148920.31141966,255,274,Churchill Lake,T10 R12 WELS,Piscataquis,DACF,State,Carry-In, , , ,CI,Freshwater,Yes,0,0,No, ,46.4935,-69.2879
+429283.556681792,4971615.4396362,256,275,Fahi Pond,Embden,Somerset,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.89446,-69.8956
+627772.884230333,4977248.70329326,257,276,Cathance Lake,NO. 14 TWP,Washington,DIFW,State,Carry-In, , , ,CI,Freshwater,No,15,0,No, ,44.9372,-67.3806
+642958.296496323,4960755.58225831,258,278,Orange River,Whiting,Washington,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.78591,-67.19288
+523633.189564927,5016058.45015744,259,279,Old Farm Pond,Howland,Penobscot,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.29764,-68.69858
+474807.298779877,4972134.65312704,260,280,Mulligan Bog,Saint Albans,Somerset,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.9022,-69.3191
+587650.013909844,5098158.75302265,261,281,So. Branch Meduxnekeag River,Hodgdon,Aroostook,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,46.0314,-67.8674
+514796.762075419,4929935.3805809,262,282,Sandy Point Flowage,Stockton Springs,Waldo,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.5226,-68.8138
+413700.95234457,4933647.21748242,263,283,Little Norridgewock Stream,Chesterville,Franklin,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.551,-70.0865
+635962.430211809,4971448.37726138,264,284,Great Works Pond,Edmunds Twp,Washington,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.88349,-67.27841
+558447.319635737,4947844.67673993,265,285,Scammon Marsh,Eastbrook,Hancock,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.6816,-68.2625
+469998.416015564,4964197.08088634,266,286,Madawaska Brook,Palmyra,Somerset,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.83056,-69.37954
+629582.384603954,4988543.96487561,267,287,Meddybemps Lake,Meddybemps,Washington,DACF,State,Hard, , , ,TR,Freshwater,Yes,0,0,No,Fully Accessible,45.03851,-67.35477
+581926.609660018,4965172.74488318,268,288,Pleasant River Lake,Beddington,Washington,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.83527,-67.96349
+525989.430549018,5111656.63241576,269,289,Sawtelle Deadwater,T6 R7 WELS,Penobscot,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.158,-68.6634
+432004.283290838,4903957.79273975,270,290,Jamies Pond,Manchester,Kennebec,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.2857,-69.8522
+420971.408538491,4922011.86487184,271,291,Desert Pond,Mount Vernon,Kennebec,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.4471,-69.9932
+349479.00013597,4828680.34739713,272,292,Spicer Pond,Shapleigh,York,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,43.5959,-70.8648
+482424.774797491,4917168.3740661,273,294,Ruffingham Meadow,Searsmont,Waldo,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.4076,-69.22073
+412143.137682125,4963876.77208089,274,295,Bauds (Stump) Pond,New Vineyard,Franklin,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.8229,-70.1113
+508301.380418353,5150352.47549298,275,296,Mooseleuk Lake,T10 R9 WELS,Piscataquis,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.5067,-68.8918
+578719.52979126,4959998.68372087,276,297,Bog Brook,Beddington,Washington,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.78906,-68.00486
+513734.305830702,5223115.01869897,277,298,Hunnewell Lake,Saint John Plt,Aroostook,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,47.1614,-68.8188
+343432.80134252,4871603.04336584,278,299,Clay Pond,Fryeburg,Oxford,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,43.9809,-70.9522
+348402.500766003,4870664.93395914,279,300,Bald Bog,Brownfield,Oxford,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,43.9735,-70.89
+472823.73320148,4941683.32958041,280,301,Unity Pond,Unity,Waldo,UNITY,Local,Hard,26',95',13.5%,TR,Freshwater,Yes,18,8,Seasonal,Barrier Free,44.628,-69.3426
+551734.19255825,4898832.70617097,281,302,Bass Harbor,Tremont,Hancock,TREMONT,Local,Hard,20',152',13.9%,TR,All-Tide Ramp,Yes,13,0,Yes,Barrier Free,44.2409,-68.3521
+608858.820177393,5006923.90859986,282,303,Long Lake,Princeton,Washington,PRINCETON R&G,Local,Hard,20',100',14%,TR,Freshwater,Yes,20,0,No,Fully Accessible,45.2074,-67.6138
+371815.846510362,4930049.91129373,283,304,Androscoggin River,Rumford,Oxford,MAHOOSUC LAND TRUST,Local,Carry-In, , , ,CI,Freshwater, ,1,4, , ,44.512395,-70.612763
+594566.524699272,5028378.36352843,284,305,East Musquash Lake,Topsfield,Washington,DOT,State,Hard,10', , ,TR,Freshwater,No,0,0,Yes, ,45.402542,-67.791658
+383339.059067344,4816774.06684044,285,306,Saco River,Saco,York,DIFW,State,Hard,20', , ,TR,All-Tide Ramp,Yes,10,0,No, ,43.4948,-70.4429
+533160.937868694,5003242.00993709,286,307,Passadumkeag River,Passadumkeag,Penobscot,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.18189,-68.57792
+441144.440322348,4980883.11888164,287,308,Ironbound Pond,Solon,Somerset,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.97896,-69.74648
+573081.563851536,5141243.56327731,288,309,No. Nine Lake,T9 R3 WELS,Aroostook,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.42082,-68.04895
+573445.884749201,5016599.9048559,289,310,Sysladobsis Lake,Lakeville,Penobscot,DACF,State,Hard,14',120',13%,TR,Freshwater,Yes,21,0,No,Fully Accessible,45.29907,-68.06324
+528315.226264667,4984424.09522816,290,311,Penobscot River,Milford,Penobscot,MILFORD,Local,Hard,10',110',14%,TR,Freshwater,No,13,0,No,Fully Accessible,45.01271,-68.64066
+476708.615532422,4930071.37503093,291,312,Sandy Pond,Freedom,Waldo,FREEDOM,Local,Hard,10',18',15%,TR,Freshwater,No,6,0,No,Barrier Free,44.5236,-69.2931
+500015.895056162,4930251.75627502,292,313,Swan Lake,Swanville,Waldo,SWANVILLE,Local,Hard,20',108',13.5%,TR,Freshwater,Yes,16,0,No,Barrier Free,44.5256,-68.9998
+551771.235051756,5156068.63974656,293,314,Scopan Lake,Masardis,Aroostook,WPS-MAINE,Local,Hard,10',55',14%,TR,Freshwater,Yes,12,0,No,Barrier Free,46.5562,-68.3246
+457293.955131784,4901647.93828448,294,315,Long Pond,Jefferson,Lincoln,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.26683,-69.53507
+368329.091129296,4946325.71055343,295,316,Ellis Pond,Roxbury,Oxford,DIFW,State,Hard,12,48,13.5,TR,Freshwater,No,6,5,Seasonal,Fully Accessible,44.65823,-70.66078
+449987.07948222,4948150.43403861,296,317,Kennebec River,Fairfield,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.68499,-69.63111
+403523.337011882,4881152.04629354,297,318,Androscoggin River,Lewiston,Androscoggin,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Carry-In, , , ,CI,Freshwater,No,4,11,No, ,44.0772,-70.2049
+351743.995890774,4783462.54787656,298,320,Piscataqua River,South Berwick,York,S0UTH BERWICK,Local,Hard, , , ,TR,Part-Tide Ramp,No,0,0,No, ,43.1894,-70.8245
+361094.047559993,4836196.28999472,299,321,Little Ossipee Flowage,Limerick,York,LEDGEMERE HYDRO  LLC,Local,Hard, , , ,TR,Freshwater,No,0,0,No, ,43.6658,-70.7229
+453358.138887868,4957202.18789326,300,322,Lake George,Skowhegan,Somerset,DACF,Local,Hard, , , ,CI,Freshwater,Yes,23,0,No,Fully Accessible,44.7667,-69.5894
+544004.811233059,4934177.72033156,301,324,Leonard Lake,Ellsworth,Hancock,BLACK BEAR HYDRO PARTNERS LLC,Local,Carry-In/Hard, , , ,CI,Freshwater,No,0,2,No,Barrier Free,44.5596,-68.4459
+462613.060007201,4881574.17427291,302,325,Pemaquid Pond,Nobleboro,Lincoln,DIFW,State,Hard,18', , ,TR,Freshwater,Yes,20,0,Yes,Fully Accessible,44.0864,-69.467
+600667.91879368,4979920.51642692,303,326,First Chain Lake,T26 ED,Washington,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.9656,-67.7235
+485393.891489414,4879862.7247755,304,327,St. George River,Thomaston,Knox,THOMASTON,Local,Hard,20',138',13.5%,TR,All-Tide Ramp,Yes,10,5,No,Barrier Free,44.0718,-69.1824
+425357.16003531,4907462.84042478,305,329,Upper Narrows Pond,Winthrop,Kennebec,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.3166,-69.936
+365834.097326652,4912072.47092438,306,330,Twitchell Pond,Greenwood,Oxford,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.34953,-70.68334
+476823.797732924,4915314.23188184,307,331,Trues Pond,Liberty,Waldo,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.39075,-69.29099
+465167.508533228,5057568.37711189,308,332,First Roach Pond,Frenchtown Twp,Piscataquis,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.6708,-69.4472
+524025.068701425,4965587.1787586,309,333,Penobscot River,Eddington,Penobscot,PPL-MAINE,Local,Hard,10', ,13.5%,TR,Freshwater,No,9,7,No, ,44.8433,-68.696
+446693.841586546,5085087.687337,310,334,W.B. Penobscot River,Seboomook Twp,Piscataquis,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.9173,-69.6874
+600591.332779656,4979874.86516421,311,335,Penniman Pond,T26 ED,Washington,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.9652,-67.72448
+434605.149485768,4915062.08725896,312,336,Tyler Pond,Manchester,Kennebec,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.3859,-69.821
+434163.263434009,4915558.64663234,313,337,Silver Lake,Manchester,Kennebec,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.39033,-69.82661
+362776.147505117,4983721.49670453,314,338,Quimby Pond,Rangeley,Franklin,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.99368,-70.74089
+395628.476655468,5059344.44810673,315,339,Crocker Pond,Dennistown Plt,Somerset,DIFW,State,Gravel,10',40',var.,TR,Freshwater,No,2,0,No, ,45.6798,-70.3402
+396283.549559463,5054699.38764792,316,340,Little Big Wood Pond,Dennistown Plt,Somerset,DIFW,State,Gravel,10',30',5%,TR,Freshwater,No,2,0,No, ,45.6381,-70.3308
+463230.418783727,4865887.38501493,317,341,Round Pond Harbor,Bristol,Lincoln,BRISTOL,Local,Hard, , , ,TR,All-Tide Ramp,No,0,0,No, ,43.9452,-69.4582
+469741.614260548,4882281.78484306,318,342,Medomak River,Waldoboro,Lincoln,WALDOBORO,Local,Hard, , , ,TR,All-Tide Ramp,No,0,0,No, ,44.0931,-69.378
+489978.849750757,4877566.13913941,319,343,Weskeag River,South Thomaston,Knox,SOUTH THOMASTON,Local,Hard, , , ,TR,Part-Tide Ramp,No,0,0,No, ,44.0512,-69.1251
+504608.868658716,4903193.12577538,320,344,Gilkeys Harbor,Islesboro,Waldo,ISLESBORO,Local,Hard, , , ,TR,Part-Tide Ramp,No,0,0,No, ,44.28198,-68.94224
+595015.788993451,4933047.98792405,321,345,Ripley Cove,Harrington,Washington,HARRINGTON,Local,Hard, , , ,TR,All-Tide Ramp,Yes,16,12,Seasonal, ,44.54451,-67.80389
+451827.406691957,4921554.89873989,322,346,China Lake,Vassalboro,Kennebec,VASSALBORO,Local,Hard,20',57',13.5%,TR,Freshwater,Yes,11,5,Yes,Fully Accessible,44.4457,-69.6054
+624023.564365499,4960203.71408063,323,347,Hadley Lake,East Machias,Washington,EAST MACHIAS,Local,Hard,20',54', ,TR,Freshwater,Yes,8,0,No,Barrier Free,44.78448,-67.43227
+392273.1605686,4822168.42560458,324,348,Scarborough River,Scarborough,Cumberland,SCARBOROUGH,Local,Hard, , , ,TR,All-Tide Ramp,Yes,0,0,Yes,Barrier Free,43.5447,-70.3335
+576198.407988558,5188363.49477894,325,349,Aroostook River,Caribou,Aroostook,WRS-MAINE,Local,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.84446,-68.00062
+513291.322267843,5127893.85950805,326,350,Millinocket Lake,T8 R9 WELS,Piscataquis,WPS-MAINE,Local,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,46.3045,-68.8274
+483249.865722503,4868027.87842779,327,351,Tenants Harbor,Saint George,Knox,ST GEORGE,Local,Hard,16',150',13%,TR,All-Tide Ramp,Yes,0,0,No, ,43.9652,-69.2088
+419349.035590633,4922742.76391533,328,353,Taylor Pond,Mount Vernon,Kennebec,DACF,State,Gravel,10',40', ,TR,Freshwater,No,6,0,No, ,44.4535,-70.0137
+584269.756105586,4940084.2215008,329,354,Narraguagus River,Cherryfield,Washington,CHERRYFIELD,Local,Hard,10',75',14%,TR,Freshwater,Yes,5,5,No, ,44.60918,-67.93799
+437652.317892229,4864901.3045573,330,355,Nequasset Lake,Woolwich,Sagadahoc,WOOLWICH,Local,Hard,26',60', ,TR,Freshwater,Yes,9,0,No,Fully Accessible,43.9346,-69.7768
+393151.429287108,4822009.98331248,331,356,Scarborough River,Scarborough,Cumberland,SCARBOROUGH,Local,Hard,20',100', ,TR,Part-Tide Ramp,Yes,0,0,Yes,Barrier Free,43.5434,-70.3226
+348551.375205545,4854670.47084861,332,358,Stanley Pond,Hiram,Oxford,HIRAM,Local,Hard,10',25', ,TR,Freshwater,No,0,0,No, ,43.8296,-70.8836
+601345.128308746,4928424.01087419,333,359,Eastern Harbor,Addison,Washington,ADDISON,Local,Hard,20',150',13%,TR,All-Tide Ramp,Yes,18,8,Yes,Barrier Free,44.50203,-67.72514
+565171.36593097,4938422.92068335,334,361,Donnell Pond,Franklin,Hancock,DACF,State,Gravel, , , ,TR,Freshwater,No,14,18,Yes, ,44.59621,-68.17886
+548423.126757661,5115226.22867552,335,362,Rockabema Lake,Moro Plt,Aroostook,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.1889,-68.3725
+547429.811839815,5035076.06747045,336,363,Penobscot River,Winn,Penobscot,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No,Barrier Free,45.46761,-68.39326
+376049.811081332,4922401.11827898,337,364,Concord Pond,Woodstock,Oxford,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.4443,-70.55768
+481882.673599352,5003137.90570222,338,365,Piscataquis River,Dover-Foxcroft,Piscataquis,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,45.1815,-69.2306
+385013.615008324,4843607.94224567,339,366,Presumpscot River,Gorham,Cumberland,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,6,No, ,43.7366,-70.4279
+527545.001799616,5011361.64653433,340,367,Penobscot River,Howland,Penobscot,HOWLAND,Local,Hard, , , ,TR,Freshwater,Yes,0,0,No, ,45.25522,-68.64895
+354089.659060475,4901974.73259642,341,368,Keewaydin Lake,Stoneham,Oxford,STONEHAM,Local,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.2564,-70.8278
+421532.615437739,4862784.25729029,342,369,Androscoggin River,Brunswick,Cumberland,BRUNSWICK,Local,Carry-In, , , ,CI,Freshwater,Yes,0,14,No, ,43.914,-69.9773
+408320.0781284,5036609.39151839,343,370,Grace Pond,Upper Enchanted Twp,Somerset,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,8,No, ,45.477,-70.173
+347143.909784985,4823666.09880193,344,371,Square Pond,Acton,York,DIFW,State,Hard, , , ,TR,Freshwater,Yes,0,0,Seasonal, ,43.5503,-70.8923
+394680.281507487,4871030.82299835,345,372,Lily Pond,New Gloucester,Cumberland,DIFW,State,Carry-In, , , ,CI,Freshwater,No,6,0,No,Fully Accessible,43.98488,-70.3133
+486791.710084777,5003613.48043085,346,373,Piscataquis River,Dover-Foxcroft,Piscataquis,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.18589,-69.16813
+526807.258228296,5009732.06102761,347,374,Piscataquis River,Howland,Penobscot,DIFW,State,Hard, , , ,TR,Freshwater,No,10,0,No,Barrier Free,45.24058,-68.65844
+458467.488034608,5033855.53681539,348,375,Wilson Pond,Greenville,Piscataquis,DIFW,State,Hard,10', , ,TR,Freshwater,Yes,10,0,No, ,45.457,-69.5312
+575839.278986504,5172707.27582542,349,376,Aroostook River,Presque Isle,Aroostook,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,46.70363,-68.00792
+589482.764995572,5180610.35313144,350,377,Aroostook River,Fort Fairfield,Aroostook,DIFW,State,Hard, , , ,TR,Freshwater,Yes,0,0,No, ,46.77305,-67.82794
+458048.773128119,4892614.7335574,351,378,Dyer Long Pond,Jefferson,Lincoln,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.18555,-69.52489
+536118.299646914,4911268.69800644,352,379,Blue Hill Bay,Blue Hill,Hancock,BLUE HILL,Local,Hard,20',106',12.9%,TR,All-Tide Ramp,Yes,6,0,No,Fully Accessible,44.3538,-68.5468
+425441.763880322,4998272.53441478,353,380,Wyman Lake,Moscow,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard, , , ,TR,Freshwater,No,0,0,No, ,45.134,-69.9482
+422337.92857369,5006831.62645768,354,381,Wyman Lake,Caratunk,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard, , , ,TR,Freshwater,Yes,0,0,No, ,45.2107,-69.989
+491585.375393189,5064858.37735718,355,382,Nahmakanta Lake,T1 R11 WELS,Piscataquis,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,10,No, ,45.73724,-69.10816
+400566.253770732,4857533.11163299,356,383,Royal River,North Yarmouth,Cumberland,NORTH YARMOUTH,Local,Carry-In/Hard,10',45', ,CI,Freshwater,No,0,28,No, ,43.8642,-70.2374
+472018.008111645,5000340.87125576,357,384,Manhanock Pond,Sangerville,Piscataquis,SANGERVILLE,Local,Hard,10',60',13.5%,TR,Freshwater,Yes,5,0,No,Barrier Free,45.156,-69.356
+616877.646738496,4957578.60604644,358,386,Six Mile Lake,Marshfield,Washington,MARSHFIELD,Local,Hard,10',13', ,TR,Freshwater,No,5,5,No, ,44.76206,-67.52317
+568994.47433329,5105955.65464917,359,387,Spaulding Lake,Oakfield,Aroostook,EAST BRANCH F&G,Local,Hard,10',45', ,TR,Freshwater,No,4,0,No, ,46.1037,-68.1073
+571238.619371065,5108403.75404323,360,388,Timoney Lake,Oakfield,Aroostook,EAST BRANCH F&G,Local,Hard,10',30', ,TR,Freshwater,No,4,0,No, ,46.1255,-68.0779
+499427.868162018,4903026.02990459,361,389,West Penobscot Bay,Lincolnville,Waldo,LINCOLNVILLE,Local,Hard, , , ,TR,Part-Tide Ramp,Yes,0,0,No, ,44.28049,-69.00717
+548255.811896051,4951981.80624474,362,390,Graham Lake,Mariaville,Hancock,MARIAVILLE,Local,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.7196,-68.3907
+354926.13371029,4870996.51109655,363,391,Moose Pond,Denmark,Oxford,DENMARK,Local,Hard,20',30', ,TR,Freshwater,No,0,0,No, ,43.9778,-70.8088
+489872.563037099,5080288.73988772,364,393,Penobscot River,T3 R11 WELS,Piscataquis,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,9,Yes, ,45.8761,-69.1305
+476638.198123989,4987035.75195248,365,394,Wassookeag Lake,Dexter,Penobscot,DEXTER,Local,Hard,10',30', ,TR,Freshwater,Yes,0,0,No,Barrier Free,45.0364,-69.2966
+468447.467974563,4904794.82084988,366,395,Crystal Pond,Washington,Knox,WASHINGTON,Local,Carry-In, , , ,CI,Freshwater,No,0,5,No, ,44.29573,-69.39552
+362761.041130051,4879652.10007894,367,396,Highland Lake,Bridgton,Cumberland,BRIDGTON,Local,Hard,20',40', ,TR,Freshwater,Yes,0,0,No,Fully Accessible,44.0572,-70.7134
+355628.924370979,4880748.8679851,368,397,Moose Pond,Bridgton,Cumberland,BRIDGTON,Local,Hard,10',33', ,TR,Freshwater,No,0,0,No,Barrier Free,44.0657,-70.8027
+494176.517560689,5212989.24468668,369,398,Allagash River,Allagash,Aroostook,ALLAGASH,Local,Carry-In/Hard,10',72', ,CI,Freshwater,No,0,6,Yes,Barrier Free,47.0704,-69.0767
+645162.261484398,4963153.34323663,370,399,Whiting Bay,Edmunds Twp,Washington,DIFW,State,Carry-In, , , ,CI,All-Tide Ramp,No,0,6,No, ,44.80704,-67.16435
+456466.2219241,5036168.8848288,371,400,Sawyer Pond,Greenville,Piscataquis,GREENVILLE,Local,Carry-In, , , ,CI,Freshwater,Yes,0,8,No, ,45.4777,-69.557
+526500.944915178,4935155.60703512,372,401,Heart Pond,Orland,Hancock,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,8,No, ,44.56926,-68.66625
+571894.861438004,5172777.7708524,373,402,Hanson Brook Lake,Presque Isle,Aroostook,P.I./IFW EASE.,State,Hard,10',48', ,TR,Freshwater,No,10,0,No,Barrier Free,46.7047,-68.0595
+446289.309215771,4913877.92738049,374,403,Spectacle Pond,Vassalboro,Kennebec,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,5,No, ,44.3762,-69.6742
+414301.167184798,4911619.97973596,375,404,Androscoggin Lake,Wayne,Kennebec,DIFW,State,Hard,20', ,13.5%,TR,Freshwater,Yes,14,2,No,Fully Accessible,44.3528,-70.0753
+470020.656091371,5001827.52098258,376,405,Piscataquis River,Guilford,Piscataquis,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.1693,-69.3815
+503817.124086689,5069360.16232894,377,406,Debsconeag Deadwater,T2 R9 WELS,Piscataquis,DACF,State,Gravel, , , ,TR,Freshwater,No,5,0,No, ,45.7778,-68.9509
+403319.778633985,4835097.20532702,378,407,Casco Bay,Portland Peaks Island,Cumberland,PORTLAND,Local,Hard,20',75', ,TR,Part-Tide Ramp,No,0,0,No, ,43.6626,-70.1991
+544824.181827805,4887518.64031148,379,408,Burnt Coat Harbor,Swans Island,Hancock,SWANS ISLAND,Local,Hard,20', , ,TR,Part-Tide Ramp,No,0,0,No, ,44.1395,-68.4396
+348988.196143368,4860436.80480494,380,409,Clemons Pond,Hiram,Oxford,HIRAM,Local,Hard,10',22', ,TR,Freshwater,No,0,0,No, ,43.88158,-70.8798
+543218.859735082,5020999.26959193,381,410,Folsom Pond,Lincoln,Penobscot,LINCOLN,Local,Hard, , , ,TR,Freshwater,No,2,0,No, ,45.34118,-68.44836
+471237.728918902,5108249.4286847,382,411,Umbazooksus Stream,T6 R13 WELS,Piscataquis,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.127224,-69.372305
+361831.163938215,4944090.96059552,383,412,Ellis River,Andover,Oxford,ANDOVER,Local,Carry-In/Hard,6',13', ,CI,Freshwater,No,0,0,No, ,44.6369,-70.7421
+544586.195278979,5164679.09860273,384,413,Aroostook River,Ashland,Aroostook,AROOSTOOK R&G,Local,Hard,20', ,13.5%,TR,Freshwater,No,5,0,No,Barrier Free,46.6342,-68.4175
+527116.438744826,4889076.82977101,385,415,Deer Isle Thoroughfare,Stonington,Hancock,STONINGTON,Local,Hard, , , ,TR,All-Tide Ramp,No,6,3,No, ,44.1544,-68.6609
+589780.110805045,5109022.5055919,386,418,Meduxnekeag River,Houlton,Aroostook,DIFW,State,Hard,10', , ,TR,Freshwater,No,0,0,No, ,46.12888,-67.83783
+457868.891335799,5043680.93988684,387,419,Prong Pond,Beaver Cove Plt,Piscataquis,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.5454,-69.5397
+365300.517949133,4928126.50596202,388,420,Androscoggin River,Hanover,Oxford,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.4939,-70.6942
+486759.920042825,4994760.73366866,389,421,Branns Mill Pond,Dover-Foxcroft,Piscataquis,DIFW,State,Hard,12',40', ,TR,Freshwater,No,4,0,No, ,45.1062,-69.1683
+356048.900839969,4839950.90030788,390,422,Sokokis Lake,Limerick,York,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,43.69863,-70.78645
+446662.25091155,4858790.27003523,391,423,Back River,Boothbay,Lincoln,BOOTHBAY,Local,Hard,20',100',13.5%,TR,All-Tide Ramp,Yes,10,0,No,Barrier Free,43.88029,-69.66394
+436333.267185614,4863791.96641508,392,424,Pleasant Cove,Woolwich,Sagadahoc,WOOLWICH,Local,Carry-In/Hard,10',46',11%,CI,Part-Tide Ramp,No,0,10,No, ,43.9245,-69.7931
+548905.360271933,5150233.00038095,393,428,Aroostook River,Masardis,Aroostook,MASARDIS,Local,Hard,16',48',14%,TR,Freshwater,No,5,0,No, ,46.5039,-68.3626
+615900.097928873,5011927.29035511,394,429,Grand Falls Flowage,Baileyville,Washington,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,45.2513,-67.523
+371161.777695471,4865404.88879799,395,430,Trickey Pond,Naples,Cumberland,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,43.9305,-70.6051
+381584.000601306,4861799.60721078,396,431,Sebago Lake,Raymond,Cumberland,DIFW,State,Hard 2-Lanes,2-12', , ,TR,Freshwater,Yes,44,34,Yes,Fully Accessible,43.8998,-70.4745
+457485.098343223,5013364.26125203,397,432,Doe Pond,Monson,Piscataquis,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.2725,-69.542
+403448.133589297,4920987.18445523,398,433,Long Pond,Livermore,Androscoggin,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.43575,-70.21319
+487389.11451796,5086338.98740454,399,434,Harrington Lake,T3 R11 WELS,Piscataquis,GREAT NORTHERN PAPER,Local,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.930514,-69.16266
+647714.421277481,4976276.4655898,400,435,Pennamaquan River,Pembroke,Washington,PEMBROKE,Local,Hard,20',410',12%,TR,All-Tide Ramp,Yes,30,10,No, ,44.92459,-67.12827
+431543.739752765,5022180.32775311,401,436,Moxie Pond,The Forks Plt,Somerset,THE FORKS PLANTATION,Local,Hard,10',25', ,TR,Freshwater,No,0,0,No, ,45.3498,-69.8739
+542482.271380222,5016820.29419688,402,437,Upper Cold Stream Pond,Lincoln,Penobscot,LINCOLN,Local,Hard,26',39', ,TR,Freshwater,Yes,2,0,No, ,45.30361,-68.45812
+373175.316502042,4797574.72138666,403,438,Webhannet River,Wells,Cumberland,WELLS,Local,Hard,16', , ,TR,Part-Tide Ramp,Yes,0,0,Yes,Fully Accessible,43.32033,-70.56411
+358198.809807185,4927540.80217355,404,439,Androscoggin River,Hanover,Oxford,MAHOOSUC LAND TRUST,Local,Carry-In, , , ,CI,Freshwater,No,0,0,No,Barrier Free,44.48727,-70.78332
+451031.873691289,5079562.91311593,405,440,Moosehead Lake,T3 R15 WELS,Piscataquis,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,5,Yes,Barrier Free,45.8679,-69.6309
+451442.944313577,5076548.57994006,406,441,Moosehead Lake,T3 R15 WELS,Piscataquis,DACF,State,Hard,20',30',13%,TR,Freshwater,Yes,20,10,No,Fully Accessible,45.8408,-69.6253
+398188.810797657,4841218.77346955,407,442,Presumpscot River,Falmouth,Cumberland,FALMOUTH,Local,Landing Facility, , , ,LF,All-Tide Ramp,Yes,0,0,No, ,43.71702,-70.26388
+629166.401553667,4943772.60134195,408,443,Bucks Harbor,Machiasport,Washington,MACHIASPORT,Local,Gravel, , , ,TR,All-Tide Ramp,No,16,11,No, ,44.63571,-67.37144
+539665.838602526,4926807.19008464,409,444,Patten Bay,Surry,Hancock,SURRY,Local,Hard,16',150',13%,TR,Part-Tide Ramp,Yes,5,5,No, ,44.4935,-68.5011
+612029.760876972,4930140.58089862,410,445,Alley Bay,Beals,Washington,BEALS,Local,Hard,20', ,13.5%,TR,All-Tide Ramp,Yes,0,0,No,Fully Accessible,44.5159,-67.5904
+457079.24385981,5059407.58283698,411,446,Moosehead Lake,T1 R14 WELS,Piscataquis,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.6869,-69.5512
+456661.188679053,5061999.24920947,412,447,Moosehead Lake,T1 R14 WELS,Piscataquis,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.7102,-69.5568
+446776.289594724,5060914.76778923,413,448,Moosehead Lake,Days Academy Grant,Piscataquis,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,Yes, ,45.69975,-69.68367
+599257.246422528,5057406.20910745,414,449,Mud Lake,Forest City Twp,Washington,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.66311,-67.72585
+403363.054988178,4920671.80795826,415,450,Round Pond,Livermore,Androscoggin,DIFW,State,Hard, , , ,TR,Freshwater,No,10,0,No, ,44.4329,-70.2142
+505822.87377944,5018956.48158307,416,451,Schoodic Lake,Lake View Plt,Piscataquis,DIFW,State,Gravel, , , ,TR,Freshwater,Yes,8,5,Seasonal,Fully Accessible,45.3241,-68.9257
+525567.898616066,4937177.97434772,417,452,Craig Pond,Orland,Hancock,US Fish & Wildlife Service,State,Hard, , , ,TR,Freshwater,No,8,0,No, ,44.5875,-68.6779
+597366.175283963,5030115.41621068,418,453,Farrow Lake,Topsfield,Washington,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,6,No, ,45.41779,-67.75555
+548173.911652708,4939583.88516704,419,454,Graham Lake,T8 SD,Hancock,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.608,-68.3929
+398549.441511026,4903913.02573279,420,455,Crystal (Beal) Pond,Turner,Androscoggin,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.2814,-70.2714
+457017.625050894,4907333.62736608,421,457,Savade Pond,Windsor,Kennebec,DIFW,State,Hard,10', , ,TR,Freshwater,No,6,0,No,Barrier Free,44.318,-69.539
+457002.237686719,4895134.05041043,422,458,Clary Lake,Jefferson,Lincoln,DIFW,State,Hard, , , ,TR,Freshwater,No,10,0,No, ,44.20817,-69.53819
+389129.74251933,4924101.84589884,423,459,Worthley Pond,Peru,Oxford,DIFW,State,Hard,12,53,13.5,TR,Freshwater,No,6,2,Seasonal,Fully Accessible,44.46173,-70.39372
+617022.327635713,5000277.19121988,424,460,Pocomoonshine Lake,Princeton,Washington,DIFW,State,Hard, , , ,TR,Freshwater,Yes,20,0,No, ,45.14628,-67.51144
+544781.436217142,4888063.84291564,425,461,Burnt Coat Harbor,Swans Island,Hancock,SWANS ILAND,Local,Carry-In, , , ,CI,Part-Tide Ramp,No,0,0,No, ,44.144411,-68.440088
+601114.3246104,4945180.83726112,426,462,Pleasant River,Columbia Falls,Washington,COLUMBIA FALLS,Local,Carry-In, , , ,CI,Part-Tide Ramp,No,0,2,No, ,44.65288,-67.72475
+628251.14443806,4969480.27348906,427,463,Patrick Lake,Marion Twp,Washington,DACF,State,Gravel, , , ,TR,Freshwater,No,5,0,No, ,44.86721,-67.37651
+447021.733235717,5040507.87504497,428,464,Mountain View Pond,Big Moose Twp,Piscataquis,DIFW,State,Hard,12', , ,TR,Freshwater,No,11,0,No, ,45.5161,-69.6783
+481819.127499516,5080973.77537567,429,465,Chesuncook Lake,T3 R12 WELS,Piscataquis,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Gravel,20', ,12%,TR,Freshwater,No,0,0,Yes, ,45.8821,-69.2343
+582953.246101645,4946320.96600032,430,466,Schoodic Brook,Cherryfield,Washington,DOWNEAST RVRS LND TR,Local,Carry-In, , , ,CI,Freshwater,No,0,5,No, ,44.66547,-67.95357
+426276.349764956,5011873.29036172,431,468,Pleasant Pond,Caratunk,Somerset,PPPA,Local,Hard,10', , ,TR,Freshwater,Yes,2,0,No, ,45.2565,-69.9396
+523462.184454278,4916098.67793263,432,469,Bagaduce River,Brooksville,Hancock,BROOKSVILLE,Local,Carry-In, , , ,CI,Part-Tide Ramp, ,0,0, , ,44.397803,-68.705384
+366003.39446516,4776984.83292105,433,470,York Harbor,York,York,YORK,Local,Gravel, , , ,CI,All-Tide Ramp,No,0,0,No, ,43.133757,-70.647525
+534367.314516852,5141721.37909253,434,471,Aroostook River,Oxbow,Aroostook,OXBOW,Local,Hard,10', , ,TR,Freshwater,No,8,0,No,Fully Accessible,46.4282,-68.5527
+402054.734286286,4882460.17417875,435,475,Androscoggin River,Auburn,Androscoggin,AUBURN,Local,Carry-In/Hard, , , ,CI,Freshwater,No,0,5,No,Barrier Free,44.08878,-70.22348
+574678.855288908,4963154.58937672,436,476,Beddington Lake,Beddington,Washington,BEDDINGTON,Local,Gravel, , , ,TR,Freshwater,No,4,2,No, ,44.8179,-68.05547
+654705.649483824,4979257.0877561,437,478,Passamaquoddy Bay,Pleasant Point,Washington,PASSAMAQUODDY TRIBE,Local,Hard,20',192',13.5%,TR,All-Tide Ramp,Yes,8,0,No, ,44.94992,-67.03882
+643219.866384432,4986213.83670348,438,479,Boyden Lake,Robbinston,Washington,ROBBINSTON,Local,Hard,20',30',12%,TR,Freshwater,Yes,5,0,No,Fully Accessible,45.01492,-67.18237
+531723.601851351,4973396.73417116,439,480,Great Works Stream,Bradley,Penobscot,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.9133,-68.5981
+438252.210816142,4926668.41851587,440,481,Messalonskee Lake,Sidney,Kennebec,DACF,State,Hard,20',40',13.5%,TR,Freshwater,Yes,8,0,Seasonal,Fully Accessible,44.4907,-69.7766
+589434.160426089,4993508.87288585,441,482,Third Machias Lake,T43 MDBPP,Washington,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.0894,-67.8635
+577934.938108347,4989035.70653713,442,483,Fifth Lake Stream,T41 MD,Hancock,DACF,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.0505,-68.0103
+438497.059151362,4908261.39324681,443,484,Kennebec River,Augusta,Kennebec,AUGUSTA,Local,Carry-In/Hard,10',328',8.33%,CI,Freshwater,No,0,10,No,Barrier Free,44.32502,-69.77134
+442995.623451051,5084365.0892128,444,485,Seboomook Lake,Seboomook Twp,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Gravel, , , ,TR,Freshwater,No,5,0,No, ,45.9105,-69.735
+425809.529942063,5082647.16510417,445,486,Seboomook Lake,Pittston Academy Grant,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Gravel, , , ,TR,Freshwater,No,2,0,No, ,45.8934,-69.9563
+512302.747182485,5200619.57029704,446,487,Pushineer Pond,T15 R9 WELS,Aroostook,DACF,State,Gravel, , , ,TR,Freshwater,No,0,2,No, ,46.959,-68.8383
+512263.471413387,5201219.57006483,447,488,Deboullie Pond,T15 R9 WELS,Aroostook,DACF,State,Gravel, , , ,TR,Freshwater,No,4,0,No, ,46.9644,-68.8388
+510739.522746823,5198338.47410985,448,489,Perch Pond,T15 R9 WELS,Aroostook,DACF,State,Gravel, , , ,TR,Freshwater,No,2,0,No, ,46.9385,-68.8589
+509080.941148413,5197891.21893654,449,490,Togue Pond,T15 R9 WELS,Aroostook,DACF,State,Gravel, , , ,TR,Freshwater,No,3,0,No, ,46.9345,-68.8807
+525846.792825912,4968515.82325943,450,491,Penobscot River,Orono,Penobscot,PPL-MAINE,Local,Hard,10', ,13.5%,TR,Freshwater,No,6,0,No, ,44.8696,-68.6728
+428377.916011602,5126455.00030211,451,492,Baker Lake,T7 R17 WELS,Somerset,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.2879,-69.9298
+422366.182982853,5080311.39381388,452,493,Canada Falls Lake,Pittston Academy Grant,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.872,-70.0003
+546527.040606521,4910157.09787198,453,495,Bartlett Narrows,Mount Desert,Hancock,MOUNT DESERT,Local,Hard,20', , ,TR,All-Tide Ramp,No,0,0,No, ,44.3432,-68.4163
+358420.564861581,4771821.17612081,454,496,Piscataqua River,Kittery,York,KITTERY,Local,Hard,20',65', ,TR,All-Tide Ramp,Yes,0,0,No,Fully Accessible,43.0859,-70.7394
+369940.902239712,5021582.61524045,455,497,Long Pond,Chain of Ponds Twp,Franklin,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,Yes, ,45.3357,-70.6599
+546844.619119283,5242517.84429066,456,498,St. John River,Frenchville,Aroostook,DIFW,State,Hard,12',160',13.5%,TR,Freshwater,No,7,4,Seasonal,Fully Accessible,47.33446,-68.37995
+578549.285793476,4972285.48541141,457,499,Mopang Lake,Devereaux Twp,Washington,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.89967,-68.00511
+580372.481619167,4968323.95599237,458,500,Pleasant River Lake,Devereaux Twp,Washington,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.86381,-67.98265
+565026.812291454,4966157.01652454,459,502,Lower Lead Mountain Pond,T28 MD,Hancock,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.84587,-68.17715
+569324.68433802,4966236.42590925,460,503,Upper Lead Mountain Pond,T28 MD,Hancock,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.84618,-68.12276
+562487.121798772,4958544.06141101,461,504,Spectacle Pond,Osborn,Hancock,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.77757,-68.21022
+398587.366083676,4833067.70906738,462,505,Fore River,South Portland,Cumberland,SOUTH PORTLAND,Local,Landing Facility, , , ,LF,All-Tide Ramp,Yes,0,0,No, ,43.6437,-70.2574
+491317.936644809,4897967.94228097,463,506,Megunticook Lake,Camden,Knox,CAMDEN,Local,Hard,20',45',13%,TR,Freshwater,Yes,16,0,Seasonal,Fully Accessible,44.2349,-69.10872
+492832.766050587,4899372.29126253,464,507,Megunticook Lake,Camden,Knox,CAMDEN,Local,Hard,20',41',14.5%,TR,Freshwater,Yes,6,4,Seasonal,Fully Accessible,44.24756,-69.08977
+552387.156952941,5244829.61878057,465,508,St John River,Madawaska,Aroostook,MADAWASKA,Local,Hard,20',140',10.4%,TR,Freshwater,No,0,0,No,Fully Accessible,47.35484,-68.30632
+527578.650026087,5203338.82426698,466,509,St Froid Lake,Winterville Plt,Aroostook,WINTERVILLE PLT,Local,Hard,20',86',14%,TR,Freshwater,Yes,11,0,Yes, ,46.98301,-68.63736
+556034.566134459,5095669.94824505,467,510,W.B. Mattawankeag River,Island Falls,Aroostook,ISLAND FALLS,Local,Hard, , , ,CI,Freshwater,No,0,8,No, ,46.01232,-68.27618
+570317.961938833,4920302.25395504,468,511,Bunker Cove,Gouldsboro,Hancock,GOULDSBORO,Local,Hard,10',140',15%,TR,All-Tide Ramp,No,2,0,No, ,44.43261,-68.11649
+576060.453814773,4939669.26790201,469,512,Spring River Lake,T10 SD,Hancock,DACF,State,Hard,12',87,13.5%,TR,Freshwater,No,8,0,Yes,Fully Accessible,44.60636,-68.041494
+577451.484321689,4939781.3026278,470,513,Long Pond,T10 SD,Hancock,DACF,State,Gravel,12',60',8%,TR,Freshwater,No,4,0,No,Fully Accessible,44.60722,-68.02395
+473946.854556685,5070252.43345862,471,514,Ragged Lake,T2 R13 WELS,Piscataquis,GLH,Local,Gravel, , , ,TR,Freshwater,Yes,0,0,No, ,45.78535,-69.33517
+418255.802952786,4853277.38076347,472,515,Merepoint Bay,Brunswick,Cumberland,DIFW,State,Hard,40', , ,TR,All-Tide Ramp,Yes,52,3,Yes,Fully Accessible,43.82806,-70.01665
+534350.33372106,4938122.79801722,473,517,Branch Lake,Ellsworth,Hancock,DACF,State,Hard,20',67',13.5%,TR,Freshwater,Yes,25,1,Yes,Fully Accessible,44.59564,-68.5672
+587858.72985439,5001399.14103733,474,518,Wabassus Lake,T6 ND BPP,Washington,DOWNEAST LAKES LAND TRUST,Local,Gravel, , , ,TR,Freshwater,No,3,0,No, ,45.16061,-67.88213
+579150.36779388,5002235.70398522,475,519,Fourth Machias Lake,T5 ND BPP,Washington,DOWNEAST LAKES LAND TRUST,Local,Gravel, , , ,TR,Freshwater,No,2,0,No, ,45.16917,-67.99278
+588883.285438881,4988932.30323057,476,520,Second Machias Lake,T37 MD BPP,Washington,DACF,State,Gravel, , , ,CI,Freshwater,No,0,3,Yes, ,45.04828,-67.87131
+383546.932293302,4896909.51430926,477,521,Hall Pond,Paris,Oxford,HEBRON ACADEMY,Local,Carry-In, , , ,CI,Freshwater,Yes,0,5,Yes,Fully Accessible,44.21612,-70.4578
+377485.818209855,4934714.67595347,478,522,Androscoggin River,Mexico,Oxford,MEXICO,Local,Hard,12',40',14%,TR,Freshwater,No,3,3,No,Fully Accessible,44.55536,-70.54256
+588825.774896908,4922623.66437331,479,523,Pigon Hill Bay,Steuben,Hancock,STEUBEN,Local,Hard,12',75', ,TR,Part-Tide Ramp,No,0,0,No, ,44.45147,-67.88359
+532299.23319853,5222602.6108623,480,524,Soldier Pond,Wallagrass,Aroostook,WALLAGRASS,Local,Hard,20',75',15%,TR,Freshwater,No,3,0,No,Fully Accessible,47.15614,-68.57391
+475960.74513952,5124362.19497802,481,525,Indian Stream,T7 R12 WELS,Piscataquis,DACF,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,46.27242,-69.31199
+620111.829629575,5040587.42095465,482,526,Saint Croix River,Lambert Lake Twp,Washington,DACF,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,45.50848,-67.46237
+621210.16592097,5029374.82105028,483,527,Saint Croix River,Dyer Twp,Washington,DACF,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.4074,-67.45108
+425365.335412049,4868126.34642237,484,528,Cathance River,Topsham,Sagadahoc,TOPSHAM,Local,Carry-In, , , ,CI,All-Tide Ramp,No,0,3,No, ,43.96249,-69.93032
+348557.991452666,4865073.89967226,485,529,Burnt Meadow Pond,Brownfield,Oxford,DIFW,State,Hard, , , ,TR,Freshwater,No,7,6,No,Fully Accessible,43.92322,-70.88647
+520284.493870078,4943220.96223521,486,530,Jacob Buck Pond,Bucksport,Hancock,DIFW,State,Hard, , , ,TR,Freshwater,No,6,0,No,Fully Accessible,44.64207,-68.74422
+398534.234180677,4926043.81150475,487,531,Androscoggin River,Canton,Oxford,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No,Fully Accessible,44.48059,-70.27591
+555041.092091877,5030613.96365758,488,532,Dwinal Pond,Winn,Penobscot,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.42689,-68.2964
+512334.264970665,5012714.05576622,489,533,Piscataquis River,Medford,Piscataquis,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.267825,-68.84277
+428212.110854364,4920181.65442283,490,534,Belgrade Stream,Mount Vernon,Kennebec,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.43138,-69.90196
+358258.962833557,4905084.76329573,491,535,Crooked River,Albany Twp,Oxford,DIFW,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,44.28521,-70.77644
+402098.433138219,4884592.55009791,492,536,Androscoggin River,Auburn,Androscoggin,DIFW,State,Hard,12',46', ,TR,Freshwater,No,11,0,No, ,44.10798,-70.22333
+536829.820446186,4923282.57217139,493,537,McHeard Brook,Blue Hill,Hancock,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.46192,-68.53702
+364894.809939705,4879096.92187567,494,538,Stevens Brook,Bridgton,Cumberland,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.0526,-70.68663
+547781.827352889,5003355.2546259,495,539,Saponac Pond,Burlington,Penobscot,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,4,No, ,45.18207,-68.39182
+532697.968957023,4911363.97909133,496,540,First Pond,Blue Hill,Hancock,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.35482,-68.58971
+566196.89063544,5046082.29010244,497,541,Mattawamkeag River,Drew Plt,Penobscot,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.56514,-68.15172
+453794.990194285,4941597.95990837,498,542,Kennebec River,Fairfield,Somerset,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,Seasonal, ,44.62626,-69.58247
+540022.995720155,5015803.24995909,499,543,Upper Cold Stream Pond,Lincoln,Penobscot,DIFW,State,Hard, , , ,TR,Freshwater,No,4,4,No, ,45.2946,-68.48957
+638351.892708376,4986871.07420667,500,544,Moosehorn Stream,Charlotte,Washington,DIFW,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,45.0218,-67.24394
+431799.560203289,4984199.02323587,501,545,Tibbetts Pond,Concord Twp,Somerset,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.00797,-69.86544
+640002.564602143,4972920.12685908,502,546,Dennys River,Dennysville,Washington,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.89595,-67.22687
+639986.796004594,4973461.02747476,503,547,Dennys River,Edmunds Twp,Washington,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.90082,-67.22692
+591906.346934746,5188836.30122263,504,548,Nadeau Pond,Fort Fairfield,Aroostook,DIFW,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,46.84673,-67.79455
+465117.901110109,5057611.98477563,505,549,Roach River,Frenchtown Twp,Piscataquis,DIFW,State,Gravel, , , ,CI,Freshwater,No,0,5,No, ,45.67119,-69.44784
+511317.404287741,4956376.68718016,506,550,Souadabscook Stream,Hampden,Penobscot,DIFW,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,44.7607,-68.857
+642088.356159435,4982894.27886141,507,551,Pennamaquan Lake,Pembroke,Washington,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.98528,-67.19766
+348343.957338686,4975784.01479371,508,553,West Richardson Pond,Adamstown Twp,Franklin,DACF,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,44.91933,-70.9215
+469244.384777563,4974265.16967188,509,554,Big Indian Lake,St Albans,Somerset,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.92116,-69.38969
+399081.566891446,4972733.19413747,510,555,Carrabasset River,Salem Twp,Franklin,DIFW,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,44.90088,-70.27824
+596768.281175984,5002814.28419652,511,556,Grand Lake Stream,T27 ED BPP,Washington,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.17218,-67.76852
+598102.218602102,5002245.84140151,512,557,Grand Lake Stream,T27 ED BPP,Washington,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,45.16688,-67.75166
+592548.840615405,5028558.17555076,513,558,East Musquash Lake,Topsfield,Washington,DIFW,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,45.40443,-67.8174
+345889.066593222,4958802.43241303,514,559,Rapid River,Upton,Oxford,DIFW,State,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.76602,-70.94743
+637376.647469408,4956541.99838695,515,560,Indian Lake,Whiting,Washington,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,44.74909,-67.26454
+637255.5774296,4958914.34215421,516,561,Rocky Lake,Whiting,Washington,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,44.77046,-67.26543
+582279.583577216,5186221.66810754,517,563,Aroostook River,Caribou,Aroostook,DIFW,State,Gravel,10,90,16,TR,Freshwater,No,12,12,No,Barrier Free,46.824465,-67.921262
+415488.959570938,4941358.34694004,518,564,Sandy River,New Sharon,Franklin,DIFW,State,Carry-In/Hard,6,14, ,CI,Freshwater,No,3,3,No,Barrier Free,44.62062,-70.06526
+613314.372024326,5044346.16292286,519,565,Lambert Lake,Lambert Lake Twp,Washington,DIFW,State,Hard, , , ,TR,Freshwater,No,7,0,No, ,45.54344,-67.54849
+418405.664414296,4944062.25439892,520,567,Muddy Brook,New Sharon,Franklin,DIFW,State,Hard,6,30,13.5,CI,Freshwater,No,3,3,No,Barrier Free,44.645295,-70.028931
+613023.095087036,4966531.46046138,521,568,Bog Lake,Northfield,Washington,DIFW,State,Hard,12',54, ,TR,Freshwater,Yes,9,0,Yes,Fully Accessible,44.84325,-67.56987
+503879.255330954,4958477.2634801,522,569,Hermon Pond,Hermon,Penobscot,HERMON,Local,Hard,10',45', ,TR,Freshwater,Yes,0,0,No, ,44.779689,-68.950968
+376969.439714298,4972447.32795441,523,571,Middle Sandy River Pond,Sandy River Plt,Franklin,DIFW,State,Gravel, , , ,CI,Freshwater,No,0,5,No, ,44.89483,-70.55815
+449041.672979328,5118860.58200477,524,572,Caucomgomoc Lake,T7 R15 WELS,Piscataquis,SEVEN ISLANDS LAND MANAGEMENT,Local,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.221422,-69.660743
+619547.862450875,4967326.38570071,525,573,Second Lake,T18 ED BPP,Washington,DACF,State,Gravel, , , ,CI,Freshwater,No,0,3,No, ,44.84934,-67.48715
+622907.786520818,4965907.43600586,526,574,Rocky Lake,T18 ED BPP,Washington,DACF,State,Gravel, , , ,TR,Freshwater,No,3,0,No, ,44.836,-67.44499
+589324.582573148,4984415.19797404,527,576,First Machias Lake,T37 MD BPP,Washington,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,Seasonal, ,45.00757,-67.86651
+589897.52380777,4974603.46121789,528,577,Salmon Pond,T30 MD BPP,Washington,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,No, ,44.91919,-67.86099
+591780.039548105,4973133.5347162,529,578,Machias River,T31 MD BPP,Washington,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,Yes, ,44.90572,-67.83741
+493343.499735037,5066207.24842875,530,579,Fourth Debsconeag Lake,T1 R11 WELS,Piscataquis,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,No, ,45.7494,-69.08558
+485501.424871165,5067810.46058686,531,580,Pollywog Pond,Rainbow Twp,Piscataquis,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,No, ,45.76371,-69.18645
+485458.91620331,5066258.45537132,532,581,Wadleigh Pond,T1 R11 WELS,Piscataquis,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,No, ,45.74974,-69.18695
+486053.975938893,5064538.33972543,533,582,Wadleigh Pond,T1 R11 WELS,Piscataquis,DACF,State,Gravel, , , ,CI,Freshwater,No,2,0,No, ,45.73427,-69.17925
+370842.771853499,5020339.33062167,534,583,Bag Pond,Chain of Ponds Twp,Franklin,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,Yes, ,45.32468,-70.64807
+410833.272994588,4844817.01057981,535,584,Casco Bay,Chebeague Island,Cumberland,CHEBEAGUE ISLAND,Local,Hard,20', , ,TR,All-Tide Ramp,Yes,0,56,No, ,43.75104,-70.10754
+443771.822355556,5080925.68369482,536,585,Moosehead Lake,Big W Twp,Somerset,DACF,State,Gravel, , , ,CI,Freshwater,No,6,2,Seasonal, ,45.87961,-69.72459
+416836.746852326,5012725.84924691,537,587,Pierce Pond,Pierce Pond Twp,Somerset,MAINE WILDERNESS WATERSHED TRUST,Local,Gravel, , , ,CI,Freshwater,No,0,2,No, ,45.26312,-70.06003
+414561.585982474,5011011.69784959,538,588,Pierce Pond,Pierce Pond Twp,Somerset,PLUM CREEK,Local,Gravel, , , ,TR,Freshwater,No,0,15,No, ,45.24742,-70.08873
+596037.657452892,5003883.23546955,539,589,West Grand Lake,Grand Lake Stream Plt,Washington,WOODLAND PULP,Local,Hard, , , ,TR,Freshwater,Yes,0,2,No, ,45.1819,-67.77761
+442342.884337013,5032418.41138656,540,590,Big Indian Pond,Moosehead Jct Twp,Piscataquis,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,No, ,45.44292,-69.73725
+395483.040954429,4996242.17872789,541,591,Stratton Brook Pond,Wyman Twp,Franklin,DACF,State,Gravel, , , ,CI,Freshwater,No,0,1,No, ,45.11193,-70.32869
+402852.835901214,5002451.17326017,542,592,Flagstaff Lake,Dead River Twp,Somerset,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,No, ,45.16886,-70.23623
+406361.54662389,5008089.76603404,543,593,Flagstaff Lake,T3 R4 BKP WKR,Somerset,DACF,State,Gravel, , , ,TR,Freshwater,No,2,0,No, ,45.22008,-70.19265
+406118.38488967,5009274.52658179,544,594,DEAD RIVER,T3 R4 BKP WKR,Somerset,DACF,State,Gravel, , , ,CI,Freshwater,No,0,3,No, ,45.23071,-70.19597
+389012.204650252,5003187.03542876,545,595,Flagstaff Lake,Bigelow Twp,Somerset,DACF,State,Gravel, , , ,CI,Freshwater,No,0,3,No, ,45.17344,-70.41247
+388854.346710935,5004854.44703373,546,596,Flagstaff Lake,Flagstaff Twp,Somerset,DACF,State,Gravel, , , ,CI,Freshwater,No,0,3,No, ,45.18842,-70.41485
+407983.621954923,4998961.31781583,547,597,Flagstaff Lake,Dead River Twp,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Gravel, , , ,TR,Freshwater,No,2,0,No, ,45.13814,-70.17031
+359194.835205164,4863963.79408786,548,598,Middle Pond,Hiram,Oxford,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,No, ,43.91534,-70.75374
+488693.345844788,5111721.99297639,549,599,Coffeelos Pond,T6 R11 WELS,Piscataquis,DACF,State,Gravel, , , ,CI,Freshwater,No,0,2,No, ,46.15899,-69.14644
+524727.150583424,4908523.15726249,550,600,Walker Pond,Sedgwick,Hancock,SEDGWICK/BROOKSVILLE,Local,Hard,20',45',12%,TR,Freshwater,Yes,8,0,Yes, ,44.32956,-68.68986
+432914.059927996,5033797.4627161,551,601,Indian Pond,Indian Stream Twp,Somerset,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Hard,10',66',15%,TR,Freshwater,No,10,0,Yes, ,45.45449,-69.85799
+439874.148563606,5043884.44253964,552,602,Indian Pond,Big Moose Twp,Piscataquis,BROOKFIELD RENEWABLE ENERGY GROUP,Local,Gravel,15', ,8%,TR,Freshwater,No,15,0,Seasonal, ,45.54591,-69.77022
+429678.959840251,4959612.54761727,553,603,Kennebec River,Starks,Somerset,"MADISON PAPER INDUSTRIES, INC.",Local,Hard,10', ,22.5%,CI,Freshwater,No,0,3,No, ,44.78646,-69.88893
+429742.86426632,4959016.3724723,554,604,Kennebec River,Starks,Somerset,"MADISON PAPER INDUSTRIES, INC.",Local,Hard,20',75',13%,CI,Freshwater,No,0,3,No, ,44.7811,-69.88804
+516372.723235297,4938694.44675658,555,605,Silver Lake,Bucksport,Hancock,BUCKSPORT,Local,Hard,12', ,11%,TR,Freshwater,Yes,15,0,No,Fully Accessible,44.60142,-68.79369
+530647.759658338,5233643.80449873,556,606,St John River,Fort Kent,Aroostook,FORT KENT,Local,Hard,12',50',10%,TR,Freshwater,No,0,0,No, ,47.25557,-68.59494
+516546.295286386,4938472.72750311,557,609,Silver Lake,Bucksport,Hancock,BUCKSPORT,Local,Carry-In, , , ,CI,Freshwater,No,0,7,No, ,44.59942,-68.79151
+364287.314572015,4847571.21385595,558,610,Horne Pond,Limington,York,LIMINGTON,Local,Hard,12',42,12%,TR,Freshwater,Yes,12,0,No,Fully Accessible,43.768765,-70.686179
+524534.289955391,4904183.15774326,559,611,Eggemoggin Reach,Deer Isle,Hancock,DEER ISLE,Local,Hard,20',115,13.5%,TR,Part-Tide Ramp,Yes,8,9,Yes,Fully Accessible,44.290494,-68.692483
+526091.533909671,4970182.11545216,560,612,Stillwater River,Orono,Penobscot,ORONO,Local,Carry-In, , , ,CI,Freshwater,No,0,0,No, ,44.884591,-68.669616
+463936.533156732,4914124.22376885,561,613,Beech Pond,Palermo,Waldo,DIFW,State,Carry-In, , , ,CI,Freshwater,No,3,0,No,Barrier Free,44.37951,-69.45271
+591885.393124219,5173048.72521359,562,614,Monson Pond,Fort Fairfield,Aroostook,DIFW,State,Gravel, , , ,TR,Freshwater,No,0,0,No, ,46.70469,-67.79799
+405447.379559943,4850145.81682185,563,618,Royal River,Yarmouth,Cumberland,YARMOUTH,Local,Hard,20',70,14%,TR,All-Tide Ramp,Yes,15,10,Seasonal,Barrier Free,43.798342,-70.175364
+476691.836120353,5178942.55531668,564,619,Allagash River,T13 R12 WELS,Aroostook,DACF,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,46.763636,-69.30524
+485065.836748547,5199829.91652572,565,621,Allagash River,T15 R11 WELS,Aroostook,DACF,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,46.95184,-69.19626
+486362.395399663,5200124.62938273,566,622,Allagash River,T15 R11 WELS,Aroostook,DACF,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,46.95452,-69.17923
+477750.70427088,4884069.44962445,567,624,South Pond,Warren,Knox,DACF,State,Gravel,10', ,8%,TR,Freshwater,No,3,3,No, ,44.109482,-69.278024
+475837.106479133,5153677.41347296,568,625,Allagash River,T10 R12 WELS,Aroostook,DACF,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,46.53624,-69.31511
+517607.485049531,5053792.98625492,569,626,Quakish Lake,T3 INDIAN PURCHASE,Penobscot,GREAT LAKES HYDRO AMERICA,Local,Hard, , , ,TR,Freshwater,No,6,0,No, ,45.63747,-68.774079
+526638.107421849,5054068.72920751,570,627,Dolby Pond,Millinocket,Penobscot,GREAT LAKES HYDRO AMERICA,Local,Hard, , , ,TR,Freshwater,No,0,0,No, ,45.639664,-68.658194
+529023.640236737,5056930.02507589,571,629,Dolby Pond,Millinocket,Penobscot,GREAT LAKES HYDRO AMERICA,Local,Gravel, , , ,TR,Freshwater,No,0,0,No, ,45.665322,-68.627414
+515201.227098789,5032273.66231006,572,630,Endless Lake,T3 R9 NWP,Penobscot,DACF,State,Gravel, , , ,CI,Freshwater,No,0,0,No, ,45.443831,-68.805622
+553484.185276102,5054187.04780834,573,631,Molunkus Lake,Molunkus Twp,Aroostook,DACF,State,Gravel,12', ,8%,TR,Freshwater,No,2,0,No, ,45.639179,-68.313725
+457065.50035324,5047085.04596144,574,633,Moosehead Lake,Beaver Cove Plt,Piscataquis,DACF,State,Hard,40', , ,TR,Freshwater,Yes,0,0,Yes, ,45.57599,-69.55029
+406219.30198182,4867214.52497644,575,634,Runaround Pond,Durham,Androscoggin,DURHAM,Local,Carry-In, , , ,CI,Freshwater,No,0,0,Yes, ,43.95209,-70.16877
+395233.5477609,4921474.1430627,576,637,Anasagunticook Lake,Canton,Oxford,CANTON,Local,Hard, , , ,TR,Freshwater,No,12,7,No, ,44.43899,-70.31648
+483936.333975324,5003110.15652721,577,638,Big Wilson Stream,Willimantic,Piscataquis,DIFW,State,Hard, , , ,TR,Freshwater,No,0,0,No, ,45.1813,-69.20446
+565258.762078013,5209948.35888404,578,639,Little Madawaska River,Stockholm,Aroostook,STOCKHOLM,Local,Hard,12',60,13%,TR,Freshwater,No,6,0,No, ,47.03984,-68.14098

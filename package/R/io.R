@@ -205,3 +205,21 @@ read_labs = function(filename = oame_path("LABS", "me_marine_labs.csv.gz")) {
   readr::read_csv(filename) |>
     dplyr::filter(!dplyr::if_any(c(lat, long), is.na))
 }
+
+#' Reads coastal boat launch data
+#' 
+#' @export
+#' @param filename chr, the path specification for the file
+#' @return tibble
+read_boat_launches = function(filename = oame_path("BoatLaunches", "me_coastal_boat_launches.rds")) {
+  readRDS(filename)
+}
+
+#' Reads aquaculture lease data
+#' 
+#' @export
+#' @param filename chr, the path specification for the file
+#' @return tibble
+read_aq_leases = function(filename = oame_path("Aquaculture", "DMR_Maine_Aquaculture_Leases.rds")) {
+  readRDS(filename)
+}
