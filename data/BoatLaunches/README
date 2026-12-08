@@ -1,0 +1,3 @@
+Maine boat launch data obtained from Maine GeoLibrary at https://arcg.is/n194r3
+
+Data was then filtered using script prep_boat_launch.R
