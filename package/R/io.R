@@ -214,3 +214,12 @@ read_labs = function(filename = oame_path("LABS", "me_marine_labs.csv.gz")) {
 read_boat_launches = function(filename = oame_path("BoatLaunches", "me_coastal_boat_launches.rds")) {
   readRDS(filename)
 }
+
+#' Reads aquaculture lease data
+#' 
+#' @export
+#' @param filename chr, the path specification for the file
+#' @return tibble
+read_aq_leases = function(filename = oame_path("Aquaculture", "DMR_Maine_Aquaculture_Leases.rds")) {
+  readRDS(filename)
+}
