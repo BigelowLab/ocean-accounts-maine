@@ -1,4 +1,4 @@
-
+# Ocean Accounts Maine - pilot web application
 
 suppressPackageStartupMessages({
   library(oame)
@@ -17,6 +17,7 @@ OCEAN_ECON = oame::read_ocean_economy()
 DMR = oame::read_dmr_landings("modern") |>
   oame::prep_dmr_landings_county()
 LABS = oame::read_labs()
+LAUNCHES = oame::read_boat_launches()
 
 filter_choices <- sort(unique(LABS$category))
 pal <- colorFactor(c("#2C6E8F", "#E0A030", "#5B8C3A"), domain = filter_choices)
@@ -137,7 +138,7 @@ server <- function(input, output, session) {
                                         choices = c("Weight" = "weight", "Value" = "value", "Trips" = "trip_n", "Harvesters" = "harv_n"),
                                         selected="value",
                                         icon = icon("filter")))),
-                        card_body(plotOutput("dmr_timeseries"))),
+                        card_body(plotlyOutput("dmr_timeseries"))),
                    
                    card(full_screen = TRUE,
                         card_header("Ecosystem Funding"))),
@@ -201,7 +202,7 @@ server <- function(input, output, session) {
                                     choices = c("Weight" = "weight", "Value" = "value", "Trips" = "trip_n", "Harvesters" = "harv_n"),
                                     selected="value",
                                     icon = icon("filter")))),
-                    card_body(plotOutput("dmr_timeseries"))),
+                    card_body(plotlyOutput("dmr_timeseries"))),
                
                card(full_screen = TRUE,
                     card_header("Ecosystem Funding")))
@@ -256,18 +257,14 @@ server <- function(input, output, session) {
   
   ## DMR Card
   
-  dmrMap_species = reactive({
-    input$dmrMapSpecies
-  }) 
-  dmrMap_varname = reactive({
-    input$dmrMapVariable
-  }) 
-  
-  output$dmr_timeseries = renderPlot({
-    spp = dmrMap_species()
-    varname = dmrMap_varname()
-    suppressWarnings(oame::plot_landings(x = DMR, spp=spp, varname = varname))
+  landings_data = reactive({
+    dplyr::filter(DMR, .data$species %in% input$dmrMapSpecies) |>
+      oame::aggregate_dmr_landings_county()
     
+  })
+  
+  output$dmr_timeseries = renderPlotly({
+    oame::plot_landings_i(plot_data = landings_data(), varname = input$dmrMapVariable)
   })
   
   ## Map

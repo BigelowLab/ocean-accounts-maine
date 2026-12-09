@@ -9,6 +9,8 @@ plot_landings(x, spp, varname)
 \arguments{
 \item{x}{tibble of landings data from DMR}
 
+\item{spp}{character string of species choice}
+
 \item{varname}{character string variable for y axis}
 }
 \value{

@@ -6,7 +6,7 @@
 #' @returns a ggplot
 plot_census = function(plot_data = oame::read_census(),
                        y_var = "population") {
-  ylabel <- case_when(
+  ylabel <- dplyr::case_when(
     y_var == "population" ~ "Population",
     y_var == "housing" ~ "Housing Units",
     y_var == "med_home_value" ~ "Median Home Value ($)"
