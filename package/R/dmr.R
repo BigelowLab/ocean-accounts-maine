@@ -154,26 +154,52 @@ plot_dmr_county = function(x = "year",
 #' Plots DMR landings data over time for different variables
 #' 
 #' @export
-#' @param x tibble of landings data from DMR
+#' @param plot_data tibble of landings data from DMR
 #' @param varname character string variable for y axis
-#' @returns a ggplot
-plot_landings = function(x, spp, varname) {
-  
-  ylabel <- case_when(
+#' @returns an interactive plot using plotly
+plot_landings_i = function(plot_data, varname = "value") {
+  ylabel <- dplyr::case_when(
     varname == "trip_n" ~ "Number of Trips",
     varname == "harv_n" ~ "Number of Harvestors",
     varname == "weight" ~ "Weight (lbs)",
     varname == "value" ~ "Value ($)"
   )
-  
-  x = prep_dmr_landings_county(x) |>
-    dplyr::ungroup() |>
-    dplyr::filter(.data$species %in% spp) |>
-    oame::aggregate_dmr_landings_county()
-  
-  ggplot2::ggplot(data=x, ggplot2::aes(x=year, y=!!ensym(varname), color=county)) +
-    ggplot2::geom_line() + 
-    ggplot2::geom_point(ggplot2::aes(shape = county)) + 
-    ggplot2::ylab(ylabel) +
-    ggplot2::theme_bw()
+
+  plotly::plot_ly(plot_data, x = ~year, y=~get(varname), 
+                  type = "scatter", 
+                  mode="lines+markers",
+                  color=~county, connectgaps=TRUE) |>
+    plotly::layout(hovermode = "x unified",
+                   #hoversort = "value ascending",
+                   hoverlabel = list(namelength=-1),
+                   xaxis = list(title = ""),
+                   yaxis = list(title = ylabel))
 }
+
+# Plots DMR landings data over time for different variables
+# 
+# @export
+# @param x tibble of landings data from DMR
+# @param spp character string of species choice
+# @param varname character string variable for y axis
+# @returns a ggplot
+#plot_landings = function(x, spp, varname) {
+#  
+#  ylabel <- dplyr::case_when(
+#    varname == "trip_n" ~ "Number of Trips",
+#    varname == "harv_n" ~ "Number of Harvestors",
+#    varname == "weight" ~ "Weight (lbs)",
+#    varname == "value" ~ "Value ($)"
+#  )
+#  
+#  x = prep_dmr_landings_county(x) |>
+#    dplyr::ungroup() |>
+#    dplyr::filter(.data$species %in% spp) |>
+#    oame::aggregate_dmr_landings_county()
+#  
+#  ggplot2::ggplot(data=x, ggplot2::aes(x=year, y=!!ensym(varname), color=county)) +
+#    ggplot2::geom_line() + 
+#    ggplot2::geom_point(ggplot2::aes(shape = county)) + 
+#    ggplot2::ylab(ylabel) +
+#    ggplot2::theme_bw()
+#}
