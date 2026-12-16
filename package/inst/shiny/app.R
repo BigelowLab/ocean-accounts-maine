@@ -4,7 +4,6 @@ suppressPackageStartupMessages({
   library(oame)
   library(shiny)
   library(bslib)
-  library(bigelowshinytheme)
   library(leaflet)
   library(dplyr)
   library(plotly)
@@ -20,192 +19,212 @@ LABS = oame::read_labs()
 LAUNCHES = oame::read_boat_launches()
 
 filter_choices <- sort(unique(LABS$category))
-pal <- colorFactor(c("#2C6E8F", "#E0A030", "#5B8C3A"), domain = filter_choices)
+source("moa_design.R")  # design colours (moa_colors) and theme (moa_theme)
+
+# Map marker colours: the design's series colours, in order, one per category
+pal <- colorFactor(moa_colors$series[seq_along(filter_choices)], domain = filter_choices)
+
+# Key infrastructure layer list, used by the Map and Dashboard screens:
+# one checkbox per research type, each with a dot in its map marker colour,
+# so the list doubles as the map's colour key.
+map_filter_input <- function(label = "Key infrastructure") {
+  checkboxGroupInput(
+    inputId = "map_filter",
+    label = label,
+    choiceNames = lapply(filter_choices, function(x) tagList(
+      span(class = "moa-layer-name", x),
+      span(class = "moa-dot", `aria-hidden` = "true",
+           style = paste0("background-color:", pal(x)))
+    )),
+    choiceValues = filter_choices,
+    selected = filter_choices,
+    width = "100%"
+  )
+}
+
+# Map legend overlay (bottom-right of the Map and Split maps): one row per
+# research type with its marker colour. Static HTML, no server code needed.
+map_legend <- function() {
+  tags$aside(class = "moa-map-legend", `aria-label` = "Map legend",
+             div(class = "moa-legend-title", "Legend"),
+             lapply(filter_choices, function(x) div(class = "moa-legend-row",
+                                                    span(class = "moa-dot", `aria-hidden` = "true",
+                                                         style = paste0("background-color:", pal(x))),
+                                                    x)))
+}
+
 
 
 ui <- page_fillable(
-  theme = bigelowshinytheme::bigelow_theme(),
+  theme = moa_theme,
   #includeCSS("www/additionalStyles.css"),
-  bigelow_header(h2("Ocean Accounts Maine"),
-                 #div(
-                 #  class = "btn-group",
-                 #  role = "group",
-                 #  actionButton("left", "Map"),
-                 #  actionButton("middle", "Split"),
-                 #  actionButton("right", "Dashboard")
-                 #),
-                 radioGroupButtons(inputId="ui_select", label=NULL, choices=c("Map", "Split", "Dashboard"))
+  tags$header(class = "moa-topbar d-flex justify-content-between align-items-center gap-4",
+              # Logo links back to the landing page
+              tags$a(class = "moa-logo", href = "https://noep.bigelow.org",
+                     tags$img(src = "logo.svg", alt = "Maine Ocean Account home",
+                              height = 36)),
+              #div(
+              #  class = "btn-group",
+              #  role = "group",
+              #  actionButton("left", "Map"),
+              #  actionButton("middle", "Split"),
+              #  actionButton("right", "Dashboard")
+              #),
+              radioGroupButtons(inputId="ui_select", label=NULL, choices=c("Map", "Split", "Dashboard"))
   ),
   padding = "1rem",
   gap = "1rem",
   uiOutput("ui_layout"),
-  bigelowshinytheme::bigelow_footer("Maine Technology Institute")
+  tags$footer(class = "moa-footer", "Maine Technology Institute")
 )
 
 server <- function(input, output, session) {
-
+  
   output$ui_layout = renderUI({
     switch(input$ui_select,
            "Map" = {
-             layout_sidebar(
-               sidebar = sidebar(
-                 virtualSelectInput(inputId="map_filter",
-                                    label = "Map Filter",
-                                    choices=list(
-                                      "Research"= c("Non-profit", "Academic", "State Agency", "Investment")
-                                    ),
-                                    multiple=TRUE,
-                                    selected=c("Non-profit", "Academic", "State Agency", "Investment"),
-                                    keepAlwaysOpen=TRUE)
-               ),
-               leafletOutput("research_map", height=800)
-             )
+             # Full-screen map with a floating layer panel (map wireframe)
+             div(class = "moa-map-stage",
+                 leafletOutput("research_map", height = "100%"),
+                 tags$section(class = "moa-map-panel", `aria-label` = "Data layers",
+                              h2(class = "moa-panel-title", "Data layers"),
+                              map_filter_input("Key infrastructure")),
+                 map_legend())
            },
            "Split" = {
-             page_fillable(
-               layout_columns(
-                 fill = FALSE, gap = "1rem",
-                 value_box(
-                   title = "Ocean economy GDP",
-                   value = textOutput("gdp_val"),
-                   showcase = icon("location-dot"),
-                   theme = "primary"
+             # Full-screen map with a floating data panel (split wireframe).
+             # Every input and output keeps its original ID, so the server
+             # code is unchanged.
+             div(class = "moa-map-stage",
+                 leafletOutput("research_map", height = "100%"),
+                 tags$section(class = "moa-map-panel moa-data-panel", `aria-label` = "Data panel",
+                              h2(class = "moa-panel-title", "Blue economy"),
+                              navset_underline(
+                                selected = "Chart",
+                                nav_panel("Layers", map_filter_input("Key infrastructure")),
+                                nav_panel("Chart",
+                                          # Picks which chart shows; handled in the browser only
+                                          selectInput("split_chart", "Chart contents", width = "100%",
+                                                      choices = c("Blue economy", "Activity & leases")),
+                                          conditionalPanel(
+                                            "input.split_chart == 'Blue economy'",
+                                            div(class = "moa-filters",
+                                                selectInput("oe_var", "Measure", width = "180px",
+                                                            choices = c("GDP" = "gdp",
+                                                                        "Real GDP" = "rgdp",
+                                                                        "Establishments" = "establishments",
+                                                                        "Emplyment" = "employment",
+                                                                        "Wages" = "wages"),
+                                                            selected = "gdp"),
+                                                selectInput("oe_area", "Area", width = "180px",
+                                                            choices = unique(OCEAN_ECON$county),
+                                                            selected = "Maine State")),
+                                            plotlyOutput("ocean_econ_plot", height = "320px")
+                                          ),
+                                          conditionalPanel(
+                                            "input.split_chart == 'Activity & leases'",
+                                            div(class = "moa-filters",
+                                                selectInput("dmrMapSpecies", "Species", width = "180px",
+                                                            choices = unique(DMR$species),
+                                                            selected = "Lobster American"),
+                                                selectInput("dmrMapVariable", "Metric", width = "180px",
+                                                            choices = c("Weight" = "weight", "Value" = "value",
+                                                                        "Trips" = "trip_n", "Harvesters" = "harv_n"),
+                                                            selected = "value")),
+                                            plotlyOutput("dmr_timeseries", height = "320px")
+                                          )
+                                )
+                              )
                  ),
-                 value_box(
-                   title = "Total establishments",
-                   value = textOutput("estab_val"),
-                   showcase = icon("location-dot"),
-                   theme = "primary"
-                 ),
-                 value_box(
-                   title = "Total jobs",
-                   value = textOutput("job_val"),
-                   showcase = icon("location-dot"),
-                   theme = "primary"
-                 ),
-                 value_box(
-                   title = "Total wages",
-                   value = textOutput("wage_val"),
-                   showcase = icon("location-dot"),
-                   theme = "primary"
-                 )
-               ),
-               layout_columns(
-                 col_widths = c(6,6), 
-                 #row_heights = c(1, 2),
-                 gap = "1rem",
-                 layout_columns(
-                   col_widths = c(12,12,12),
-                   row_heights = c(1,1,1),
-                   gap = "1rem",
-                   
-                   card(id = "blue_economy_card", 
-                        full_screen = TRUE,
-                        card_header("Blue Economy",
-                                    tooltip(bs_icon("info-circle"),"Blue Economy timeseries information"),
-                                    toolbar(align = "right",
-                                            toolbar_input_select(
-                                              id = "oe_var",
-                                              label = "Variable",
-                                              choices = c("GDP" = "gdp", 
-                                                          "Real GDP" = "rgdp", 
-                                                          "Establishments" = "establishments", 
-                                                          "Emplyment" = "employment", 
-                                                          "Wages" = "wages"),
-                                              selected="gdp",
-                                              icon = icon("filter")),
-                                            toolbar_input_select(
-                                              id = "oe_area",
-                                              label = "Area",
-                                              choices = unique(OCEAN_ECON$county),
-                                              selected="Maine State",
-                                              icon = icon("filter")))),
-                        card_body(plotlyOutput("ocean_econ_plot"))),
-                   card(id = "activity_lease_card", 
-                        full_screen = TRUE,
-                        card_header("Activity & Leases",
-                                    toolbar(
-                                      align = "right",
-                                      toolbar_input_select(
-                                        id = "dmrMapSpecies",
-                                        label = "Species",
-                                        choices = unique(DMR$species),
-                                        selected="Lobster American",
-                                        icon = icon("fish")),
-                                      toolbar_input_select(
-                                        id = "dmrMapVariable",
-                                        label = "Variable",
-                                        choices = c("Weight" = "weight", "Value" = "value", "Trips" = "trip_n", "Harvesters" = "harv_n"),
-                                        selected="value",
-                                        icon = icon("filter")))),
-                        card_body(plotlyOutput("dmr_timeseries"))),
-                   
-                   card(full_screen = TRUE,
-                        card_header("Ecosystem Funding"))),
-                 
-                 card(full_screen = TRUE,
-                      card_header("Key Infrastructure"),
-                      layout_sidebar(
-                        sidebar = sidebar(
-                          virtualSelectInput(inputId="map_filter",
-                                             label = "Map Filter",
-                                             choices=list(
-                                               "Research"= c("Non-profit", "Academic", "State Agency", "Investment")
-                                             ),
-                                             multiple=TRUE,
-                                             selected=c("Non-profit", "Academic", "State Agency", "Investment"),
-                                             keepAlwaysOpen=TRUE)
-                        ),
-                        leafletOutput("research_map")))
-               )
-             )
+                 map_legend())
            },
            "Dashboard" = {
+             # Layout follows the dashboard wireframe:
+             #   row 1: four headline numbers
+             #   row 2: left (9/12) = two chart cards, benchmark, two bottom cards
+             #          right (3/12) = Key infrastructure map, full height
              layout_column_wrap(
-               width=1,
-               gap = "1rem",
-               card(id = "blue_economy_card", 
-                    full_screen = TRUE,
-                    card_header("Blue Economy",
-                                toolbar(align = "right",
-                                        toolbar_input_select(
-                                          id = "oe_var",
-                                          label = "Variable",
-                                          choices = c("GDP" = "gdp", 
-                                                      "Real GDP" = "rgdp", 
-                                                      "Establishments" = "establishments", 
-                                                      "Emplyment" = "employment", 
-                                                      "Wages" = "wages"),
-                                          selected="gdp",
-                                          icon = icon("filter")),
-                                        toolbar_input_select(
-                                          id = "oe_area",
-                                          label = "Area",
-                                          choices = unique(OCEAN_ECON$county),
-                                          selected="Maine State",
-                                          icon = icon("filter")))),
-                    card_body(plotlyOutput("ocean_econ_plot"))),
-               card(id = "activity_lease_card", 
-                    full_screen = TRUE,
-                    card_header("Activity & Leases",
-                                toolbar(
-                                  align = "right",
-                                  toolbar_input_select(
-                                    id = "dmrMapSpecies",
-                                    label = "Species",
-                                    choices = unique(DMR$species),
-                                    selected="Lobster American",
-                                    icon = icon("fish")),
-                                  toolbar_input_select(
-                                    id = "dmrMapVariable",
-                                    label = "Variable",
-                                    choices = c("Weight" = "weight", "Value" = "value", "Trips" = "trip_n", "Harvesters" = "harv_n"),
-                                    selected="value",
-                                    icon = icon("filter")))),
-                    card_body(plotlyOutput("dmr_timeseries"))),
+               width = 1, heights_equal = "row", fill = FALSE, gap = "1rem",
                
-               card(full_screen = TRUE,
-                    card_header("Ecosystem Funding")))
+               # Row 1: headline numbers
+               layout_columns(
+                 fill = FALSE, gap = "1rem",
+                 value_box(title = "Ocean economy GDP",     value = textOutput("gdp_val")),
+                 value_box(title = "Total establishments",  value = textOutput("estab_val")),
+                 value_box(title = "Total jobs",            value = textOutput("job_val")),
+                 value_box(title = "Total wages",           value = textOutput("wage_val"))
+               ),
+               
+               # Row 2: main area and map
+               layout_columns(
+                 col_widths = c(9, 3), gap = "1rem",
+                 
+                 # Left: stacked sections
+                 layout_column_wrap(
+                   width = 1, heights_equal = "row", fill = FALSE, gap = "1rem",
+                   
+                   # Two chart cards side by side
+                   layout_columns(
+                     col_widths = c(8, 4), fill = FALSE, gap = "1rem",
+                     card(id = "blue_economy_card",
+                          full_screen = TRUE,
+                          card_header("Blue economy"),
+                          card_body(
+                            layout_columns(
+                              col_widths = c(6, 6), fill = FALSE, gap = "0.75rem",
+                              selectInput("oe_var", "Measure", width = "100%",
+                                          choices = c("GDP" = "gdp",
+                                                      "Real GDP" = "rgdp",
+                                                      "Establishments" = "establishments",
+                                                      "Emplyment" = "employment",
+                                                      "Wages" = "wages"),
+                                          selected = "gdp"),
+                              selectInput("oe_area", "Area", width = "100%",
+                                          choices = unique(OCEAN_ECON$county),
+                                          selected = "Maine State")
+                            ),
+                            plotlyOutput("ocean_econ_plot")
+                          )),
+                     card(id = "activity_lease_card",
+                          full_screen = TRUE,
+                          card_header("Activity & leases"),
+                          card_body(
+                            layout_columns(
+                              col_widths = c(6, 6), fill = FALSE, gap = "0.75rem",
+                              selectInput("dmrMapSpecies", "Species", width = "100%",
+                                          choices = unique(DMR$species),
+                                          selected = "Lobster American"),
+                              selectInput("dmrMapVariable", "Metric", width = "100%",
+                                          choices = c("Weight" = "weight", "Value" = "value",
+                                                      "Trips" = "trip_n", "Harvesters" = "harv_n"),
+                                          selected = "value")
+                            ),
+                            plotlyOutput("dmr_timeseries")
+                          ))
+                   ),
+                   
+                   # Placeholder: benchmark table (needs new outputs; see list)
+                   card(card_header("Benchmark")),
+                   
+                   # Two bottom cards
+                   layout_columns(
+                     col_widths = c(6, 6), fill = FALSE, gap = "1rem",
+                     card(full_screen = TRUE,
+                          card_header("Ecosystem Funding")),
+                     # Placeholder: infrastructure summary (needs new outputs; see list)
+                     card(card_header("Infrastructure"))
+                   )
+                 ),
+                 
+                 # Right: map, stretches to the height of the left column
+                 card(full_screen = TRUE,
+                      card_header("Key infrastructure"),
+                      card_body(
+                        map_filter_input("Research type"),
+                        leafletOutput("research_map")
+                      ))
+               )
+             )
            })
   })
   
@@ -235,14 +254,14 @@ server <- function(input, output, session) {
     max(d$establishments)
   })
   
-  output$estab_val = renderText(total_establishments())
+  output$estab_val = renderText(label_comma()(total_establishments()))
   
   total_jobs = reactive({
     d = dplyr::filter(ocean_econ_data(), sector == "Ocean Economy", year == max(year))
     max(d$employment)
   })
   
-  output$job_val = renderText(total_jobs())
+  output$job_val = renderText(label_comma()(total_jobs()))
   
   total_wages = reactive({
     d = dplyr::filter(ocean_econ_data(), sector == "Ocean Economy", year == max(year))
@@ -250,9 +269,12 @@ server <- function(input, output, session) {
   })
   
   output$wage_val = renderText(label_currency()(total_wages()))
-
+  
   output$ocean_econ_plot = renderPlotly({
-    suppressWarnings(oame::plot_ocean_economy_i(ocean_econ_data(), y_var = input$oe_var))
+    input$ui_select  # redraw on screen switch so the chart fits its new space
+    moa_style_plotly(  # design colours, axes and legend (see moa_design.R)
+      suppressWarnings(oame::plot_ocean_economy_i(ocean_econ_data(), y_var = input$oe_var))
+    )
   })
   
   ## DMR Card
@@ -264,7 +286,10 @@ server <- function(input, output, session) {
   })
   
   output$dmr_timeseries = renderPlotly({
-    oame::plot_landings_i(plot_data = landings_data(), varname = input$dmrMapVariable)
+    input$ui_select  # redraw on screen switch so the chart fits its new space
+    moa_style_plotly(  # design colours, axes and legend (see moa_design.R)
+      oame::plot_landings_i(plot_data = landings_data(), varname = input$dmrMapVariable)
+    )
   })
   
   ## Map
@@ -273,10 +298,14 @@ server <- function(input, output, session) {
     dplyr::filter(LABS, category %in% input$map_filter)
   })
   
-  observe({
+  output$research_map = renderLeaflet({
     d <- mapdata()
-    proxy <- leafletProxy("research_map") |> clearMarkers()
-    if (nrow(d) == 0) return()
+    m <- oame::map_labs(d) |>
+      clearMarkers() |>   # drop map_labs' default blue pins (keeps its OpenStreetMap tiles)
+      # Zoom buttons top-right, clear of the layer panel. (No legend: the
+      # coloured dots in the layer list are the colour key.)
+      htmlwidgets::onRender("function(el, x) { this.zoomControl.setPosition('topright'); }")
+    if (nrow(d) == 0) return(m)
     
     entry <- sprintf(
       '<b><a href="%s" target="_blank">%s</a></b><br>%s',
@@ -284,23 +313,19 @@ server <- function(input, output, session) {
       htmltools::htmlEscape(d$address)
     )
     groups <- split(seq_len(nrow(d)), paste(d$lat, d$long))
-    m <- data.frame(
+    pts <- data.frame(
       lat   = sapply(groups, function(i) d$lat[i[1]]),
       long  = sapply(groups, function(i) d$long[i[1]]),
       type  = sapply(groups, function(i) d$category[i[1]]),
       popup = sapply(groups, function(i) paste(entry[i], collapse = "<hr>"))
     )
     
-    proxy |>
+    m |>
       addCircleMarkers(
-        lng = m$long, lat = m$lat, popup = m$popup,
-        radius = 7, weight = 1.5, color = "white",
-        fillColor = pal(m$type), fillOpacity = 0.9
+        lng = pts$long, lat = pts$lat, popup = pts$popup,
+        radius = 7, weight = 1.5, color = "white", opacity = 1,
+        fillColor = pal(pts$type), fillOpacity = 1
       )
-  })
-  
-  output$research_map = renderLeaflet({
-    oame::map_labs(mapdata())
   })
 }
 

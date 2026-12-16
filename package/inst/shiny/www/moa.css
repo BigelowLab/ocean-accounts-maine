@@ -1,0 +1,679 @@
+/* Maine Ocean Account - app stylesheet
+   Styling only. Colours come from moa_colors in moa_design.R, published as
+   CSS variables named --moa-... . Change colours there, not here.
+   Sections are added one step at a time. */
+
+/* ---------- 1. Fonts and colours ---------- */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--moa-bg-canvas);
+  color: var(--moa-text-primary);
+}
+
+/* Headlines: Libre Baskerville Regular (Headline 32/40, 28/36, 24/32) */
+h1, .h1 { font-size: 32px; line-height: 40px; }
+h2, .h2 { font-size: 28px; line-height: 36px; }
+h3, .h3 { font-size: 24px; line-height: 32px; }
+
+/* Titles: DM Sans (Title 22/28 Regular, 16/24 and 14/20 Medium) */
+h4, .h4, h5, .h5, h6, .h6 { font-family: var(--bs-body-font-family); }
+h4, .h4 { font-size: 22px; line-height: 28px; font-weight: 400; }
+h5, .h5 { font-size: 16px; line-height: 24px; font-weight: 500; }
+h6, .h6 { font-size: 14px; line-height: 20px; font-weight: 500; }
+
+/* Emphasis in DM Sans is SemiBold, not Bold */
+b, strong { font-weight: 600; }
+
+.text-secondary, .text-muted { color: var(--moa-text-secondary) !important; }
+
+/* Visible keyboard focus ring everywhere */
+:focus-visible {
+  outline: 2px solid var(--moa-focus);
+  outline-offset: 2px;
+}
+
+/* ---------- 2. Top bar ---------- */
+
+/* Full-width bar with a thin bottom border. The negative margins cancel the
+   page's 1rem padding so the bar and its border run edge to edge. */
+.moa-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 64px;
+  margin: -1rem -1rem 0;
+  padding: 12px 16px;
+  background: var(--moa-bg-canvas);
+  border-bottom: 1px solid var(--moa-border-subtle);
+}
+
+/* Logo (www/logo.svg): links back to the landing page */
+.moa-logo { display: inline-flex; align-items: center; border-radius: 4px; }
+.moa-logo img { display: block; height: 36px; width: auto; }
+
+/* Map / Split / Dashboard switch (shinyWidgets::radioGroupButtons) drawn as
+   a pill-shaped segmented control: a sunken track with pill segments. */
+.moa-topbar .btn-group-container-sw {
+  display: inline-flex;
+  gap: 2px;
+  padding: 4px;
+  background: var(--moa-bg-sunken);
+  border-radius: 999px;
+}
+.moa-topbar .btn-group-container-sw .btn-group { margin: 0; }
+.moa-topbar .btn-group-container-sw .btn {
+  height: 32px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  border-radius: 999px !important;   /* beats Bootstrap's joined-group corners */
+  margin: 0 !important;
+  background: transparent;
+  color: var(--moa-text-secondary);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  box-shadow: none;
+}
+.moa-topbar .btn-group-container-sw .btn:hover {
+  background: var(--moa-bg-pressed);
+  color: var(--moa-text-primary);
+}
+/* Selected segment. shinyWidgets marks the chosen button in different ways
+   depending on version and Bootstrap: an .active class, a ticked radio inside
+   the button, or (Bootstrap 5) a ticked .btn-check radio just before it.
+   Match all three. */
+.moa-topbar .btn-group-container-sw .btn.active,
+.moa-topbar .btn-group-container-sw .btn:has(input:checked),
+.moa-topbar .btn-group-container-sw .btn-check:checked + .btn,
+.moa-topbar .btn-group-container-sw .btn:active {
+  background: var(--moa-selected);
+  color: var(--moa-selected-text);
+}
+/* Keyboard focus ring on each segment */
+.moa-topbar .btn-group-container-sw .btn:focus-visible,
+.moa-topbar .btn-group-container-sw .btn:has(input:focus-visible),
+.moa-topbar .btn-group-container-sw .btn-check:focus-visible + .btn {
+  outline: 2px solid var(--moa-focus);
+  outline-offset: 2px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Map / Split / Dashboard switch: push to the right-hand edge.
+   Shiny gives every input a fixed 300px-wide container, which leaves the
+   buttons sitting to the left inside it. Let the container shrink to fit
+   the buttons, then push it to the right. */
+.moa-topbar > .shiny-input-container,
+.moa-topbar > .form-group {
+  width: auto;
+  margin-left: auto;
+  margin-bottom: 0;
+}
+
+/* Footer (plain replacement for bigelow_footer()) */
+.moa-footer {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--moa-text-secondary);
+}
+
+/* ---------- 3. Buttons, dropdowns and tabs ---------- */
+
+/* Shared values for this section */
+:root {
+  --moa-control-height: 40px;          /* buttons, inputs, dropdowns */
+  --moa-control-height-compact: 32px;  /* card toolbars */
+  --moa-shadow-menu: 0 4px 16px rgba(36, 56, 32, 0.14), 0 1px 3px rgba(36, 56, 32, 0.08);
+}
+
+/* --- Input labels: Label 12/16, DM Sans Medium, secondary text --- */
+.shiny-input-container > .control-label,
+.shiny-input-container > label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--moa-text-secondary);
+  margin-bottom: 4px;
+}
+
+/* --- Buttons: pill-shaped, 40px tall, DM Sans Medium 14 --- */
+.btn {
+  --bs-btn-padding-x: 16px;
+  --bs-btn-font-size: 14px;
+  --bs-btn-font-weight: 500;
+  --bs-btn-line-height: 20px;
+  --bs-btn-border-radius: 999px;
+  min-height: var(--moa-control-height);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.btn-sm { min-height: var(--moa-control-height-compact); --bs-btn-padding-x: 12px; }
+
+/* Primary: dark green, lighter green on hover (use once per screen) */
+.btn-primary {
+  --bs-btn-color: var(--moa-action-primary-text);
+  --bs-btn-bg: var(--moa-action-primary);
+  --bs-btn-border-color: var(--moa-action-primary);
+  --bs-btn-hover-color: var(--moa-action-primary-text);
+  --bs-btn-hover-bg: var(--moa-action-primary-hover);
+  --bs-btn-hover-border-color: var(--moa-action-primary-hover);
+  --bs-btn-active-color: var(--moa-action-primary-text);
+  --bs-btn-active-bg: var(--moa-action-primary-hover);
+  --bs-btn-active-border-color: var(--moa-action-primary-hover);
+}
+
+/* Everything else (default, secondary, outline): quiet outlined button */
+.btn-default, .btn-secondary, .btn-outline-secondary, .btn-outline-primary {
+  --bs-btn-color: var(--moa-text-primary);
+  --bs-btn-bg: var(--moa-bg-raised);
+  --bs-btn-border-color: var(--moa-border-strong);
+  --bs-btn-hover-color: var(--moa-text-primary);
+  --bs-btn-hover-bg: var(--moa-bg-sunken);
+  --bs-btn-hover-border-color: var(--moa-border-strong);
+  --bs-btn-active-color: var(--moa-text-primary);
+  --bs-btn-active-bg: var(--moa-bg-pressed);
+  --bs-btn-active-border-color: var(--moa-border-strong);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--moa-focus);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+/* Icon-only buttons on cards (full-screen expand): round, quiet hover */
+.bslib-full-screen-enter {
+  border-radius: 999px;
+  color: var(--moa-text-secondary);
+}
+.bslib-full-screen-enter:hover {
+  background: var(--moa-bg-sunken);
+  color: var(--moa-text-primary);
+}
+
+/* --- Text inputs and native selects: 40px, 9px corners, white --- */
+.form-control, .form-select {
+  min-height: var(--moa-control-height);
+  border-radius: 9px;
+  border-color: var(--moa-border-strong);
+  background-color: var(--moa-bg-raised);
+  color: var(--moa-text-primary);
+  font-size: 14px;
+  line-height: 20px;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--moa-focus);
+  box-shadow: 0 0 0 1px var(--moa-focus);   /* with the border: a 2px teal ring */
+}
+.form-select-sm, .form-control-sm {
+  min-height: var(--moa-control-height-compact);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+/* --- selectInput() dropdowns (selectize) --- */
+.selectize-control .selectize-input {
+  min-height: var(--moa-control-height);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 6px 36px 6px 12px;
+  border: 1px solid var(--moa-border-strong);
+  border-radius: 9px;
+  background-color: var(--moa-bg-raised);
+  box-shadow: none;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--moa-text-primary);
+}
+.selectize-control .selectize-input:hover { border-color: var(--moa-text-secondary); }
+.selectize-control .selectize-input.focus {
+  border-color: var(--moa-focus);
+  box-shadow: 0 0 0 1px var(--moa-focus);
+}
+.selectize-control .selectize-input > input { font-size: 14px; }
+/* Long single values stay on one line and end in "…" (e.g. "Lobster Ameri…") */
+.selectize-control.single .selectize-input { flex-wrap: nowrap; }
+.selectize-control.single .selectize-input > .item {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* The open menu: rounded, raised, stronger shadow */
+.selectize-dropdown {
+  margin-top: 4px;
+  padding: 4px;
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 9px;
+  background: var(--moa-bg-raised);
+  box-shadow: var(--moa-shadow-menu);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--moa-text-primary);
+}
+.selectize-dropdown .option {
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+.selectize-dropdown .option.active {          /* hovered / keyboard-highlighted */
+  background: var(--moa-bg-sunken);
+  color: var(--moa-text-primary);
+}
+.selectize-dropdown .option.selected {        /* the current value */
+  background: var(--moa-bg-selected);
+  color: var(--moa-text-primary);
+  font-weight: 500;
+}
+.selectize-dropdown .optgroup-header {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--moa-text-tertiary);
+}
+
+/* Multi-select chips inside selectize: pill, selected colour */
+.selectize-control.multi .selectize-input > .item {
+  border-radius: 999px;
+  background: var(--moa-selected);
+  color: var(--moa-selected-text);
+  border: 0;
+  padding: 2px 10px;
+}
+
+/* --- virtualSelectInput() (Map filter) --- */
+.vscomp-toggle-button {
+  min-height: var(--moa-control-height);
+  padding: 6px 36px 6px 12px;
+  border: 1px solid var(--moa-border-strong) !important;
+  border-radius: 9px;
+  background: var(--moa-bg-raised);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--moa-text-primary);
+}
+.vscomp-wrapper.focused .vscomp-toggle-button,
+.vscomp-wrapper:focus .vscomp-toggle-button {
+  border-color: var(--moa-focus) !important;
+  box-shadow: 0 0 0 1px var(--moa-focus);
+}
+.vscomp-dropbox {
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 9px;
+  background: var(--moa-bg-raised);
+  box-shadow: var(--moa-shadow-menu);
+  overflow: hidden;
+}
+.vscomp-option { font-size: 14px; color: var(--moa-text-primary); }
+.vscomp-option.focused { background: var(--moa-bg-sunken); }
+.vscomp-option.selected { background: var(--moa-bg-selected); }
+.vscomp-option.group-title { color: var(--moa-text-tertiary); font-size: 12px; font-weight: 500; }
+/* Ticks in teal instead of the library's purple */
+.vscomp-wrapper .checkbox-icon::after { border-color: var(--moa-border-strong); }
+.vscomp-wrapper .checkbox-icon.checked::after,
+.vscomp-option.selected .checkbox-icon::after,
+.vscomp-wrapper.has-select-all .toggle-all-checkbox.checked::after {
+  border-color: var(--moa-selected);
+  border-left-color: transparent;
+  border-top-color: transparent;
+}
+
+/* --- bslib card toolbars (Split screen): compact 32px dropdowns --- */
+.bslib-toolbar select,
+.bslib-toolbar .form-select {
+  min-height: var(--moa-control-height-compact);
+  padding-top: 4px;
+  padding-bottom: 4px;
+  font-size: 12px;
+  line-height: 16px;
+  border-radius: 9px;
+}
+
+/* --- Tooltips (info icons) --- */
+.tooltip { --bs-tooltip-bg: var(--moa-text-primary); --bs-tooltip-color: var(--moa-text-inverse); }
+.tooltip-inner { border-radius: 4px; font-size: 12px; line-height: 16px; box-shadow: var(--moa-shadow-menu); }
+
+/* ---------- 4. Cards and headline numbers ---------- */
+
+/* Cards and panels: cream, 1px subtle border, 12px corners, flat (no shadow) */
+.card, .bslib-card {
+  --bs-card-bg: var(--moa-bg-surface);
+  --bs-card-border-color: var(--moa-border-subtle);
+  --bs-card-border-radius: 12px;
+  --bs-card-inner-border-radius: 11px;
+  --bs-card-spacer-x: 16px;
+  --bs-card-spacer-y: 16px;
+  --bs-card-cap-padding-x: 16px;
+  --bs-card-cap-padding-y: 16px;
+  background: var(--moa-bg-surface);
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+/* Card title row: no grey band or divider, Title 16/24 DM Sans Medium.
+   The bottom padding is dropped so the body's 16px top padding sets the gap. */
+.card > .card-header {
+  background: transparent;
+  border-bottom: 0;
+  padding: 16px 16px 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--moa-text-primary);
+}
+/* A card that is only a title (e.g. Ecosystem Funding) keeps even padding */
+.card > .card-header:last-child { padding-bottom: 16px; }
+
+.card > .card-body { padding: 16px; }
+
+/* Sidebars inside cards (Split screen map) match the card */
+.card .bslib-sidebar-layout {
+  --bslib-sidebar-bg: var(--moa-bg-surface);
+  --bslib-sidebar-border: 1px solid var(--moa-border-subtle);
+  border: 0;
+}
+
+/* Headline numbers (value boxes): white tiles, small label, large serif number.
+   'html' in front of each selector outranks bslib's own value box CSS, which
+   loads after this stylesheet. */
+html .bslib-value-box {
+  background: var(--moa-bg-surface);
+  color: var(--moa-text-primary);
+}
+html .bslib-value-box .value-box-area {
+  padding: 0;                   /* the card body already gives 16px */
+  gap: 4px;
+  justify-content: center;
+}
+html .bslib-value-box .value-box-title {
+  margin: 0;
+  font-family: var(--bs-body-font-family);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--moa-text-secondary);
+}
+/* Headline 32/40, Libre Baskerville Regular */
+html .bslib-value-box .value-box-value {
+  margin: 0;
+  font-family: var(--bs-headings-font-family, "Libre Baskerville", Georgia, serif);
+  font-size: 32px !important;   /* beats bslib's auto-sized value text */
+  line-height: 40px;
+  font-weight: 400;
+  color: var(--moa-text-primary);
+}
+/* Showcase icons (Split screen), if kept: quiet grey, not a colour block */
+html .bslib-value-box .value-box-showcase,
+html .bslib-value-box .value-box-showcase * {
+  color: var(--moa-text-tertiary) !important;   /* beats bslib's icon colour */
+  fill: currentColor;
+  /* bslib paints default showcase icons with a blue gradient; switch it off */
+  background: transparent !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+/* ---------- 6. Maps (leaflet) ---------- */
+
+.leaflet-container {
+  font-family: var(--bs-body-font-family);
+  background: var(--moa-map-water);   /* shows while tiles load */
+  border-radius: 9px;
+}
+
+/* Zoom buttons: a small rounded panel with round buttons, like the mockup */
+.leaflet-bar {
+  border: 1px solid var(--moa-border-subtle) !important;
+  border-radius: 12px !important;
+  background: var(--moa-bg-surface);
+  padding: 4px;
+  box-shadow: 0 1px 3px rgba(36, 56, 32, 0.07) !important;
+}
+.leaflet-bar a,
+.leaflet-bar a:first-child,
+.leaflet-bar a:last-child {
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--moa-text-primary);
+}
+.leaflet-bar a + a { margin-top: 4px; }
+.leaflet-bar a:hover { background: var(--moa-bg-sunken); }
+.leaflet-bar a:focus-visible { outline: 2px solid var(--moa-focus); outline-offset: 2px; }
+
+/* Legend: cream panel, like the cards */
+.leaflet .legend {
+  padding: 12px 16px;
+  background: var(--moa-bg-surface);
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(36, 56, 32, 0.07);
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--moa-text-secondary);
+}
+.leaflet .legend strong {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--moa-text-primary);
+}
+.leaflet .legend i {
+  border-radius: 50%;              /* round swatches to match the dots */
+  box-shadow: 0 0 0 1px var(--moa-border-strong);
+}
+
+/* Popups: rounded, raised, DM Sans */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  background: var(--moa-bg-raised);
+  box-shadow: var(--moa-shadow-menu);
+  color: var(--moa-text-primary);
+}
+.leaflet-popup-content { font-size: 14px; line-height: 20px; margin: 12px 16px; }
+.leaflet-popup-content a { color: var(--moa-link); }
+.leaflet-popup-content a:hover { color: var(--moa-link-hover); }
+.leaflet-popup-content hr { border-color: var(--moa-border-subtle); opacity: 1; margin: 8px 0; }
+
+.leaflet-control-attribution {
+  background: rgba(255, 253, 249, 0.8) !important;
+  color: var(--moa-text-tertiary);
+  font-size: 11px;
+}
+
+/* --- Map screen: full-screen map with a floating layer panel --- */
+
+/* The map fills the space between the top bar and the footer, edge to edge.
+   The negative side margins cancel the page padding. */
+.moa-map-stage {
+  position: relative;
+  height: calc(100vh - 64px - 48px);   /* viewport minus top bar and footer */
+  min-height: 480px;
+  margin: 0 -1rem;
+}
+.moa-map-stage .leaflet-container { border-radius: 0; }
+
+/* Floating "Data layers" panel, top-left over the map */
+.moa-map-panel {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1000;                        /* above the map tiles */
+  width: 320px;
+  max-height: calc(100% - 32px);
+  overflow-y: auto;
+  padding: 16px;
+  background: var(--moa-bg-surface);
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(36, 56, 32, 0.07);
+}
+.moa-map-panel .moa-panel-title {
+  margin: 0 0 16px;
+  font-family: var(--bs-body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+/* Group name ("Key infrastructure"): Title 14/20 Medium, with a divider */
+.moa-map-panel .shiny-input-checkboxgroup > .control-label {
+  display: block;
+  width: 100%;
+  padding-top: 12px;
+  border-top: 1px solid var(--moa-border-subtle);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--moa-text-primary);
+  letter-spacing: 0;
+  margin-bottom: 8px;
+}
+.moa-map-panel .form-group { margin-bottom: 0; }
+
+/* --- Layer list (Map and Dashboard): checkbox, name, colour dot on the right --- */
+.shiny-input-checkboxgroup .checkbox { margin: 0; }
+.shiny-input-checkboxgroup .checkbox label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 32px;
+  padding: 0 4px;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--moa-text-primary);
+  cursor: pointer;
+}
+.shiny-input-checkboxgroup .checkbox label:hover { background: var(--moa-bg-sunken); }
+.shiny-input-checkboxgroup .checkbox label > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 8px;
+}
+.moa-dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* Checkboxes: teal when ticked (the design's selected colour), teal focus ring */
+.shiny-input-checkboxgroup input[type="checkbox"]:checked {
+  background-color: var(--moa-selected);
+  border-color: var(--moa-selected);
+}
+.shiny-input-checkboxgroup input[type="checkbox"] {
+  accent-color: var(--moa-selected);
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+.shiny-input-checkboxgroup input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--moa-focus);
+  outline-offset: 2px;
+}
+
+/* --- Split screen: wider data panel with tabs and a chart --- */
+.moa-map-panel.moa-data-panel { width: 600px; }
+
+/* Tabs (Layers / Chart): underline style, teal for the selected tab */
+.moa-map-panel .nav-underline {
+  gap: 0;
+  margin-top: -4px;
+  border-bottom: 1px solid var(--moa-border-subtle);
+  margin-bottom: 12px;
+}
+html .moa-map-panel .nav-underline .nav-link {
+  min-height: 44px;
+  padding: 12px 16px !important;   /* Bootstrap forces its own side padding */
+  margin-bottom: -1px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--moa-text-secondary);
+}
+.moa-map-panel .nav-underline .nav-link:hover { color: var(--moa-text-primary); }
+.moa-map-panel .nav-underline .nav-link.active {
+  border-bottom-color: var(--moa-selected);
+  color: var(--moa-link);
+  font-weight: 600;
+}
+.moa-map-panel .nav-underline .nav-link:focus-visible {
+  outline: 2px solid var(--moa-focus);
+  outline-offset: -2px;
+}
+/* The layer list sits straight under the tabs, so drop its divider */
+.moa-map-panel .tab-pane .shiny-input-checkboxgroup > .control-label {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* Chart filters: compact 32px dropdowns side by side */
+.moa-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 8px;
+}
+.moa-filters .form-group { margin-bottom: 0; }
+.moa-filters .selectize-control .selectize-input {
+  min-height: var(--moa-control-height-compact);
+  padding-top: 4px;
+  padding-bottom: 4px;
+  font-size: 12px;
+  line-height: 16px;
+}
+.moa-filters .selectize-control .selectize-input > input { font-size: 12px; }
+
+/* --- Map legend overlay (Map and Split screens), bottom-right --- */
+.moa-map-legend {
+  position: absolute;
+  right: 16px;
+  bottom: 32px;                       /* clear of the map credits */
+  z-index: 1000;
+  width: 220px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--moa-bg-surface);
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(36, 56, 32, 0.07);
+}
+.moa-legend-title {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--moa-text-primary);
+}
+.moa-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--moa-text-secondary);
+}
+.moa-legend-row .moa-dot { box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px var(--moa-border-subtle); }
