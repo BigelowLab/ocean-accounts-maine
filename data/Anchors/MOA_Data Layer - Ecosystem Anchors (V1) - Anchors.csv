@@ -1,0 +1,31 @@
+ID,Name,Town,County,Address,Website,"Type (internal, not shown)",Status,Notes
+EA01,Bigelow Laboratory for Ocean Sciences,East Boothbay,Lincoln,"60 Bigelow Drive, East Boothbay, ME 04544",https://www.bigelow.org,Research and testing,Ready,
+EA02,Gulf of Maine Research Institute,Portland,Cumberland,"350 Commercial Street, Portland, ME 04101",https://www.gmri.org,Research and testing,Ready,
+EA03,UMaine Darling Marine Center,Walpole,Lincoln,"193 Clarks Cove Road, Walpole, ME 04573",https://dmc.umaine.edu,Research and testing,Ready,Same address as the Maine Aquaculture Innovation Center; the two pins will stack.
+EA04,UMaine Center for Cooperative Aquaculture Research,Franklin,Hancock,"33 Salmon Farm Road, Franklin, ME 04634",https://umaine.edu/cooperative-aquaculture/,Research and testing,Ready,
+EA05,University of Maine Marine Programs,Orono,Penobscot,"360 Aubert Hall, University of Maine, Orono, ME 04469",https://umaine.edu/marine,Research and testing,Ready,"One pin for the School of Marine Sciences, Aquaculture Research Institute and Lobster Institute. Address is the School of Marine Sciences main office."
+EA06,UMaine Advanced Structures and Composites Center,Orono,Penobscot,"35 Flagstaff Road, Orono, ME 04469",https://composites.umaine.edu,Research and testing,Ready,
+EA07,Downeast Institute,Beals,Washington,"39 Wildflower Lane, Beals, ME 04611",https://downeastinstitute.org,Research and testing,Ready,
+EA08,Maine Maritime Academy,Castine,Hancock,"1 Pleasant Street, Castine, ME 04420",https://mainemaritime.edu,Research and testing,Ready,
+EA09,University of New England School of Marine and Environmental Programs,Biddeford,York,"11 Hills Beach Road, Biddeford, ME 04005",https://www.une.edu/cas/schools/marine-environment,Research and testing,Ready,
+EA10,Bowdoin College Schiller Coastal Studies Center,Harpswell,Cumberland,"240 Bayview Road, Orr's Island, ME 04066",https://www.bowdoin.edu/coastal-studies-center/,Research and testing,Ready,
+EA11,Hurricane Island Center for Science and Leadership,Rockland,Knox,"19 Commercial Street, Rockland, ME 04841",https://www.hurricaneisland.net,Research and testing,Ready,Pin is the year-round Rockland office. The island campus is about 10 miles offshore.
+EA12,Wells National Estuarine Research Reserve,Wells,York,"342 Laudholm Farm Road, Wells, ME 04090",https://www.wellsreserve.org,Research and testing,Ready,
+EA13,Maine Sea Grant,Orono,Penobscot,"5741 Libby Hall, Suite 110, University of Maine, Orono, ME 04469",https://seagrant.umaine.edu,Research and testing,Ready,Most recent source found lists Libby Hall; older sources list 5784 York Complex. Both are on the Orono campus.
+EA14,Island Institute,Rockland,Knox,"386 Main Street, Rockland, ME 04841",https://www.islandinstitute.org,Industry and community,Ready,
+EA15,Maine Coast Fishermen's Association,Brunswick,Cumberland,"93 Pleasant Street, Brunswick, ME 04011",https://www.mainecoastfishermen.org,Industry and community,Ready,
+EA16,Maine Lobstermen's Association,Kennebunk,York,"2 Storer Street, Suite 203, Kennebunk, ME 04043",https://www.mainelobstermen.org,Industry and community,Ready,
+EA17,Maine Aquaculture Association,Gardiner,Kennebec,"339 Water Street, Gardiner, ME 04345",https://maineaqua.org,Industry and community,Ready,
+EA18,Maine Center for Coastal Fisheries,Stonington,Hancock,"13 Atlantic Avenue, Stonington, ME 04681",https://coastalfisheries.org,Industry and community,Ready,
+EA19,Maine Marine Trades Association,Rockland,Knox,"Rockland, ME 04841",https://www.mainemarinetrades.com,Industry and community,Town only,No public street office found. Its mailing address is a PO Box in Rockland.
+EA20,New England Ocean Cluster,Portland,Cumberland,"68 Commercial Street, 2nd Floor, Portland, ME 04101",https://www.newenglandoceancluster.com,Business support,Ready,
+EA21,Maine Department of Marine Resources,Augusta,Kennebec,"32 Blossom Lane, Augusta, ME 04330",https://www.maine.gov/dmr,Government,Ready,Marquardt Building. Same building as the Maine Coastal Program; the two pins will stack.
+EA22,Maine Coastal Program,Augusta,Kennebec,"32 Blossom Lane, 3rd Floor South, Augusta, ME 04330",https://www.maine.gov/moca/programs/maine-coastal-program,Government,Ready,"Part of the Maine Office of Community Affairs, in the Marquardt Building."
+EA23,Maine Technology Institute,Brunswick,Cumberland,"16 Middle St, Portland, ME 04101",https://www.mainetechnology.org,Business support,Ready,
+EA24,Maine Aquaculture Innovation Center,Walpole,Lincoln,"193 Clarks Cove Road, Walpole, ME 04573",https://maineaquaculture.org,Business support,Ready,At the Darling Marine Center; the two pins will stack.
+EA25,"Coastal Enterprises, Inc. (CEI)",Brunswick,Cumberland,"30 Federal Street, Suite 100, Brunswick, ME 04011",https://www.ceimaine.org,Business support,Ready,
+EA26,Roux Institute at Northeastern University,Portland,Cumberland,"100 Fore Street, Portland, ME 04101",https://roux.northeastern.edu,Business support,Ready,
+EA27,College of the Atlantic,Bar Harbor,Hancock,"105 Eden Street, Bar Harbor, ME 04609",https://www.coa.edu,Research and testing,Ready,
+EA28,Colby College Center for Resilience and Economic Impact,St. George (Port Clyde),Knox,"Port Clyde, ME 04855",https://news.colby.edu/story/colby-launches-new-center-for-resilience-and-economic-impact/,Research and testing,Village only,No street address published yet.
+EA29,Quahog Bay Conservancy (Harpswell Marine Institute),Harpswell,Cumberland,"286 Bethel Point Road, Harpswell, ME",https://www.quahogbay.org,Research and testing,Ready,Current main address. The Harpswell Marine Institute on Great Island is under construction and expected in 2027; move the pin when it opens.
+EA30,Herring Gut Coastal Science Center,St. George (Port Clyde),Knox,"59 Factory Road, Port Clyde, ME 04855",https://www.herringgut.org,Research and testing,Ready,

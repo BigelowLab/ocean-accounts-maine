@@ -677,3 +677,208 @@ html .moa-map-panel .nav-underline .nav-link {
   color: var(--moa-text-secondary);
 }
 .moa-legend-row .moa-dot { box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px var(--moa-border-subtle); }
+
+/* --- Map layer groups (Key infrastructure, Aquaculture) --- */
+/* Each group is a native <details> section, so it collapses without any
+   extra code and works with the keyboard. */
+.moa-layer-group { padding: 8px 0; }
+.moa-layer-group + .moa-layer-group { border-top: 1px solid var(--moa-border-subtle); }
+.moa-layer-group > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 32px;
+  padding: 0 4px;
+  border-radius: 6px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--moa-text-primary);
+}
+.moa-layer-group > summary::-webkit-details-marker { display: none; }
+.moa-layer-group > summary:hover { background: var(--moa-bg-sunken); }
+.moa-layer-group > summary:focus-visible { outline: 2px solid var(--moa-focus); outline-offset: 2px; }
+/* Chevron: points up when the group is open, down when closed */
+.moa-layer-group > summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-right: 4px;
+  border-right: 1.5px solid var(--moa-text-secondary);
+  border-bottom: 1.5px solid var(--moa-text-secondary);
+  transform: translateY(2px) rotate(-135deg);
+}
+.moa-layer-group:not([open]) > summary::after { transform: translateY(-2px) rotate(45deg); }
+.moa-layer-group .form-group { margin: 4px 0 0; }
+
+/* The checkbox list's own label is for screen readers only (the summary
+   above is the visible heading) */
+html .moa-layer-group .shiny-input-checkboxgroup > .control-label {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Layer row: name fills the space, then the colour dot, then the (i) */
+.moa-layer-name { flex: 1; }
+.moa-info {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 999px;
+  color: var(--moa-text-tertiary);
+  cursor: help;
+}
+.moa-info:hover { color: var(--moa-text-primary); background: var(--moa-bg-pressed); }
+.moa-info:focus-visible, bslib-tooltip:focus-visible { outline: 2px solid var(--moa-focus); outline-offset: 1px; border-radius: 999px; }
+.tooltip-inner { max-width: 260px; text-align: left; }
+
+/* --- Attribute table (Map and Split screens) --- */
+/* A column pinned to the bottom of the map, right of the layer panel: the
+   "Table" button, then the table itself when open. */
+.moa-table-dock {
+  position: absolute;
+  left: calc(16px + 320px + 16px);      /* clear of the Map screen's panel */
+  right: 16px;
+  bottom: 16px;
+  z-index: 1001;                        /* above the map and the legend */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;                 /* the empty space still pans the map */
+}
+.moa-table-dock > * { pointer-events: auto; }
+.moa-data-panel ~ .moa-table-dock { left: calc(16px + 600px + 16px); }  /* Split */
+
+/* Show / hide button: small pill, chevron points up when the table is closed */
+.moa-table-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 999px;
+  background: var(--moa-bg-surface);
+  box-shadow: 0 1px 3px rgba(36, 56, 32, 0.07);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--moa-text-primary);
+  cursor: pointer;
+}
+.moa-table-toggle:hover { background: var(--moa-bg-sunken); }
+.moa-table-toggle:focus-visible { outline: 2px solid var(--moa-focus); outline-offset: 2px; }
+.moa-table-toggle .moa-chevron {
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(1px) rotate(-135deg);
+}
+.moa-table-toggle[aria-expanded="true"] .moa-chevron { transform: translateY(-2px) rotate(45deg); }
+
+/* The table panel: a cream card across the bottom of the map */
+.moa-table-panel {
+  width: 100%;
+  padding: 4px 16px 12px;
+  background: var(--moa-bg-surface);
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 12px;
+  box-shadow: var(--moa-shadow-menu);
+  overflow: hidden;
+}
+.moa-table-panel[hidden] { display: none; }
+/* While the table is open it covers the legend's corner, so hide the legend
+   (the layer list's colour dots still show what each colour means) */
+.moa-map-stage:has(.moa-table-panel:not([hidden])) .moa-map-legend { display: none; }
+
+/* Tabs (Aquaculture / Key infrastructure): same underline style as the panel */
+.moa-table-panel .nav-underline {
+  gap: 0;
+  border-bottom: 1px solid var(--moa-border-subtle);
+}
+html .moa-table-panel .nav-underline .nav-link {
+  padding: 10px 16px !important;
+  margin-bottom: -1px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--moa-text-secondary);
+}
+.moa-table-panel .nav-underline .nav-link.active {
+  border-bottom-color: var(--moa-selected);
+  color: var(--moa-link);
+  font-weight: 600;
+}
+.moa-table-panel .tab-content:empty,
+.moa-table-panel .tab-content > .tab-pane:empty { display: none; }
+
+/* DataTables: compact rows, subtle lines, design fonts and colours */
+.moa-table-panel .dataTables_wrapper { font-size: 13px; color: var(--moa-text-primary); }
+.moa-table-panel .moa-dt-top { display: flex; justify-content: flex-end; padding: 8px 0; }
+/* (selectors match bslib's own DataTables rules, plus the panel, to outrank them) */
+.moa-table-panel .datatables .dataTables_wrapper .dataTables_filter input {
+  min-height: var(--moa-control-height-compact);
+  margin: 0 !important;
+  padding: 4px 12px;
+  border: 1px solid var(--moa-border-strong);
+  border-radius: 9px;
+  background: var(--moa-bg-raised);
+  font-size: 12px;
+}
+.moa-table-panel .datatables .dataTables_wrapper .dataTables_filter input:focus {
+  outline: none;
+  border-color: var(--moa-focus);
+  box-shadow: 0 0 0 1px var(--moa-focus);
+}
+.moa-table-panel table.dataTable { border-collapse: collapse !important; }
+.moa-table-panel .dataTables_scrollHead table.dataTable thead th,
+.moa-table-panel table.dataTable:not(.display) thead th {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--moa-border-default);
+  background: var(--moa-bg-surface);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--moa-text-secondary);
+  white-space: nowrap;
+}
+/* The hidden copy of the header that DataTables keeps inside the scrolling
+   body must stay zero-height */
+html .moa-table-panel .dataTables_scrollBody thead th {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  border: 0 !important;
+}
+.moa-table-panel table.dataTable tbody td {
+  padding: 8px 12px;
+  border-top: 1px solid var(--moa-border-subtle);
+  background: transparent;
+}
+.moa-table-panel table.dataTable tbody tr:hover > * { background: var(--moa-bg-sunken); box-shadow: none; }
+.moa-table-panel table.dataTable tbody tr.selected > * {
+  background: var(--moa-bg-selected) !important;
+  box-shadow: inset 0 0 0 9999px var(--moa-bg-selected) !important;
+  color: var(--moa-text-primary) !important;
+}
+.moa-table-panel .moa-dt-foot {
+  padding-top: 8px;
+  font-size: 12px;
+  color: var(--moa-text-secondary);
+}
+.moa-table-panel .datatables .dataTables_wrapper .dataTables_info { padding: 0 !important; font-size: 12px; }
+/* Bootstrap gives every table a bottom margin, which opens a gap between
+   the fixed header and the scrolling rows */
+.moa-table-panel .dataTables_wrapper table.dataTable { margin: 0 !important; }
