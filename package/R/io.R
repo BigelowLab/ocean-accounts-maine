@@ -201,7 +201,7 @@ read_ocean_economy = function(filename = oame_path("NOEP", "me_ocean_economy.csv
 #' @export
 #' @param filename chr, the path specification for the file
 #' @return tibble
-read_labs = function(filename = oame_path("LABS", "me_marine_labs.csv.gz")) {
+read_anchors = function(filename = oame_path("Anchors", "ecosystem_anchors.csv.gz")) {
   readr::read_csv(filename) |>
     dplyr::filter(!dplyr::if_any(c(lat, long), is.na))
 }
@@ -215,11 +215,34 @@ read_boat_launches = function(filename = oame_path("BoatLaunches", "me_coastal_b
   readRDS(filename)
 }
 
-#' Reads aquaculture lease data
-#' 
+#' Read Maine DMR aquaculture leases, lease applications and LPA sites
+#'
+#' Reads the saved table from [fetch_aquaculture()], downloading it first if
+#' it isn't there yet, if it was saved by an older version of this package
+#' (for example before lease applications were added), or if `refresh = TRUE`.
+#'
 #' @export
-#' @param filename chr, the path specification for the file
-#' @return tibble
-read_aq_leases = function(filename = oame_path("Aquaculture", "DMR_Maine_Aquaculture_Leases.rds")) {
-  readRDS(filename)
+#' @param filename chr, the saved table (an .rds file)
+#' @param refresh logical, download a fresh copy first?
+#' @param ... passed to [fetch_aquaculture()] when downloading
+#' @return tibble with one row per site: category ("Aquaculture lease",
+#'   "Lease application" or "LPA site"), site_id, species, type (lease type,
+#'   application type or LPA purpose), status, waterbody, town, acres
+#'   (leases and applications), url (lease decision or application link),
+#'   long and lat (WGS84; for polygons, a point inside the boundary)
+read_aquaculture = function(filename = oame_path("Aquaculture", "dmr_aquaculture_sites.rds"),
+                            refresh = FALSE,
+                            ...) {
+  if (refresh || !file.exists(filename)) {
+    return(fetch_aquaculture(filename = filename, ...))
+  }
+  x = readRDS(filename)
+  # A copy saved by an older version of fetch_aquaculture() (e.g. before lease
+  # applications were added) is downloaded again
+  saved_version = attr(x, "format_version")
+  if (is.null(saved_version) || saved_version < AQUACULTURE_FORMAT_VERSION) {
+    message("Saved aquaculture data is out of date; downloading a fresh copy.")
+    return(fetch_aquaculture(filename = filename, ...))
+  }
+  x
 }

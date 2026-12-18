@@ -4,8 +4,6 @@
 #' @param x tibble of institutions with lat/lon locations
 #' @returns a leaflet map
 map_labs = function(x) {
-  #pal <- colorFactor(c("navy", "red", "forestgreen", "orange"), domain = c("Academic", "Investment", "Non-Profit", "State"))
-  
   leaflet::leaflet(data=x) |>
     leaflet::addTiles() |>
     leaflet::addMarkers(lng=~long, 
