@@ -83,16 +83,18 @@ b, strong { font-weight: 600; }
   background: var(--moa-bg-pressed);
   color: var(--moa-text-primary);
 }
-/* Selected segment. shinyWidgets marks the chosen button in different ways
-   depending on version and Bootstrap: an .active class, a ticked radio inside
-   the button, or (Bootstrap 5) a ticked .btn-check radio just before it.
-   Match all three. */
+/* Selected segment: a white pill with dark text and a soft shadow, raised
+   out of the grey track (task sheet and wireframes). shinyWidgets marks the
+   chosen button in different ways depending on version and Bootstrap: an
+   .active class, a ticked radio inside the button, or (Bootstrap 5) a
+   ticked .btn-check radio just before it. Match all three. */
 .moa-topbar .btn-group-container-sw .btn.active,
 .moa-topbar .btn-group-container-sw .btn:has(input:checked),
 .moa-topbar .btn-group-container-sw .btn-check:checked + .btn,
 .moa-topbar .btn-group-container-sw .btn:active {
-  background: var(--moa-selected);
-  color: var(--moa-selected-text);
+  background: var(--moa-bg-raised);
+  color: var(--moa-text-primary);
+  box-shadow: 0 1px 1.5px rgba(36, 56, 32, 0.07), 0 0 0 1px var(--moa-border-subtle);
 }
 /* Keyboard focus ring on each segment */
 .moa-topbar .btn-group-container-sw .btn:focus-visible,
@@ -629,7 +631,8 @@ html .moa-map-panel .nav-underline .nav-link {
   padding-top: 0;
 }
 
-/* Chart filters: compact 32px dropdowns side by side */
+/* Chart filters (Split chart card): compact pills, each holding its label and
+   value, e.g. "Measure  GDP ⌄", like the wireframe */
 .moa-filters {
   display: flex;
   flex-wrap: wrap;
@@ -637,14 +640,56 @@ html .moa-map-panel .nav-underline .nav-link {
   margin: 4px 0 8px;
 }
 .moa-filters .form-group { margin-bottom: 0; }
-.moa-filters .selectize-control .selectize-input {
-  min-height: var(--moa-control-height-compact);
-  padding-top: 4px;
-  padding-bottom: 4px;
+html .moa-filters .shiny-input-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  width: auto;
+  height: var(--moa-control-height-compact);
+  padding: 0 0 0 12px;
+  border: 1px solid var(--moa-border-strong);
+  border-radius: 999px;
+  background: var(--moa-bg-raised);
+}
+.moa-filters .shiny-input-container:hover { background: var(--moa-bg-sunken); }
+.moa-filters .shiny-input-container:focus-within {
+  border-color: var(--moa-focus);
+  box-shadow: 0 0 0 1px var(--moa-focus);
+}
+html .moa-filters .shiny-input-container > .control-label {
+  margin: 0;
   font-size: 12px;
   line-height: 16px;
+  font-weight: 500;
+  color: var(--moa-text-secondary);
+  white-space: nowrap;
 }
+.moa-filters .selectize-control { min-width: 96px; }
+html .moa-filters .selectize-control .selectize-input {
+  min-height: 30px;
+  padding: 6px 30px 6px 4px;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+}
+html .moa-filters .selectize-control.single .selectize-input:not(.no-arrow)::after { right: 12px; }
+/* the pill, not the inner box, shows hover and focus */
+html .moa-filters .selectize-control .selectize-input.focus,
+html .moa-filters .selectize-control .selectize-input.dropdown-active,
+html .moa-filters .selectize-control .selectize-input.input-active { background: transparent !important; }
 .moa-filters .selectize-control .selectize-input > input { font-size: 12px; }
+.moa-filters .selectize-dropdown { min-width: 200px; }
+
+/* Summary line under the chart picker */
+.moa-summary {
+  margin: 4px 0 8px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--moa-text-secondary);
+}
 
 /* --- Map legend overlay (Map and Split screens), bottom-right --- */
 .moa-map-legend {
@@ -705,7 +750,7 @@ html .moa-map-panel .nav-underline .nav-link {
   content: "";
   width: 7px;
   height: 7px;
-  margin-right: 4px;
+  margin-right: 5px;                 /* centres it above the (i) icons */
   border-right: 1.5px solid var(--moa-text-secondary);
   border-bottom: 1.5px solid var(--moa-text-secondary);
   transform: translateY(2px) rotate(-135deg);
@@ -882,3 +927,227 @@ html .moa-table-panel .dataTables_scrollBody thead th {
 /* Bootstrap gives every table a bottom margin, which opens a gap between
    the fixed header and the scrolling rows */
 .moa-table-panel .dataTables_wrapper table.dataTable { margin: 0 !important; }
+/* --- Top bar: Views dropdown and Share button --- */
+.moa-topbar-right .form-group,
+.moa-topbar-right .shiny-input-container { margin-bottom: 0; }
+
+/* Two-line dropdowns (Views, Chart contents): the small label and the chosen
+   value sit as two lines inside one 40px box, like the mockup. Add the
+   class "moa-select-2line" around a selectInput() to use it. */
+.moa-select-2line { position: relative; }
+.moa-select-2line .control-label {
+  position: absolute;
+  top: 4px;
+  left: 13px;
+  z-index: 2;
+  margin: 0;
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--moa-text-secondary);
+  pointer-events: none;            /* clicks go through to the dropdown */
+}
+.moa-select-2line .selectize-control .selectize-input {
+  min-height: var(--moa-control-height);
+  padding-top: 17px;
+  padding-bottom: 3px;
+  font-size: 14px;
+  line-height: 18px;
+}
+.moa-select-2line .form-group { margin-bottom: 0; }
+
+/* Share: the primary button, 40px pill with an icon */
+.moa-share { height: var(--moa-control-height); padding: 0 16px; gap: 8px; }
+
+/* "Link copied" note: appears under the Share button for a moment */
+.moa-topbar-right { position: relative; }
+.moa-share-note {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 1100;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--moa-text-primary);
+  color: var(--moa-text-inverse);
+  font-size: 12px;
+  line-height: 16px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s;
+  pointer-events: none;
+}
+.moa-share-note.show { opacity: 1; }
+
+/* Chevron on every dropdown, in place of the solid triangle. It flips while
+   the menu is open. */
+/* (":not(.no-arrow)" matches selectize's own arrow rule so this one wins) */
+html .selectize-control.single .selectize-input:not(.no-arrow)::after,
+html .selectize-control.single .selectize-input.dropdown-active:not(.no-arrow)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  width: 7px;
+  height: 7px;
+  margin-top: -5px;
+  border: 0;
+  border-right: 1.5px solid var(--moa-text-secondary);
+  border-bottom: 1.5px solid var(--moa-text-secondary);
+  background: none;
+  transform: rotate(45deg);
+  transition: transform 0.15s;
+}
+html .selectize-control.single .selectize-input.dropdown-active:not(.no-arrow)::after {
+  margin-top: -2px;
+  transform: rotate(-135deg);
+}
+
+/* Count badge on a tab (e.g. "Layers 4"): small teal pill with white text */
+.moa-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: 10px;
+  background: var(--moa-map-marker);
+  color: var(--moa-text-inverse);
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.nav-link .moa-count .shiny-text-output { display: inline; }
+
+/* Details tab: a short labelled list (Shows / Source / Years) */
+.moa-details-title {
+  margin: 4px 0 12px;
+  font-family: var(--bs-body-font-family);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.moa-details {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 8px 16px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+.moa-details dt { font-weight: 500; color: var(--moa-text-secondary); }
+.moa-details dd { margin: 0; color: var(--moa-text-primary); }
+
+/* Source line under a chart */
+.moa-source {
+  margin: 4px 0 0;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--moa-text-tertiary);
+}
+
+/* --- Floating panel header: title, expand and hide buttons --- */
+.moa-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+.moa-panel-head .moa-panel-title { flex: 1; margin: 0; }
+
+/* Round 32px icon buttons with a quiet hover, like the card expand icon */
+.moa-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--moa-text-secondary);
+  cursor: pointer;
+}
+.moa-icon-btn:hover { background: var(--moa-bg-sunken); color: var(--moa-text-primary); }
+.moa-icon-btn:focus-visible { outline: 2px solid var(--moa-focus); outline-offset: 2px; }
+
+/* Hidden panel, and the "Show panel" button that takes its place */
+.moa-map-panel[hidden] { display: none; }
+.moa-panel-show {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 999px;
+  background: var(--moa-bg-surface);
+  box-shadow: 0 1px 3px rgba(36, 56, 32, 0.07);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--moa-text-primary);
+  cursor: pointer;
+}
+.moa-panel-show[hidden] { display: none; }
+.moa-panel-show:hover { background: var(--moa-bg-sunken); }
+.moa-panel-show:focus-visible { outline: 2px solid var(--moa-focus); outline-offset: 2px; }
+
+/* With the panel hidden, the table can use the full width of the map */
+html .moa-map-panel[hidden] ~ .moa-table-dock { left: 16px; }
+
+/* Layer rows: the colour dot shows only while the layer is ticked (its
+   colour is then on the map); the (i) stays so any layer can be looked up */
+.shiny-input-checkboxgroup .checkbox label:has(input:not(:checked)) .moa-dot { visibility: hidden; }
+.shiny-input-checkboxgroup .checkbox label:has(input:not(:checked)) .moa-layer-name { color: var(--moa-text-secondary); }
+
+/* Count badge beside the Map panel's title */
+.moa-panel-title .moa-count { vertical-align: 2px; }
+
+/* --- Map tools (Map and Split screens): two floating groups, top-right --- */
+.moa-tools {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.moa-tool-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px;
+  background: var(--moa-bg-surface);
+  border: 1px solid var(--moa-border-subtle);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(36, 56, 32, 0.07);
+}
+.moa-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--moa-text-primary);
+  cursor: pointer;
+}
+.moa-tool:hover { background: var(--moa-bg-sunken); }
+.moa-tool:focus-visible { outline: 2px solid var(--moa-focus); outline-offset: 2px; }
+.moa-tool[aria-expanded="true"] { background: var(--moa-bg-selected); color: var(--moa-selected); }
+/* Not built yet: greyed out, no hover */
+.moa-tool-soon { color: var(--moa-text-disabled); cursor: not-allowed; }
+.moa-tool-soon:hover { background: none; }
