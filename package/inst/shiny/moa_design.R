@@ -205,7 +205,7 @@ moa_style_plotly <- function(p, colors = moa_colors) {
     linecolor = colors$chart_axis,
     tickcolor = colors$chart_axis,
     zerolinecolor = colors$chart_grid,
-    tickfont  = list(color = colors$chart_axis_label, size = 12),
+    tickfont  = list(color = colors$text_secondary, size = 12),   # 12px secondary text (task sheet)
     exponentformat = "B"
   )
   for (ax in grep("^[xy]axis[0-9]*$", names(p$x$layout), value = TRUE)) {
@@ -217,7 +217,7 @@ moa_style_plotly <- function(p, colors = moa_colors) {
       if (is.character(p$x$layout[[ax]]$title)) {
         p$x$layout[[ax]]$title <- list(text = p$x$layout[[ax]]$title)
       }
-      p$x$layout[[ax]]$title$font <- list(color = colors$chart_axis_label, size = 12)
+      p$x$layout[[ax]]$title$font <- list(color = colors$text_secondary, size = 12)
     }
   }
   

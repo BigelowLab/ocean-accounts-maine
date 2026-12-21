@@ -34,6 +34,49 @@ aqua_popup <- function(category, site_id, species, waterbody, town, type, acres,
   apply(lines, 1, function(r) paste(r[!is.na(r) & r != ""], collapse = "<br>"))
 }
 
+# What each chart shows and where its data comes from: used by the Split
+# screen's Details tab and the source line under each chart. Years are read
+# from the data, so they stay correct when the data is updated.
+year_span <- function(y) {
+  y <- suppressWarnings(as.numeric(y))
+  if (all(is.na(y))) return(NA_character_)
+  paste0(min(y, na.rm = TRUE), "\u2013", max(y, na.rm = TRUE))
+}
+CHART_DETAILS <- list(
+  "Blue economy" = list(
+    what   = "GDP, real GDP, establishments, employment and wages for Maine's ocean economy sectors, statewide and by county.",
+    source = "U.S. Bureau of Economic Analysis (BEA) and U.S. Bureau of Labor Statistics (BLS)",
+    years  = year_span(OCEAN_ECON$year)),
+  "Activity & leases" = list(
+    what   = "Commercial landings by species and county: weight, value, number of trips and number of harvesters.",
+    source = "Maine Department of Marine Resources (DMR)",
+    years  = year_span(DMR$year))
+)
+
+# Display names for the chart filters' values, used in the summary line
+OE_MEASURES <- c("GDP" = "gdp", "Real GDP" = "rgdp", "Establishments" = "establishments",
+                 "Employment" = "employment", "Wages" = "wages")
+DMR_METRICS <- c("Weight" = "weight", "Value" = "value", "Trips" = "trip_n",
+                 "Harvesters" = "harv_n")
+label_of <- function(value, lookup) {
+  hit <- names(lookup)[match(value, lookup)]
+  if (length(hit) == 0 || is.na(hit)) value else hit
+}
+
+# One chart's details, as a short labelled list
+chart_details <- function(name) {
+  d <- CHART_DETAILS[[name]]
+  tags$dl(class = "moa-details",
+          tags$dt("Shows"),   tags$dd(d$what),
+          tags$dt("Source"),  tags$dd(d$source),
+          if (!is.na(d$years)) tagList(tags$dt("Years"), tags$dd(d$years)))
+}
+
+# One-line source note under a chart
+chart_source <- function(name) {
+  p(class = "moa-source", paste0("Source: ", CHART_DETAILS[[name]]$source, "."))
+}
+
 # Pick the first of several possible column names (any capitalisation), so
 # small naming differences in ANCHORS (e.g. "Town" vs "town") don't matter.
 pick_col <- function(x, candidates) {
@@ -134,7 +177,7 @@ layer_label <- function(x) {
 # The map layer list, used by the Map, Split and Dashboard screens: one
 # collapsible section per group, each a checkbox list. The colour dots double
 # as the map's colour key.
-map_filter_input <- function() {
+map_filter_input <- function(selected = filter_choices) {
   tagList(lapply(map_groups, function(g) {
     tags$details(class = "moa-layer-group", open = NA,
                  tags$summary(g$title),
@@ -143,10 +186,66 @@ map_filter_input <- function() {
                    label = span(class = "visually-hidden", g$title),  # for screen readers
                    choiceNames = lapply(g$choices, layer_label),
                    choiceValues = g$choices,
-                   selected = g$choices,
+                   selected = intersect(g$choices, selected),
                    width = "100%"
                  ))
   }))
+}
+
+# Header for the floating panel on the Map and Split screens: the title
+# (with an optional count of the ticked layers),
+# an expand button that opens the Dashboard, and a hide button. Hiding the
+# panel shows a small "Show panel" button in its place; keyboard focus moves
+# between the two so it is never lost.
+panel_header <- function(title, count = FALSE) {
+  div(class = "moa-panel-head",
+      h2(class = "moa-panel-title", title,
+         # optional badge counting the ticked layers (Map screen)
+         if (count) span(class = "moa-count",
+                         textOutput("layer_count", inline = TRUE),
+                         span(class = "visually-hidden", "layers shown"))),
+      tags$button(type = "button", class = "moa-icon-btn",
+                  `aria-label` = "Open in Dashboard", title = "Open in Dashboard",
+                  onclick = "moaOpenDashboard()",
+                  bs_icon("arrows-angle-expand", a11y = "deco")),
+      tags$button(type = "button", class = "moa-icon-btn moa-panel-hide",
+                  `aria-label` = "Hide panel", title = "Hide panel",
+                  onclick = "moaTogglePanel(this, false)",
+                  bs_icon("x-lg", a11y = "deco")))
+}
+
+# "Show panel" button, shown only while the panel is hidden
+panel_show_button <- function() {
+  tags$button(type = "button", class = "moa-panel-show", hidden = NA,
+              onclick = "moaTogglePanel(this, true)",
+              bs_icon("layout-sidebar", a11y = "deco"), "Show panel")
+}
+
+# Map tools: two small floating groups down the right side of the Map and
+# Split maps. Zoom and Table work; the others are shown as "coming soon"
+# (greyed out and announced as unavailable) until they are built.
+map_tools <- function() {
+  tool <- function(icon, label, onclick = NULL, soon = FALSE, ...) {
+    tags$button(type = "button", class = "moa-tool",
+                class = if (soon) "moa-tool-soon",
+                `aria-label` = if (soon) paste(label, "(coming soon)") else label,
+                title = if (soon) paste(label, "(coming soon)") else label,
+                `aria-disabled` = if (soon) "true",
+                onclick = onclick, ...,
+                bs_icon(icon, a11y = "deco"))
+  }
+  div(class = "moa-tools",
+      div(class = "moa-tool-group", role = "group", `aria-label` = "Zoom",
+          tool("plus-lg", "Zoom in",  onclick = "moaZoom(1)"),
+          tool("dash-lg", "Zoom out", onclick = "moaZoom(-1)")),
+      div(class = "moa-tool-group", role = "group", `aria-label` = "Map tools",
+          tool("rulers",      "Measure",        soon = TRUE),
+          tool("printer",     "Print",          soon = TRUE),
+          tool("table",       "Table",          onclick = "moaToggleTable()",
+               class = "moa-table-tool", `aria-expanded` = "false",
+               `aria-controls` = "moa_table_panel"),
+          tool("plus-circle", "Add layer",      soon = TRUE),
+          tool("download",    "Download data",  soon = TRUE)))
 }
 
 # Map legend overlay (bottom-right of the Map and Split maps): one row per
@@ -169,15 +268,9 @@ site_table_dock <- function() {
         type = "button", class = "moa-table-toggle",
         id = "moa_table_toggle",
         `aria-expanded` = "false", `aria-controls` = "moa_table_panel",
-        # Show or hide the table. The 'shown'/'hidden' event tells Shiny to
-        # start (or pause) drawing the table, and the resize event lets the
-        # table size its columns to fit.
-        onclick = "var p = document.getElementById('moa_table_panel');
-                 var opening = p.hidden;
-                 p.hidden = !opening;
-                 this.setAttribute('aria-expanded', opening);
-                 $(p).trigger(opening ? 'shown' : 'hidden');
-                 window.dispatchEvent(new Event('resize'));",
+        # Show or hide the table (moaToggleTable, defined with the other
+        # page scripts; the map tools' Table button uses it too)
+        onclick = "moaToggleTable()",
         bs_icon("table", a11y = "deco"), "Table",
         span(class = "moa-chevron", `aria-hidden` = "true")),
       tags$section(
@@ -192,30 +285,143 @@ site_table_dock <- function() {
 
 
 
-ui <- page_fillable(
-  theme = moa_theme,
-  #includeCSS("www/additionalStyles.css"),
-  tags$header(class = "moa-topbar d-flex justify-content-between align-items-center gap-4",
-              # Logo links back to the landing page
-              tags$a(class = "moa-logo", href = "https://noep.bigelow.org",
-                     tags$img(src = "logo.svg", alt = "Maine Ocean Account home",
-                              height = 36)),
-              #div(
-              #  class = "btn-group",
-              #  role = "group",
-              #  actionButton("left", "Map"),
-              #  actionButton("middle", "Split"),
-              #  actionButton("right", "Dashboard")
-              #),
-              radioGroupButtons(inputId="ui_select", label=NULL, choices=c("Map", "Split", "Dashboard"))
-  ),
-  padding = "1rem",
-  gap = "1rem",
-  uiOutput("ui_layout"),
-  tags$footer(class = "moa-footer", "Maine Technology Institute")
-)
+# The screens, the views and the share-link format. A link such as
+#   ?screen=Split&view=blue-economy&layers=Ecosystem%20Anchors,LPA%20site
+# reopens that screen and view with those map layers ticked.
+SCREENS <- c("Map", "Split", "Dashboard")
+VIEWS <- c("Blue economy" = "blue-economy")   # add more views here
+
+# Read a share link's settings, falling back to the defaults
+read_share_query <- function(query_string) {
+  q <- parseQueryString(query_string %||% "")
+  layers <- if (is.null(q$layers)) filter_choices
+  else intersect(strsplit(q$layers, ",", fixed = TRUE)[[1]], filter_choices)
+  list(screen = if (isTRUE(q$screen %in% SCREENS)) q$screen else "Map",
+       view   = if (isTRUE(q$view %in% VIEWS)) q$view else unname(VIEWS[1]),
+       layers = layers)
+}
+
+# Share button: copies the page address (kept up to date by the server, see
+# "Share link" below) and says "Link copied". If the browser blocks the
+# clipboard, it shows the link to copy by hand instead.
+share_js <- tags$script(HTML("
+  // Floating panel: hide it (show = false) or bring it back (show = true)
+  function moaTogglePanel(btn, show) {
+    var stage = btn.closest('.moa-map-stage');
+    var panel = stage.querySelector('.moa-map-panel');
+    var opener = stage.querySelector('.moa-panel-show');
+    panel.hidden = !show;
+    opener.hidden = show;
+    // keep keyboard focus on a visible control
+    (show ? panel.querySelector('.moa-panel-hide') : opener).focus();
+    window.dispatchEvent(new Event('resize'));   // let the table resize to the new space
+  }
+
+  // Map tools: zoom the map on this screen in (+1) or out (-1)
+  function moaZoom(step) {
+    var w = HTMLWidgets.find('#research_map');
+    if (w && w.getMap()) step > 0 ? w.getMap().zoomIn() : w.getMap().zoomOut();
+  }
+
+  // Show or hide the attribute table. Both Table buttons (the pill under the
+  // map and the map tool) stay in step. The 'shown'/'hidden' event tells
+  // Shiny to start (or pause) drawing the table; the resize event lets the
+  // table size its columns to fit.
+  function moaToggleTable() {
+    var p = document.getElementById('moa_table_panel');
+    if (!p) return;
+    var opening = p.hidden;
+    p.hidden = !opening;
+    document.querySelectorAll('#moa_table_toggle, .moa-table-tool').forEach(function(b) {
+      b.setAttribute('aria-expanded', opening);
+    });
+    $(p).trigger(opening ? 'shown' : 'hidden');
+    window.dispatchEvent(new Event('resize'));
+  }
+
+  // Expand button: switch the top bar to the Dashboard screen
+  function moaOpenDashboard() {
+    var input = document.querySelector('.moa-topbar input[value=\"Dashboard\"]');
+    if (input) input.click();
+  }
+
+  function moaShare(btn) {
+    var url = window.location.href;
+    var note = document.getElementById('moa_share_note');
+    var done = function() {
+      note.textContent = 'Link copied';
+      note.classList.add('show');
+      clearTimeout(note._t);
+      note._t = setTimeout(function() { note.classList.remove('show'); note.textContent = ''; }, 2500);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(url).then(done, function() { window.prompt('Copy this link:', url); });
+    } else {
+      window.prompt('Copy this link:', url);
+    }
+  }"))
+
+ui <- function(request) {
+  start <- read_share_query(request$QUERY_STRING)
+  page_fillable(
+    theme = moa_theme,
+    tags$head(share_js),
+    tags$header(class = "moa-topbar d-flex justify-content-between align-items-center gap-4",
+                # Logo links back to the landing page
+                tags$a(class = "moa-logo", href = "https://noep.bigelow.org",
+                       tags$img(src = "logo.svg", alt = "Maine Ocean Account home", height = 36)),
+                div(class = "moa-topbar-right d-flex align-items-center gap-3",
+                    # Views: which set of data the screens show (Blue economy only for now)
+                    div(class = "moa-select-2line moa-views",
+                        selectInput("view", "Views", choices = VIEWS, selected = start$view,
+                                    width = "232px")),
+                    # Screen switch
+                    div(role = "group", `aria-label` = "Screen",
+                        radioGroupButtons(inputId = "ui_select", label = NULL,
+                                          choices = SCREENS, selected = start$screen)),
+                    # Share: the one primary button on every screen
+                    tags$button(type = "button", class = "btn btn-primary moa-share",
+                                onclick = "moaShare(this)",
+                                bs_icon("share", a11y = "deco"), "Share"),
+                    span(id = "moa_share_note", class = "moa-share-note", role = "status",
+                         `aria-live` = "polite")
+                )
+    ),
+    padding = "1rem",
+    gap = "1rem",
+    uiOutput("ui_layout"),
+    tags$footer(class = "moa-footer", "Maine Technology Institute")
+  )
+}
 
 server <- function(input, output, session) {
+  
+  ## Map layers and share link
+  
+  # Ticked map layers, kept across screen switches. Starts from the share
+  # link's layers (all layers if none), then follows the checkboxes.
+  start <- read_share_query(isolate(session$clientData$url_search))
+  layer_state <- reactiveVal(start$layers)
+  lapply(map_groups, function(g) {
+    observeEvent(input[[g$id]], ignoreNULL = FALSE, ignoreInit = TRUE, {
+      # replace this group's layers with what is ticked now
+      layer_state(c(setdiff(layer_state(), g$choices), input[[g$id]]))
+    })
+  })
+  
+  # Count badge (Map panel title, Split screen's Layers tab): how many layers are ticked
+  output$layer_count <- renderText(length(intersect(filter_choices, layer_state())))
+  
+  # Share link: keep the address bar in step with the screen, view and
+  # layers, so Share (and a reload) brings back the same view
+  observe({
+    req(input$ui_select, input$view)
+    layers <- intersect(filter_choices, layer_state())
+    query <- paste0("?screen=", utils::URLencode(input$ui_select, reserved = TRUE),
+                    "&view=", utils::URLencode(input$view, reserved = TRUE),
+                    "&layers=", utils::URLencode(paste(layers, collapse = ","), reserved = TRUE))
+    updateQueryString(query, mode = "replace")
+  })
   
   output$ui_layout = renderUI({
     switch(input$ui_select,
@@ -223,9 +429,11 @@ server <- function(input, output, session) {
              # Full-screen map with a floating layer panel (map wireframe)
              div(class = "moa-map-stage",
                  leafletOutput("research_map", height = "100%"),
+                 panel_show_button(),
                  tags$section(class = "moa-map-panel", `aria-label` = "Data layers",
-                              h2(class = "moa-panel-title", "Data layers"),
-                              map_filter_input()),
+                              panel_header("Data layers", count = TRUE),
+                              map_filter_input(isolate(layer_state()))),
+                 map_tools(),
                  map_legend(),
                  site_table_dock())
            },
@@ -235,45 +443,68 @@ server <- function(input, output, session) {
              # code is unchanged.
              div(class = "moa-map-stage",
                  leafletOutput("research_map", height = "100%"),
+                 panel_show_button(),
                  tags$section(class = "moa-map-panel moa-data-panel", `aria-label` = "Data panel",
-                              h2(class = "moa-panel-title", "Blue economy"),
+                              panel_header("Blue economy"),
                               navset_underline(
                                 selected = "Chart",
-                                nav_panel("Layers", map_filter_input()),
+                                nav_panel(
+                                  # tab name plus a badge counting the ticked layers
+                                  title = tagList("Layers",
+                                                  span(class = "moa-count",
+                                                       textOutput("layer_count", inline = TRUE),
+                                                       span(class = "visually-hidden", "layers shown"))),
+                                  value = "Layers",
+                                  map_filter_input(isolate(layer_state()))),
                                 nav_panel("Chart",
                                           # Picks which chart shows; handled in the browser only
-                                          selectInput("split_chart", "Chart contents", width = "100%",
-                                                      choices = c("Blue economy", "Activity & leases")),
+                                          div(class = "moa-select-2line",
+                                              selectInput("split_chart", "Chart contents", width = "100%",
+                                                          choices = c("Blue economy", "Activity & leases"))),
                                           conditionalPanel(
                                             "input.split_chart == 'Blue economy'",
+                                            # one-line summary of what the chart shows right now
+                                            p(class = "moa-summary", uiOutput("summary_oe", inline = TRUE)),
                                             div(class = "moa-filters",
-                                                selectInput("oe_var", "Measure", width = "180px",
+                                                selectInput("oe_var", "Measure",
                                                             choices = c("GDP" = "gdp",
                                                                         "Real GDP" = "rgdp",
                                                                         "Establishments" = "establishments",
-                                                                        "Emplyment" = "employment",
+                                                                        "Employment" = "employment",
                                                                         "Wages" = "wages"),
                                                             selected = "gdp"),
-                                                selectInput("oe_area", "Area", width = "180px",
+                                                selectInput("oe_area", "Area",
                                                             choices = unique(OCEAN_ECON$county),
                                                             selected = "Maine State")),
-                                            plotlyOutput("ocean_econ_plot", height = "320px")
+                                            plotlyOutput("ocean_econ_plot", height = "320px"),
+                                            chart_source("Blue economy")
                                           ),
                                           conditionalPanel(
                                             "input.split_chart == 'Activity & leases'",
+                                            p(class = "moa-summary", uiOutput("summary_dmr", inline = TRUE)),
                                             div(class = "moa-filters",
-                                                selectInput("dmrMapSpecies", "Species", width = "180px",
+                                                selectInput("dmrMapSpecies", "Species",
                                                             choices = unique(DMR$species),
                                                             selected = "Lobster American"),
-                                                selectInput("dmrMapVariable", "Metric", width = "180px",
+                                                selectInput("dmrMapVariable", "Metric",
                                                             choices = c("Weight" = "weight", "Value" = "value",
                                                                         "Trips" = "trip_n", "Harvesters" = "harv_n"),
                                                             selected = "value")),
-                                            plotlyOutput("dmr_timeseries", height = "320px")
+                                            plotlyOutput("dmr_timeseries", height = "320px"),
+                                            chart_source("Activity & leases")
                                           )
-                                )
+                                ),
+                                # Details: what the chosen chart shows and where its data comes from
+                                nav_panel("Details",
+                                          conditionalPanel("input.split_chart == 'Blue economy'",
+                                                           h3(class = "moa-details-title", "Blue economy"),
+                                                           chart_details("Blue economy")),
+                                          conditionalPanel("input.split_chart == 'Activity & leases'",
+                                                           h3(class = "moa-details-title", "Activity & leases"),
+                                                           chart_details("Activity & leases")))
                               )
                  ),
+                 map_tools(),
                  map_legend(),
                  site_table_dock())
            },
@@ -315,14 +546,15 @@ server <- function(input, output, session) {
                                           choices = c("GDP" = "gdp",
                                                       "Real GDP" = "rgdp",
                                                       "Establishments" = "establishments",
-                                                      "Emplyment" = "employment",
+                                                      "Employment" = "employment",
                                                       "Wages" = "wages"),
                                           selected = "gdp"),
                               selectInput("oe_area", "Area", width = "100%",
                                           choices = unique(OCEAN_ECON$county),
                                           selected = "Maine State")
                             ),
-                            plotlyOutput("ocean_econ_plot")
+                            plotlyOutput("ocean_econ_plot"),
+                            chart_source("Blue economy")
                           )),
                      card(id = "activity_lease_card",
                           full_screen = TRUE,
@@ -338,7 +570,8 @@ server <- function(input, output, session) {
                                                       "Trips" = "trip_n", "Harvesters" = "harv_n"),
                                           selected = "value")
                             ),
-                            plotlyOutput("dmr_timeseries")
+                            plotlyOutput("dmr_timeseries"),
+                            chart_source("Activity & leases")
                           ))
                    ),
                    
@@ -359,7 +592,7 @@ server <- function(input, output, session) {
                  card(full_screen = TRUE,
                       card_header("Key infrastructure"),
                       card_body(
-                        map_filter_input(),
+                        map_filter_input(isolate(layer_state())),
                         leafletOutput("research_map")
                       ))
                )
@@ -416,12 +649,33 @@ server <- function(input, output, session) {
     )
   })
   
+  # Summary line under the Split screen's chart picker, e.g.
+  # "GDP by sector, statewide, 2005–2021."
+  # (renderUI rather than renderText, so the en dash shows correctly on any
+  # computer's R setup)
+  output$summary_oe <- renderUI({
+    req(input$oe_var, input$oe_area)
+    place <- if (input$oe_area == "Maine State") ", statewide" else paste0(" in ", input$oe_area)
+    years <- year_span(ocean_econ_data()$year)
+    span(paste0(label_of(input$oe_var, OE_MEASURES), " by sector", place,
+                if (!is.na(years)) paste0(", ", years), "."))
+  })
+  
   ## DMR Card
   
   landings_data = reactive({
     dplyr::filter(DMR, .data$species %in% input$dmrMapSpecies) |>
       oame::aggregate_dmr_landings_county()
     
+  })
+  
+  # Summary line, e.g. "Lobster American landings by county: value, 2005–2024."
+  output$summary_dmr <- renderUI({
+    req(input$dmrMapSpecies, input$dmrMapVariable)
+    years <- year_span(landings_data()$year)
+    span(paste0(input$dmrMapSpecies, " landings by county: ",
+                tolower(label_of(input$dmrMapVariable, DMR_METRICS)),
+                if (!is.na(years)) paste0(", ", years), "."))
   })
   
   output$dmr_timeseries = renderPlotly({
@@ -435,14 +689,13 @@ server <- function(input, output, session) {
   
   mapdata = reactive({
     # ticked layers from every group's checkbox list
-    shown <- unlist(lapply(map_groups, function(g) input[[g$id]]))
-    dplyr::filter(MAP_SITES, category %in% shown)
+    dplyr::filter(MAP_SITES, category %in% layer_state())
   })
   # Attribute table (Map and Split screens): the sites in the chosen tab
   # whose layers are ticked in the layer list. Contact details are never
   # loaded, so none can appear here.
   output$site_table = renderDT({
-    shown <- unlist(lapply(map_groups, function(g) input[[g$id]]))
+    shown <- layer_state()
     if (identical(input$table_tab, "infra")) {
       d <- ANCHOR_SITES |>
         dplyr::filter(category %in% shown) |>
@@ -492,8 +745,10 @@ server <- function(input, output, session) {
       clearMarkers() |>   # drop map_labs' default blue pins (keeps its OpenStreetMap tiles)
       htmlwidgets::onRender("
         function(el, x) {
-          // zoom buttons top-right, clear of the layer panel
-          this.zoomControl.setPosition('topright');
+          // On the Map and Split screens the map tools' zoom buttons replace
+          // Leaflet's own; elsewhere (Dashboard) keep Leaflet's, top-right
+          if (el.closest('.moa-map-stage')) this.zoomControl.remove();
+          else this.zoomControl.setPosition('topright');
           // leave room for the floating panel, if this map has one and is
           // wide enough for it; otherwise use a small even margin
           var stage = el.closest('.moa-map-stage');
