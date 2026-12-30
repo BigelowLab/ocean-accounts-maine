@@ -248,6 +248,28 @@ map_tools <- function() {
           tool("download",    "Download data",  soon = TRUE)))
 }
 
+# Header for a Dashboard tile: the title and one button.
+#   action = "expand": expands the tile in place (full width and taller,
+#                      pushing the other tiles down); click again to restore
+#   action = "map":    opens the Map screen (Key infrastructure tile)
+tile_header <- function(title, action = c("expand", "map")) {
+  action <- match.arg(action)
+  btn <- if (action == "expand") {
+    tags$button(type = "button", class = "moa-icon-btn moa-tile-toggle",
+                `aria-expanded` = "false", `aria-label` = paste("Expand", title),
+                title = "Expand", `data-title` = title,
+                onclick = "moaToggleTile(this)",
+                span(class = "moa-when-collapsed", bs_icon("arrows-angle-expand", a11y = "deco")),
+                span(class = "moa-when-expanded", bs_icon("arrows-angle-contract", a11y = "deco")))
+  } else {
+    tags$button(type = "button", class = "moa-icon-btn",
+                `aria-label` = "Open in Map", title = "Open in Map",
+                onclick = "moaOpenScreen('Map')",
+                bs_icon("arrows-angle-expand", a11y = "deco"))
+  }
+  card_header(class = "moa-tile-head", span(class = "moa-tile-title", title), btn)
+}
+
 # Map legend overlay (bottom-right of the Map and Split maps): one row per
 # layer with its marker colour. Static HTML, no server code needed.
 map_legend <- function() {
@@ -339,10 +361,26 @@ share_js <- tags$script(HTML("
     window.dispatchEvent(new Event('resize'));
   }
 
-  // Expand button: switch the top bar to the Dashboard screen
-  function moaOpenDashboard() {
-    var input = document.querySelector('.moa-topbar input[value=\"Dashboard\"]');
+  // Switch the top bar to another screen ('Map', 'Split' or 'Dashboard')
+  function moaOpenScreen(name) {
+    var input = document.querySelector('.moa-topbar input[value=\"' + name + '\"]');
     if (input) input.click();
+  }
+  // Floating panel's expand button
+  function moaOpenDashboard() { moaOpenScreen('Dashboard'); }
+
+  // Dashboard tile: expand it in place (full width, taller, other tiles
+  // move down) or put it back. The resize event lets the chart redraw at
+  // its new size; the tile is then scrolled into view.
+  function moaToggleTile(btn) {
+    var card = btn.closest('.card');
+    var expanded = card.classList.toggle('moa-tile-expanded');
+    var title = btn.getAttribute('data-title');
+    btn.setAttribute('aria-expanded', expanded);
+    btn.setAttribute('aria-label', (expanded ? 'Collapse ' : 'Expand ') + title);
+    btn.title = expanded ? 'Collapse' : 'Expand';
+    window.dispatchEvent(new Event('resize'));
+    if (expanded) card.scrollIntoView({behavior: 'smooth', block: 'nearest'});
   }
 
   function moaShare(btn) {
@@ -537,8 +575,7 @@ server <- function(input, output, session) {
                    layout_columns(
                      col_widths = c(8, 4), fill = FALSE, gap = "1rem",
                      card(id = "blue_economy_card",
-                          full_screen = TRUE,
-                          card_header("Blue economy"),
+                          tile_header("Blue economy", "expand"),
                           card_body(
                             layout_columns(
                               col_widths = c(6, 6), fill = FALSE, gap = "0.75rem",
@@ -557,8 +594,7 @@ server <- function(input, output, session) {
                             chart_source("Blue economy")
                           )),
                      card(id = "activity_lease_card",
-                          full_screen = TRUE,
-                          card_header("Activity & leases"),
+                          tile_header("Activity & leases", "expand"),
                           card_body(
                             layout_columns(
                               col_widths = c(6, 6), fill = FALSE, gap = "0.75rem",
@@ -581,16 +617,14 @@ server <- function(input, output, session) {
                    # Two bottom cards
                    layout_columns(
                      col_widths = c(6, 6), fill = FALSE, gap = "1rem",
-                     card(full_screen = TRUE,
-                          card_header("Ecosystem Funding")),
+                     card(card_header("Ecosystem Funding")),
                      # Placeholder: infrastructure summary (needs new outputs; see list)
                      card(card_header("Infrastructure"))
                    )
                  ),
                  
                  # Right: map, stretches to the height of the left column
-                 card(full_screen = TRUE,
-                      card_header("Key infrastructure"),
+                 card(tile_header("Key infrastructure", "map"),
                       card_body(
                         map_filter_input(isolate(layer_state())),
                         leafletOutput("research_map")

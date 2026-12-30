@@ -1151,3 +1151,24 @@ html .moa-map-panel[hidden] ~ .moa-table-dock { left: 16px; }
 /* Not built yet: greyed out, no hover */
 .moa-tool-soon { color: var(--moa-text-disabled); cursor: not-allowed; }
 .moa-tool-soon:hover { background: none; }
+
+/* --- Dashboard tiles: header button and expanded state --- */
+.card > .card-header.moa-tile-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.moa-tile-title { flex: 1; }
+.moa-tile-head .moa-icon-btn { margin: -4px -8px -4px 0; }
+
+/* The expand button shows "expand" or "collapse" arrows to match the state */
+.moa-tile-toggle .moa-when-expanded,
+.moa-tile-toggle[aria-expanded="true"] .moa-when-collapsed { display: none; }
+.moa-tile-toggle[aria-expanded="true"] .moa-when-expanded { display: inline-flex; }
+.moa-tile-toggle span { display: inline-flex; }
+
+/* Expanded tile: takes the full width of its row, and every tile in that row
+   goes full width too, so the others move down below it in order */
+html .bslib-grid:has(> .bslib-grid-item > .moa-tile-expanded) > .bslib-grid-item { grid-column: 1 / -1; }
+/* ...and its chart grows taller */
+html .moa-tile-expanded .html-widget.plotly { height: 560px !important; }
